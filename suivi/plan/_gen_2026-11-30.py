@@ -337,6 +337,15 @@ T(D, '19:00', 'textes.tiktok', P1['e5eea8c'])
 T(D, '19:00', 'textes.instagram', P1['ecf92fc'])
 T(D, '19:00', 'textes.facebook', P1['eb216c0'])
 
+# ───────── Corrections après la relecture, passe 2 ─────────
+P2 = json.load(open(os.path.join(ICI, '_props_2026-11-30_p2.json'), encoding='utf-8'))
+T(ME, '13:00', 'premier_commentaire', P2['e714558'])
+T(V, '13:00', 'visuel.slides.2.texte', "Elle voit un institut qui tient sa fiche Google à jour. Elle sait quand venir.")
+T(V, '13:00', 'visuel.slides.3.texte', P2['ee842ea'])
+T(D, '13:00', 'visuel.slides.2.titre', P2['ee813ed'])
+T(D, '19:00', 'textes.tiktok', P2['e5eea8c'])
+T(D, '19:00', 'textes.facebook', P2['eb216c0'])
+
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))
 p = os.path.join(ICI, f'{LUNDI}.json')

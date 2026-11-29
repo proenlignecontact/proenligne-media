@@ -1,0 +1,289 @@
+{
+ "empreinte": "ba795b2080b49720",
+ "verdicts": [
+  {
+   "id": "e61ff11",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5b55c9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e714558",
+   "verdict": "refuse",
+   "motif": "Critère 2 (et 1) : le post et le carrousel disent qu'une publication tient en « une photo et deux phrases », mais l'exemple donné est un seul fragment sans verbe conjugué.",
+   "proposition": "Un exemple de publication pour cette semaine. « Nous avons purgé et protégé ce robinet extérieur avant les gelées. Pensez à faire de même chez vous. » Une photo du robinet, et c'est prêt."
+  },
+  {
+   "id": "e7c1c8c",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef35930",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee4a497",
+   "verdict": "ok"
+  },
+  {
+   "id": "e65f8e7",
+   "verdict": "ok"
+  },
+  {
+   "id": "eecf985",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef42b6d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e38da36",
+   "verdict": "ok"
+  },
+  {
+   "id": "e184265",
+   "verdict": "ok"
+  },
+  {
+   "id": "e984026",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0adbcb",
+   "verdict": "ok"
+  },
+  {
+   "id": "e426e95",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed24376",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3e49ea",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3d37a0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0f8c44",
+   "verdict": "ok"
+  },
+  {
+   "id": "ecf8dca",
+   "verdict": "ok"
+  },
+  {
+   "id": "eca405e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e04da51",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2e5f9e",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 2 : la première phrase n'a pas de verbe, et « elle réserve son soin sans avoir à appeler » n'est pas soutenu par le post, qui parle d'horaires (une cliente vérifie l'heure d'ouverture et vient), pas de réservation en ligne.",
+   "proposition": "Elle voit un institut qui tient sa fiche Google à jour. Elle sait quand venir, sans avoir à appeler."
+  },
+  {
+   "id": "ee842ea",
+   "verdict": "refuse",
+   "motif": "Critères 2 et 11 : sous le titre « Et chez vous ? », la slide finale répète la slide 4 avec un « Elle » sans antécédent au lieu de poser la question finale au lecteur.",
+   "proposition": "Quels jours ouvrez-vous ou fermez-vous pendant les fêtes ? Votre fiche Google l'indique-t-elle déjà ?"
+  },
+  {
+   "id": "ef6a4d7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6bb402",
+   "verdict": "ok"
+  },
+  {
+   "id": "eea2b08",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed49424",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5de0e3",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea94f8c",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea74e50",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6e6c4b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e57589c",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef04555",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4a85cc",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec32694",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec10b85",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9994c4",
+   "verdict": "ok"
+  },
+  {
+   "id": "eef6d1c",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee813ed",
+   "verdict": "refuse",
+   "motif": "Critère 8 (et 3) : « ne trompe personne » laisse entendre que l'artisan chercherait à tromper le client, et l'affirme comme une certitude.",
+   "proposition": "La photo de catalogue ne montre pas votre travail"
+  },
+  {
+   "id": "ea9738a",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef06a0d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5eea8c",
+   "verdict": "refuse",
+   "motif": "Critère 4 : la légende nomme la fiche Google sans jamais expliquer ce que c'est, et la seconde ligne seule n'apporte aucun contexte.",
+   "proposition": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\nVotre fiche Google, c'est l'encadré que Google Maps montre quand une cliente cherche un institut. Elle y lit vos réponses, alors vous répondez, et la soirée file sur le téléphone.\n\n#FicheGoogle #Estheticienne #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "ecf92fc",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb216c0",
+   "verdict": "refuse",
+   "motif": "Critère 10 : « Mis bout à bout » est un participe pluriel qui ne se rapporte à aucun nom (la phrase d'avant a pour sujet « Répondre »), la phrase bute à la lecture.",
+   "proposition": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nAvant de réserver, beaucoup de clientes lisent la fiche Google de l'institut, ce que Google affiche avec les photos, les avis et les horaires. Elles regardent aussi si vous répondez.\n\nChaque réponse prend peu de temps. Mises bout à bout, elles occupent souvent des soirées entières.\n\nCombien de soirées par semaine donnez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
+  },
+  {
+   "id": "ee0c7eb",
+   "verdict": "ok"
+  },
+  {
+   "id": "e592234",
+   "verdict": "ok"
+  },
+  {
+   "id": "eba4af3",
+   "verdict": "ok"
+  },
+  {
+   "id": "e501288",
+   "verdict": "ok"
+  },
+  {
+   "id": "e749336",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2edace",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed0085f",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef6b622",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1280c9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e119f1a",
+   "verdict": "ok"
+  },
+  {
+   "id": "e38ef13",
+   "verdict": "ok"
+  },
+  {
+   "id": "e968cd6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9e52ef",
+   "verdict": "refuse",
+   "motif": "Critère 4 : la variante B ne nomme pas la fiche Google à la 1re image (seulement « Google »), et aucune accroche dite ni ligne de voix ne la nomme ensuite.",
+   "proposition": "Esthéticienne à Rennes, votre *fiche Google* vous occupe ?"
+  },
+  {
+   "id": "ebfdc15",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed01eb1",
+   "verdict": "ok"
+  },
+  {
+   "id": "e694482",
+   "verdict": "ok"
+  },
+  {
+   "id": "eef6467",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2b764c",
+   "verdict": "ok"
+  },
+  {
+   "id": "e60c6ac",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2ceb80",
+   "verdict": "ok"
+  },
+  {
+   "id": "e848b5b",
+   "verdict": "refuse",
+   "motif": "Critères 1, 2 et 3 : « Google vous trouve » n'a pas de sens (c'est le client qui trouve la fiche Google, comme le dit l'accroche dite affichée en même temps) et suggère un fonctionnement de Google non vérifiable.",
+   "proposition": "On vous *voit* sur Google ?"
+  },
+  {
+   "id": "e6b47cb",
+   "verdict": "ok"
+  },
+  {
+   "id": "e713ccc",
+   "verdict": "ok"
+  }
+ ]
+}

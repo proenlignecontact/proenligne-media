@@ -426,12 +426,12 @@
    "quand": "2026-11-29T08:47:33+00:00"
   },
   "2026-12-04 13:00|plan|premier_commentaire": {
-   "h": "c2655527929e",
-   "quand": "2026-11-29T08:47:33+00:00"
+   "h": "5bac5e7085bf",
+   "quand": "2026-11-29T08:52:53+00:00"
   },
   "2026-12-04 13:00|plan|texte instagram": {
-   "h": "6d25c02b7b52",
-   "quand": "2026-11-29T08:47:33+00:00"
+   "h": "a32c5d177e22",
+   "quand": "2026-11-29T08:52:53+00:00"
   },
   "2026-12-04 13:00|plan|visuel surtitre": {
    "h": "1c4f60f08426",
@@ -470,8 +470,8 @@
    "quand": "2026-11-29T08:47:33+00:00"
   },
   "2026-12-04 13:00|plan|visuel slide 3 texte": {
-   "h": "d0bae313bb2e",
-   "quand": "2026-11-29T08:47:33+00:00"
+   "h": "6edbf32630dd",
+   "quand": "2026-11-29T08:52:53+00:00"
   },
   "2026-12-04 13:00|plan|visuel slide 4 titre": {
    "h": "50e4537bc2f3",
@@ -479,10 +479,6 @@
   },
   "2026-12-04 13:00|plan|visuel slide 5 titre": {
    "h": "c05f95d5854c",
-   "quand": "2026-11-29T08:47:33+00:00"
-  },
-  "2026-12-04 13:00|plan|visuel slide 5 texte": {
-   "h": "967fd6057b0b",
    "quand": "2026-11-29T08:47:33+00:00"
   },
   "2026-12-04 19:00|plan|accroche": {
@@ -518,12 +514,12 @@
    "quand": "2026-11-29T08:47:33+00:00"
   },
   "2026-12-04 19:00|brief:boulangerie-classement-caen|accroche dite A": {
-   "h": "5d683e7f5cbc",
-   "quand": "2026-11-29T08:47:33+00:00"
+   "h": "3e44c60ba9ac",
+   "quand": "2026-11-29T08:52:53+00:00"
   },
   "2026-12-04 19:00|brief:boulangerie-classement-caen|accroche dite B": {
-   "h": "a25b5603efcc",
-   "quand": "2026-11-29T08:47:33+00:00"
+   "h": "cff8dc3d0245",
+   "quand": "2026-11-29T08:52:53+00:00"
   },
   "2026-12-04 19:00|brief:boulangerie-classement-caen|voix 1 (Probleme, dite)": {
    "h": "5dae32357163",
@@ -706,8 +702,220 @@
    "quand": "2026-11-29T08:47:33+00:00"
   },
   "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|voix 4 (Offre, dite)": {
-   "h": "ff4d119fd7a7",
-   "quand": "2026-11-29T08:47:33+00:00"
+   "h": "c50b344b9735",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-01 13:00|plan|premier_commentaire": {
+   "h": "04f437750740",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel titre": {
+   "h": "9610c1496565",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-02 13:00|plan|texte instagram": {
+   "h": "3dde1bf3eca5",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-02 19:00|plan|tiktok_title": {
+   "h": "e6a1b7134319",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-02 19:00|plan|texte tiktok": {
+   "h": "05068fb3db8f",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 12:30|plan|accroche": {
+   "h": "385e16fdeced",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 12:30|plan|tiktok_title": {
+   "h": "385e16fdeced",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 12:30|plan|texte tiktok": {
+   "h": "4acf57488ca3",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 13:00|plan|premier_commentaire": {
+   "h": "20cd278c6293",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 13:00|plan|texte linkedin": {
+   "h": "5419de69c8c5",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel titre": {
+   "h": "be461066dbdb",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|plan|youtube_title": {
+   "h": "62b7c421df4c",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|plan|tiktok_title": {
+   "h": "fd05668024b7",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|plan|texte tiktok": {
+   "h": "191bba3ec59a",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|plan|texte instagram": {
+   "h": "ac88a07978ee",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|plan|texte youtube": {
+   "h": "9bf6e24c2a72",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel titre": {
+   "h": "1bf6d25c60f2",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 12:30|plan|accroche": {
+   "h": "656a8bbcde55",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 12:30|plan|tiktok_title": {
+   "h": "0a771453d663",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 12:30|plan|texte tiktok": {
+   "h": "e7553d4285e4",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 13:00|plan|premier_commentaire": {
+   "h": "caa99399e269",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel titre": {
+   "h": "c52cdd61bfe2",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel point 3": {
+   "h": "cd90c8380833",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 2 titre": {
+   "h": "e7a1202822ec",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 3 titre": {
+   "h": "51b8c04f94ed",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 19:00|plan|premier_commentaire": {
+   "h": "933be91d738b",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 19:00|plan|youtube_title": {
+   "h": "8e83cfbe7b2d",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 19:00|plan|texte youtube": {
+   "h": "07585b9d17e4",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 19:00|plan|texte facebook": {
+   "h": "ba0e736b879f",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 13:00|plan|accroche": {
+   "h": "5ee7dddec133",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 13:00|plan|texte instagram": {
+   "h": "bacfc073a8b3",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 3 titre": {
+   "h": "e06c3329eed4",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 19:00|plan|accroche": {
+   "h": "ab7a06feba59",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 19:00|plan|tiktok_title": {
+   "h": "2a6cefea9ca3",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 19:00|plan|texte instagram": {
+   "h": "8fe0b26b46b1",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|accroche A": {
+   "h": "b9dc3e7162a5",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|accroche B": {
+   "h": "32e90faf7801",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|voix 3 (Bascule, dite)": {
+   "h": "ab557eb259e7",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|accroche A": {
+   "h": "544d5b90aca4",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|accroche B": {
+   "h": "8da7e920df36",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|accroche dite A": {
+   "h": "ad7204450d74",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|accroche dite B": {
+   "h": "656a8bbcde55",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|voix 3 (Bascule, dite)": {
+   "h": "3444bcbb9e6a",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-02 19:00|brief:coiffeuse-swipe-soirees-angers|accroche A": {
+   "h": "86047f2373a2",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 19:00|brief:estheticienne-soirees-rennes|accroche A": {
+   "h": "1f9223b87bdb",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 19:00|brief:estheticienne-soirees-rennes|valeur": {
+   "h": "da1741ff7baf",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-06 19:00|brief:estheticienne-soirees-rennes|voix 4 (Offre, dite)": {
+   "h": "cc6df6cef389",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|accroche A": {
+   "h": "d267aa9401ea",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|accroche B": {
+   "h": "76bed06a659c",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|accroche B": {
+   "h": "68c49de33644",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|voix 3 (Bascule, dite)": {
+   "h": "4bbe7c5abf66",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|accroche dite B": {
+   "h": "385e16fdeced",
+   "quand": "2026-11-29T08:52:53+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|voix 3 (Bascule, dite)": {
+   "h": "b4d2b59c2180",
+   "quand": "2026-11-29T08:52:53+00:00"
   }
  }
 }

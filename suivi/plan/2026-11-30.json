@@ -189,7 +189,7 @@
    "symptome": "aucune-publication",
    "slug": "plombier-sondage-publications",
    "accroche": "Sur votre fiche Google, il existe une rubrique pour publier des actualités. Beaucoup de plombiers ne l'ont jamais ouverte.",
-   "premier_commentaire": "Un exemple de publication pour cette semaine. « Robinet extérieur purgé et protégé avant les gelées. » Une photo du robinet, et c'est prêt.",
+   "premier_commentaire": "Un exemple de publication pour cette semaine. « Nous avons purgé et protégé ce robinet extérieur avant les gelées. Pensez à faire de même chez vous. » Une photo du robinet, et c'est prêt.",
    "visuel": {
     "gabarit": "question",
     "surtitre": "Plombiers, le petit sondage du mercredi",
@@ -415,12 +415,12 @@
       "type": "point",
       "numero": "3",
       "titre": "Ce que voit la cliente",
-      "texte": "Un institut qui tient sa fiche Google à jour. Elle réserve son soin sans avoir à appeler."
+      "texte": "Elle voit un institut qui tient sa fiche Google à jour. Elle sait quand venir."
      },
      {
       "type": "fin",
       "titre": "Et chez vous ?",
-      "texte": "Elle voit un institut qui tient sa fiche Google à jour, et elle vient sans hésiter."
+      "texte": "Quels jours ouvrez-vous ou fermez-vous pendant les fêtes ? Votre fiche Google l'indique-t-elle déjà ?"
      }
     ]
    },
@@ -606,7 +606,7 @@
      {
       "type": "point",
       "numero": "3",
-      "titre": "La photo de catalogue ne trompe personne",
+      "titre": "La photo de catalogue ne montre pas votre travail",
       "texte": "Le client la reconnaît vite. Elle montre un produit, pas votre savoir-faire."
      },
      {
@@ -640,10 +640,10 @@
    "tiktok_title": "Esthéticienne à Rennes, vous passez encore vos soirées sur votre fiche Google ?",
    "youtube_title": "Esthéticienne, vous répondez encore le soir aux avis de votre fiche Google ?",
    "textes": {
-    "tiktok": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\nEt la soirée file sur le téléphone.\n\n#FicheGoogle #Estheticienne #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+    "tiktok": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\nVotre fiche Google, c'est l'encadré que Google Maps montre quand une cliente cherche un institut. Elle y lit vos réponses, alors vous répondez, et la soirée file sur le téléphone.\n\n#FicheGoogle #Estheticienne #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
     "instagram": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nVotre fiche Google, c'est ce que voit une cliente quand elle cherche un institut sur Google Maps, avec vos photos, vos avis et vos horaires. Elle lit vos réponses avant de réserver.\n\nAlors le soir, une fois la cabine rangée, vous répondez. Un avis, puis un autre, puis une photo à publier. Et la soirée y passe.\n\nVous gardez un moment fixe pour vos avis, ou vous répondez au fil de l'eau ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal",
     "youtube": "Esthéticienne à Rennes, vous répondez encore le soir aux avis de votre fiche Google ?\n\nLa fiche Google, c'est l'encadré qui présente votre institut sur Google et Google Maps, avec vos photos, vos avis et vos horaires. Les réponses aux avis comptent pour la cliente qui hésite.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis à votre place.\n\nÀ quelle heure répondez-vous d'habitude à vos avis ?\n\n#FicheGoogle #Estheticienne #Rennes",
-    "facebook": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nAvant de réserver, beaucoup de clientes lisent la fiche Google de l'institut, ce que Google affiche avec les photos, les avis et les horaires. Elles regardent aussi si vous répondez.\n\nRépondre prend peu de temps à chaque fois. Mis bout à bout, ce sont souvent des soirées entières.\n\nCombien de soirées par semaine donnez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
+    "facebook": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nAvant de réserver, beaucoup de clientes lisent la fiche Google de l'institut, ce que Google affiche avec les photos, les avis et les horaires. Elles regardent aussi si vous répondez.\n\nChaque réponse prend peu de temps. Mises bout à bout, elles occupent souvent des soirées entières.\n\nCombien de soirées par semaine donnez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
    },
    "media": {}
   }
