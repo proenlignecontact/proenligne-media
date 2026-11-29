@@ -31,5 +31,11 @@
   }
  ],
  "offre_ligne": "Vos fromages en ligne, *le soir libre.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/sLZGVpUqMQdHO5XdSJqt/XHfoQma6ND8T2buSpeq9/content.mp3?Expires=1795964400&KeyName=assets-cdn-key-1&Signature=sBS-rRLhjl3h-u6TUCGL5jzd7Y0=",
+   "duree": 14.0
+  }
+ }
 }

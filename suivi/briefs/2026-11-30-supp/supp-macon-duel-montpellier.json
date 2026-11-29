@@ -31,5 +31,11 @@
   }
  ],
  "offre_ligne": "Vos murs montés, *vus avant le devis.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/cpxbyUh9m1sT4ocXkceV/jbr836SM9xYtSyxmjR8s/content.mp3?Expires=1795964400&KeyName=assets-cdn-key-1&Signature=HQLR0GdTAJATNIx6RYDpNqww_lo=",
+   "duree": 13.52
+  }
+ }
 }

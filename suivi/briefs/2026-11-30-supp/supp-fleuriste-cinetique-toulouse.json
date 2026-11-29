@@ -30,5 +30,11 @@
   }
  ],
  "offre_ligne": "Vos bouquets publiés, *la soirée à vous.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/J06Je6t8oZzcLVuQHoEb/H1hGW36Fckz3wo6EkI4s/content.mp3?Expires=1795964400&KeyName=assets-cdn-key-1&Signature=AxAtFBAlJJH8S3GN9Vf7lzINJkw=",
+   "duree": 14.72
+  }
+ }
 }

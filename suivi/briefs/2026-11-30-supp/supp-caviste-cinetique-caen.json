@@ -30,5 +30,11 @@
   }
  ],
  "offre_ligne": "Votre sélection, *vue avant de passer.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/xhSd76XUevJ9MbM63nf1/Jv6YWBavFUwb4JZAwXDI/content.mp3?Expires=1795964400&KeyName=assets-cdn-key-1&Signature=RDx33mVy1T7jAiGxF1qax_vM25w=",
+   "duree": 13.2
+  }
+ }
 }
