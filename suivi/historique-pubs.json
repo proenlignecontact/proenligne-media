@@ -2852,5 +2852,439 @@
   ],
   "ambiance": 2,
   "duree": 16.5
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "supp-peintre-duel-rennes",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "peintre",
+  "ville": "Rennes",
+  "valeur": "",
+  "accroches": [
+   "Peintre à Rennes, l'autre *fiche Google* montre son travail.",
+   "Peintre à Rennes, quelle *fiche Google* rassure le plus ?"
+  ],
+  "voix": [
+   "Chez lui, on voit des pièces repeintes.",
+   "Pro en ligne publie vos chantiers chaque lundi.",
+   "Et le client voit enfin votre travail.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.5,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1u89hj016bkb7z22tjuia9",
+   "facebook": "cmx1u89jc016dkb7zfvw68web",
+   "instagram": "cmx1u89kk016fkb7z08hm6c43",
+   "x": "cmx1u89lm016hkb7zx7br8ml6",
+   "youtube": "cmx1u89mr016jkb7z017wod1t"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "supp-cordonnier-swipe-saint-brieuc",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "cordonnier",
+  "ville": "Saint-Brieuc",
+  "valeur": "",
+  "accroches": [
+   "Cordonnier à Saint-Brieuc, votre fiche Google donne envie de passer ?",
+   "Cordonnier à Saint-Brieuc, on voit votre atelier sur votre fiche Google ?"
+  ],
+  "voix": [
+   "Sans photo de l'atelier, on garde le voisin.",
+   "Pro en ligne publie vos réparations chaque lundi.",
+   "Et vos talons refaits donnent envie de passer.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1u8qil016lkb7zo78gbr85",
+   "facebook": "cmx1u8qk6016nkb7zijvjmc91",
+   "instagram": "cmx1u8qno016pkb7zuwxarezs",
+   "x": "cmx1u8qox016rkb7z7er6nlp0",
+   "youtube": "cmx1u8qq2016tkb7z25b2vo0v"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "supp-plombier-semaine-lyon",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "plombier",
+  "ville": "Lyon",
+  "valeur": "",
+  "accroches": [
+   "Plombier à Lyon, combien de soirées pour la *fiche Google ?*",
+   "Plombier à Lyon, vos soirées partent sur la *fiche Google ?*"
+  ],
+  "voix": [
+   "Le dernier dépannage fini, il reste vos avis.",
+   "Pro en ligne s'en occupe, en pleine journée.",
+   "Et le soir, vous posez enfin la caisse à outils.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 17.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1u99w6016vkb7zls65j6i8",
+   "facebook": "cmx1u99xs016xkb7zp5rrz54p",
+   "instagram": "cmx1u99zu016zkb7zw1lztg6x",
+   "x": "cmx1u9a1r0171kb7z2np8oxll",
+   "youtube": "cmx1u9a400173kb7z4cz2k9qi"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "supp-pressing-swipe-lille",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "pressing",
+  "ville": "Lille",
+  "valeur": "",
+  "accroches": [
+   "Pressing à Lille, la fiche Google d'en face rassure plus ?",
+   "Pressing à Lille, qui répond aux avis de votre fiche Google ?"
+  ],
+  "voix": [
+   "En face, chaque avis a une réponse.",
+   "Pro en ligne répond à chacun de vos avis.",
+   "Et le client vous confie sa chemise.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1u9qdq0175kb7z5v4cfjl3",
+   "facebook": "cmx1u9qf00177kb7ze4q1qft9",
+   "instagram": "cmx1u9qgq0179kb7zcpwqfh8g",
+   "x": "cmx1u9qi2017bkb7ztwlh78lc",
+   "youtube": "cmx1u9qjj017dkb7z9koiqmgc"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "supp-couvreur-swipe-nantes",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "couvreur",
+  "ville": "Nantes",
+  "valeur": "",
+  "accroches": [
+   "Couvreur à Nantes, on passe votre fiche Google après la tempête ?",
+   "Couvreur à Nantes, votre fiche Google montre vos toitures refaites ?"
+  ],
+  "voix": [
+   "Sans photo de toiture, on appelle le suivant.",
+   "Pro en ligne publie vos chantiers de toiture.",
+   "Et après le coup de vent, on vous appelle.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 16.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1ua8dp017fkb7zwbtcg0w4",
+   "facebook": "cmx1ua8f1017hkb7zltly9e05",
+   "instagram": "cmx1ua8gp017jkb7z72sntfir",
+   "x": "cmx1ua8ic017lkb7z9rgn6hnd",
+   "youtube": "cmx1ua8jv017nkb7zo9zwq305"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "supp-fleuriste-cinetique-toulouse",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "fleuriste",
+  "ville": "Toulouse",
+  "valeur": "20h30",
+  "accroches": [
+   "Fleuriste à Toulouse, la soirée file sur la *fiche Google ?*",
+   "Fleuriste à Toulouse, qui publie vos bouquets sur *Google ?*"
+  ],
+  "voix": [
+   "Les seaux rincés, il reste les photos à publier.",
+   "Pro en ligne publie vos bouquets, répond aux avis.",
+   "Et le soir, la boutique fermée, vous soufflez.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 18.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1uarg5017pkb7zon8c6ibt",
+   "facebook": "cmx1uarhd017rkb7zw82duf0v",
+   "instagram": "cmx1uarir017tkb7z4smvt3p8",
+   "x": "cmx1uarkf017vkb7zxyvv4koa",
+   "youtube": "cmx1uarlt017xkb7zk9q2wwdu"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "supp-carrossier-swipe-lorient",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "carrossier",
+  "ville": "Lorient",
+  "valeur": "",
+  "accroches": [
+   "Carrossier à Lorient, où est votre fiche Google ?",
+   "Carrossier à Lorient, votre fiche Google montre vos réparations ?"
+  ],
+  "voix": [
+   "Sans réparation en photo, on passe au suivant.",
+   "Pro en ligne fait vivre votre fiche Google.",
+   "Et le client voit vos carrosseries réparées.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1ubaip017zkb7zb2fbik26",
+   "facebook": "cmx1ubak10181kb7zlog17cdp",
+   "instagram": "cmx1ubalh0183kb7z9b6dal0m",
+   "x": "cmx1uban60185kb7zzovb6d2q",
+   "youtube": "cmx1ubaos0187kb7zp4xxcnx7"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "supp-toiletteur-duel-vannes",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "toiletteur",
+  "ville": "Vannes",
+  "valeur": "",
+  "accroches": [
+   "Toiletteur à Vannes, la *fiche Google* d'à côté rassure ?",
+   "Toiletteur à Vannes, votre *fiche Google* montre vos chiens ?"
+  ],
+  "voix": [
+   "À côté, on voit les chiens tout juste toilettés.",
+   "Pro en ligne publie vos plus belles coupes.",
+   "Et à note égale, on vous choisit, vous.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 1,
+  "duree": 16.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1ubtws0189kb7z810vg1p7",
+   "facebook": "cmx1ubty9018bkb7zllw6h6zn",
+   "instagram": "cmx1ubtzx018dkb7zm5qpakoh",
+   "x": "cmx1ubu1v018fkb7z4jyga6ps",
+   "youtube": "cmx1ubu3m018hkb7zz353yhpq"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "supp-electricien-swipe-brest",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "électricien",
+  "ville": "Brest",
+  "valeur": "",
+  "accroches": [
+   "Électricien à Brest, pourquoi le client garde la fiche Google d'en face ?",
+   "Électricien à Brest, votre fiche Google rassure autant que celle d'en face ?"
+  ],
+  "voix": [
+   "Même note, mais lui montre ses tableaux refaits.",
+   "Pro en ligne publie vos chantiers chaque lundi.",
+   "Et cette fois, le client vous garde, vous.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 17.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1uccm2018jkb7zvdusvxay",
+   "facebook": "cmx1uccnb018lkb7zcvxui1om",
+   "instagram": "cmx1uccon018nkb7z6u7shdif",
+   "x": "cmx1uccq7018pkb7z39hy06t0",
+   "youtube": "cmx1uccrg018rkb7zsnj066jf"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "supp-fromager-semaine-bordeaux",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "fromager",
+  "ville": "Bordeaux",
+  "valeur": "",
+  "accroches": [
+   "Fromager à Bordeaux, la *fiche Google* mange vos soirées ?",
+   "Fromager à Bordeaux, vous lisez vos avis *Google* le soir ?"
+  ],
+  "voix": [
+   "La boutique fermée, restent les photos et les avis.",
+   "Pro en ligne publie vos fromages du moment.",
+   "Et vos soirées redeviennent libres.",
+   "Essayez trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1ucvco018tkb7zc3d1d8yj",
+   "facebook": "cmx1ucvdx018vkb7zj08atr4w",
+   "instagram": "cmx1ucvfv018xkb7z6gbbknvb",
+   "x": "cmx1ucvhm018zkb7znj067fyv",
+   "youtube": "cmx1ucvjf0191kb7zud1ruq0j"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "supp-barbier-swipe-quimper",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "barbier",
+  "ville": "Quimper",
+  "valeur": "",
+  "accroches": [
+   "Barbier à Quimper, votre fiche Google vous attend encore ce soir ?",
+   "Barbier à Quimper, vos soirées passent sur votre fiche Google ?"
+  ],
+  "voix": [
+   "Le salon balayé, les avis s'empilent.",
+   "Pro en ligne publie vos coupes, répond aux avis.",
+   "Et ce soir, la pile est enfin vide.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.0,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1uderd0193kb7zl9j03b7i",
+   "facebook": "cmx1udesl0195kb7zl0inupj2",
+   "instagram": "cmx1udetw0197kb7zd0zrf6e8",
+   "x": "cmx1udevl0199kb7zfdtlsgae",
+   "youtube": "cmx1udewz019bkb7ztnd3zntf"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "supp-menuisier-cinetique-angers",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "menuisier",
+  "ville": "Angers",
+  "valeur": "0",
+  "accroches": [
+   "Menuisier à Angers, vos escaliers sont sur *Google ?*",
+   "Menuisier à Angers, on vous appelle grâce à *Google ?*"
+  ],
+  "voix": [
+   "Sans photo d'escalier posé, on appelle ailleurs.",
+   "Pro en ligne publie vos escaliers et vos placards.",
+   "Et le client vous appelle pour son projet.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.5,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1udxbr019dkb7zjf7eqyhw",
+   "facebook": "cmx1udxd1019fkb7z9of6dg7i",
+   "instagram": "cmx1udxes019hkb7z6fxcv24f",
+   "x": "cmx1udxgc019jkb7zo6pn48qz",
+   "youtube": "cmx1udxj6019lkb7zt3i7k0db"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "supp-macon-duel-montpellier",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "maçon",
+  "ville": "Montpellier",
+  "valeur": "",
+  "accroches": [
+   "Maçon à Montpellier, l'autre *fiche Google* montre ses murs.",
+   "Maçon à Montpellier, quelle *fiche Google* donne confiance ?"
+  ],
+  "voix": [
+   "Chez lui, une terrasse coulée cette semaine.",
+   "Pro en ligne montre vos chantiers chaque lundi.",
+   "Et pour une terrasse, c'est vous qu'on appelle.",
+   "Testez trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.5,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1uegm5019nkb7zbkjnq9tz",
+   "facebook": "cmx1uegne019pkb7zq19b1l82",
+   "instagram": "cmx1uegoz019rkb7z8zzqc5mx",
+   "x": "cmx1uegqk019tkb7z26cckpiy",
+   "youtube": "cmx1uegsa019vkb7zyhnyjanv"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "supp-caviste-cinetique-caen",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "caviste",
+  "ville": "Caen",
+  "valeur": "La cave d'en face",
+  "accroches": [
+   "Caviste à Caen, sa *fiche Google* montre sa sélection.",
+   "Caviste à Caen, votre *fiche Google* donne envie d'entrer ?"
+  ],
+  "voix": [
+   "Chez lui, la sélection de fêtes en photo.",
+   "Pro en ligne publie vos bouteilles chaque lundi.",
+   "Et pour Noël, on pousse votre porte.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 1,
+  "duree": 16.5,
+  "voix_off": true,
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmx1uf09a019xkb7zmu9dq59h",
+   "facebook": "cmx1uf0al019zkb7zoiu7mcwf",
+   "instagram": "cmx1uf0bm01a1kb7zq6f8bxde",
+   "x": "cmx1uf0cv01a3kb7z29sa8hvf",
+   "youtube": "cmx1uf0ei01a5kb7znf1ykng8"
+  },
+  "serie": "supp"
  }
 ]
