@@ -5,10 +5,10 @@
  "metier": "esthéticienne",
  "ville": "Rennes",
  "ambiance": 2,
- "valeur": "22h15",
+ "valeur": "22 h",
  "accroches": [
-  "Esthéticienne à Rennes, encore sur vos *avis Google* ?",
-  "Esthéticienne à Rennes, la *fiche Google* finit vos soirées ?"
+  "Esthéticienne à Rennes, votre *fiche Google* vous retient ?",
+  "Esthéticienne à Rennes, vos soirées filent sur *Google* ?"
  ],
  "voix": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "scene": "Offre",
-   "texte": "Essayez trente jours offerts, le lien est en bio."
+   "texte": "Essayez gratuitement, trente jours offerts, lien en bio."
   }
  ],
  "offre_ligne": "Vos soirées, *rien qu'à vous.*",

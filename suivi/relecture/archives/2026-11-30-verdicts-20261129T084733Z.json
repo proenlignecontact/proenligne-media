@@ -1,0 +1,1061 @@
+{
+ "empreinte": "63414de46e36da59",
+ "verdicts": [
+  {
+   "id": "edf3077",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2bc6dc",
+   "verdict": "ok"
+  },
+  {
+   "id": "ecf0a51",
+   "verdict": "ok"
+  },
+  {
+   "id": "edfa000",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0408de",
+   "verdict": "ok"
+  },
+  {
+   "id": "e324b8c",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb1523c",
+   "verdict": "ok"
+  },
+  {
+   "id": "eaebe1c",
+   "verdict": "ok"
+  },
+  {
+   "id": "e83b715",
+   "verdict": "ok"
+  },
+  {
+   "id": "ead898c",
+   "verdict": "ok"
+  },
+  {
+   "id": "eacd6de",
+   "verdict": "ok"
+  },
+  {
+   "id": "e71ff93",
+   "verdict": "ok"
+  },
+  {
+   "id": "e262454",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3e83bd",
+   "verdict": "ok"
+  },
+  {
+   "id": "eabe6e8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3ea7aa",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9f429a",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea8301e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e065c91",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1da1a7",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee42286",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec79dee",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec23f23",
+   "verdict": "ok"
+  },
+  {
+   "id": "e90edf0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1238f9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e43d311",
+   "verdict": "ok"
+  },
+  {
+   "id": "e61ff11",
+   "verdict": "refuse",
+   "motif": "Critère 12 : le premier commentaire redit le texte Instagram (deux phrases et une photo, la haie taillée, le massif préparé pour l'hiver) au lieu d'apporter une information nouvelle.",
+   "proposition": "Une astuce de plus. Prenez la photo sous le même angle avant et après votre passage, le client voit tout de suite le travail accompli."
+  },
+  {
+   "id": "e6b5064",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed876b9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e66e8b7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5b55c9",
+   "verdict": "refuse",
+   "motif": "Critère 1 : le titre n'a pas de verbe, et « la même fiche Google » ne renvoie à rien qu'on comprenne à la première lecture.",
+   "proposition": "Chaque jeudi, cette fiche Google montre un nouveau chantier"
+  },
+  {
+   "id": "e01f712",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef72eb7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e794094",
+   "verdict": "ok"
+  },
+  {
+   "id": "e03c19b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5fbb45",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8bab09",
+   "verdict": "ok"
+  },
+  {
+   "id": "e642f95",
+   "verdict": "ok"
+  },
+  {
+   "id": "eac0d35",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec899d7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3c1884",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0c749c",
+   "verdict": "ok"
+  },
+  {
+   "id": "e86e262",
+   "verdict": "ok"
+  },
+  {
+   "id": "eff53e6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0f9120",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebc8181",
+   "verdict": "ok"
+  },
+  {
+   "id": "e49a306",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee623ce",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1dcc7f",
+   "verdict": "ok"
+  },
+  {
+   "id": "edc89b2",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8efd53",
+   "verdict": "ok"
+  },
+  {
+   "id": "e866f63",
+   "verdict": "ok"
+  },
+  {
+   "id": "e89ab45",
+   "verdict": "ok"
+  },
+  {
+   "id": "e714558",
+   "verdict": "refuse",
+   "motif": "Critère 12 : le premier commentaire redit le texte (une photo et quelques lignes, le conseil contre le gel, le chantier terminé) sans rien apporter de neuf.",
+   "proposition": "Un exemple de publication pour cette semaine. « Robinet extérieur purgé et protégé avant les gelées, chez un client du quartier. » Une photo du robinet, et c'est prêt."
+  },
+  {
+   "id": "e7c1c8c",
+   "verdict": "refuse",
+   "motif": "Critère 2 : la question finale propose « Oui, une fois, ou jamais » alors que le visuel propose « de temps en temps », « une fois, il y a longtemps » et « jamais ». En plus, « Oui, une fois » peut se lire comme une seule réponse.",
+   "proposition": "Sur votre fiche Google, il existe une rubrique pour publier des actualités. Beaucoup de plombiers ne l'ont jamais ouverte.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche « plombier » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Elle peut aussi montrer de petites publications, avec une photo et deux phrases.\n\nUn ballon d'eau chaude remplacé, un conseil contre le gel, un chantier terminé. Le client qui compare voit une entreprise qui travaille en ce moment.\n\nEt vous, vous avez déjà publié une actualité sur votre fiche Google ? De temps en temps, une fois, ou jamais ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile"
+  },
+  {
+   "id": "e0c2717",
+   "verdict": "ok"
+  },
+  {
+   "id": "e492975",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2fd4b0",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed8d4a2",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2e6c16",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea83395",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef5c2a4",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed838a2",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee2141b",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea6d47d",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb97148",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2c6fc2",
+   "verdict": "ok"
+  },
+  {
+   "id": "e95f58d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e901c7d",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee99242",
+   "verdict": "ok"
+  },
+  {
+   "id": "e261881",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8950d1",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef35930",
+   "verdict": "refuse",
+   "motif": "Critère 1 : « les avis attendent le soir » est ambigu, on ne comprend pas si les avis attendent jusqu'au soir ou s'ils attendent une réponse le soir.",
+   "proposition": "Coiffeuse à Angers, le soir, les avis de votre fiche Google vous attendent ?"
+  },
+  {
+   "id": "ee4a497",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 4 : « Les photos à publier, les avis à lire, les horaires à corriger. » est une suite de noms sans verbe, et la légende n'explique jamais ce qu'est la fiche Google.",
+   "proposition": "Coiffeuse à Angers, pendant que le salon ferme, les avis de votre fiche Google attendent une réponse.\nVotre fiche Google, c'est ce que les clientes voient sur Google Maps avant de choisir un salon. Entre les photos à publier et les avis à lire, la soirée y passe vite.\n\n#FicheGoogle #Coiffeuse #Angers\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "e741b0d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e141a0d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e120b2d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e38ef13",
+   "verdict": "refuse",
+   "motif": "Critère 1 : l'accroche est télégraphique, « le salon fermé, encore les avis de votre fiche Google ? » n'a pas de verbe et bute quand on la dit.",
+   "proposition": "Coiffeuse à Angers, vous finissez vos soirées sur votre *fiche Google* ?"
+  },
+  {
+   "id": "e5d5133",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee2292e",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea23b9f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e710746",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec6e589",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1535d9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e60c6ac",
+   "verdict": "refuse",
+   "motif": "Critère 4 (règle n°1) : dans la variante B, ni l'accroche affichée ni l'accroche dite ne nomment la « fiche Google », et aucune ligne de voix ne la nomme non plus.",
+   "proposition": "Maçon à Bordeaux, vos *chantiers* sont sur votre fiche Google ?"
+  },
+  {
+   "id": "eab85a9",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebfe343",
+   "verdict": "ok"
+  },
+  {
+   "id": "eed7924",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2ceb80",
+   "verdict": "refuse",
+   "motif": "Critère 3 : « et il appelle » promet comme certain un appel obtenu grâce à Proenligne, ce qui est un résultat invérifiable.",
+   "proposition": "Le client voit que vous travaillez en ce moment."
+  },
+  {
+   "id": "e13d804",
+   "verdict": "ok"
+  },
+  {
+   "id": "e801975",
+   "verdict": "ok"
+  },
+  {
+   "id": "e848b5b",
+   "verdict": "refuse",
+   "motif": "Critère 4 (règle n°1) : dans la variante B, ni l'accroche affichée ni l'accroche dite ne nomment la « fiche Google ».",
+   "proposition": "On trouve votre *fiche Google* ?"
+  },
+  {
+   "id": "e189936",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6b47cb",
+   "verdict": "refuse",
+   "motif": "Critère 4 (règle n°1) : l'accroche dite de la variante B ne nomme pas la « fiche Google », et l'accroche affichée non plus.",
+   "proposition": "Serrurier à Quimper, en urgence, on trouve votre fiche Google ?"
+  },
+  {
+   "id": "ead9054",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0cd16f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e713ccc",
+   "verdict": "refuse",
+   "motif": "Critère 3 : « tombe sur vous » promet que le client trouve l'entreprise grâce à Proenligne, une promesse invérifiable sur la visibilité dans Google.",
+   "proposition": "Et le client bloqué dehors lit vos réponses aux avis."
+  },
+  {
+   "id": "e95f1b7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e65f8e7",
+   "verdict": "refuse",
+   "motif": "Critère 1. « En urgence, vous sortez sur Google ? » est une ellipse ambiguë, « en urgence » semble se rapporter au serrurier et « sortir sur Google » ne dit pas clairement qu'on parle d'apparaître quand un client cherche (même tournure dans l'accroche dite B de la vidéo, e6b47cb).",
+   "proposition": "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?"
+  },
+  {
+   "id": "e582fc2",
+   "verdict": "ok"
+  },
+  {
+   "id": "eecf985",
+   "verdict": "refuse",
+   "motif": "Critère 1. Même ellipse ambiguë que l'accroche, « en urgence, vous sortez sur Google » se comprend mal lu froidement.",
+   "proposition": "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?"
+  },
+  {
+   "id": "ef42b6d",
+   "verdict": "refuse",
+   "motif": "Critère 1 (première ligne ambiguë, « en urgence, vous sortez sur Google ») et critère 3 (« appelle l'une des premières fiches Google » présenté comme une certitude, le post du 1er décembre dit « souvent »).",
+   "proposition": "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?\nIl ouvre Google Maps et appelle souvent l'une des premières fiches Google qu'il voit.\n\n#FicheGoogle #Serrurier #Quimper\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "e5c1d24",
+   "verdict": "ok"
+  },
+  {
+   "id": "e38da36",
+   "verdict": "refuse",
+   "motif": "Critères 12 et 2. « Une idée de plus » redit l'idée n°2 (conseil de conduite de saison, brouillard déjà cité dans la slide 3 et sur LinkedIn), ce n'est donc ni un complément ni une idée de plus.",
+   "proposition": "Une idée de plus. Une photo de la nouvelle voiture d'apprentissage ou d'un moniteur qui arrive dans l'équipe fait aussi une bonne publication sur votre fiche Google."
+  },
+  {
+   "id": "e931881",
+   "verdict": "ok"
+  },
+  {
+   "id": "e184265",
+   "verdict": "refuse",
+   "motif": "Critère 11 (le texte d'un contenu utile ne se termine par aucune question) et critère 1 (« la rubrique reste vide » renvoie à une rubrique jamais expliquée).",
+   "proposition": "Que publier sur la fiche Google d'une auto-école quand il ne se passe rien de nouveau ?\nBeaucoup de gérants se posent la question, et aucune publication n'apparaît sur leur fiche Google.\n\nLa fiche Google, c'est ce que Google affiche quand on cherche « auto-école » dans sa ville, avec la note, les avis, les horaires et le téléphone. Les familles la consultent souvent avant une inscription.\n\nElle peut aussi afficher des publications, comme de courtes actualités. Voici trois idées simples, qui demandent peu de préparation.\n\nAnnoncer les prochaines sessions de code ou les stages de vacances.\nPartager un conseil de conduite de saison, pour le brouillard ou la nuit qui tombe tôt.\nFéliciter un élève reçu, avec son accord.\n\nPour un parent qui compare deux auto-écoles, une fiche Google qui donne des nouvelles montre une équipe présente.\n\nProenligne s'en occupe chaque semaine, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis. Essayez Proenligne gratuitement, 30 jours offerts, sans engagement.\n\nLaquelle de ces trois idées publieriez-vous en premier ?\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #AutoEcole #TPE"
+  },
+  {
+   "id": "e2ca959",
+   "verdict": "ok"
+  },
+  {
+   "id": "e984026",
+   "verdict": "refuse",
+   "motif": "Critère 10. « Quoi publier » est une tournure familière incorrecte en tête de phrase (on écrit « Que publier », comme dans l'accroche), et la question n'a pas de point d'interrogation.",
+   "proposition": "Que publier sur votre fiche Google cette semaine ?"
+  },
+  {
+   "id": "e495466",
+   "verdict": "ok"
+  },
+  {
+   "id": "eae2cdc",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec3d27b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e877866",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea36efd",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed73ab3",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4befa7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e47fcef",
+   "verdict": "ok"
+  },
+  {
+   "id": "e89cc55",
+   "verdict": "ok"
+  },
+  {
+   "id": "eedc4df",
+   "verdict": "ok"
+  },
+  {
+   "id": "e308164",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3b4fd5",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0bb142",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7c656a",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0adbcb",
+   "verdict": "refuse",
+   "motif": "Critère 1. Sans la réplique du client, « sa fiche Google » n'a pas d'antécédent, on croit que « Chauffagiste » désigne le lecteur, et « à note égale » arrive sans explication.",
+   "proposition": "Chauffagiste, votre concurrent montre son travail sur sa fiche Google. Et la vôtre ?"
+  },
+  {
+   "id": "e426e95",
+   "verdict": "refuse",
+   "motif": "Critère 1. Sans la réplique du client, « sa fiche Google » n'a pas d'antécédent et le titre semble parler du lecteur lui-même.",
+   "proposition": "Chauffagiste à Montpellier, votre concurrent montre son travail sur Google. Et vous ?"
+  },
+  {
+   "id": "ed24376",
+   "verdict": "refuse",
+   "motif": "Critère 1 (« Même note sur Google Maps. » est une phrase télégraphique sans verbe) et critère 3 (« Le client appelle celui… » présenté comme une certitude).",
+   "proposition": "« Lui, au moins, on voit ses chaudières. » Chauffagiste à Montpellier, sa fiche Google montre son travail, et la vôtre ?\nSur Google Maps, deux chauffagistes ont la même note. Le client appelle souvent celui dont la fiche Google montre des chantiers récents.\n\n#FicheGoogle #Chauffagiste #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "e3e49ea",
+   "verdict": "refuse",
+   "motif": "Critère 1 (« Deux fiches Google, la même note. » est un fragment télégraphique, et la fiche Google n'est pas vraiment expliquée) et critère 3 (« Il appelle celui qu'il voit au travail » présenté comme une certitude).",
+   "proposition": "« Lui, au moins, on voit ses chaudières. » Chauffagiste à Montpellier, sa fiche Google montre son travail, et la vôtre ?\n\nLe client compare deux chauffagistes sur Google Maps. Chacun a sa fiche Google, avec la note, les photos et le téléphone, et les deux ont la même note. L'une montre des chaudières posées cette semaine. L'autre n'a rien de neuf depuis longtemps.\n\nIl ne connaît aucun des deux. Il appelle souvent celui qu'il voit au travail.\n\nQuelle installation récente aimeriez-vous montrer sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Chauffagiste #Chauffage #Montpellier #ReferencementLocal"
+  },
+  {
+   "id": "e3d37a0",
+   "verdict": "refuse",
+   "motif": "Critère 1. La première ligne, sans la réplique du client, laisse « sa fiche Google » sans antécédent (on croit que le chauffagiste interpellé est « il »).",
+   "proposition": "Chauffagiste à Montpellier, votre concurrent montre son travail sur sa fiche Google. Et la vôtre ?\n\nLa fiche Google, c'est ce que le client voit quand il cherche « chauffagiste » sur Google ou Google Maps, avec les photos, les avis et le téléphone. Quand deux notes se valent, il regarde souvent les photos.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et répond à chaque avis.\n\nQuelle est la photo la plus récente de votre fiche Google ?\n\n#FicheGoogle #Chauffagiste #Montpellier"
+  },
+  {
+   "id": "e7257ac",
+   "verdict": "ok"
+  },
+  {
+   "id": "e672c78",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0f8c44",
+   "verdict": "ok"
+  },
+  {
+   "id": "ecf8dca",
+   "verdict": "ok"
+  },
+  {
+   "id": "e90d7d3",
+   "verdict": "ok"
+  },
+  {
+   "id": "eca405e",
+   "verdict": "refuse",
+   "motif": "Critère 1. « La même fiche Google » renvoie à une fiche Google que la 1re image n'a pas encore montrée, et le titre n'a pas de verbe.",
+   "proposition": "Cette fiche Google affiche maintenant les horaires des fêtes"
+  },
+  {
+   "id": "ea36ce2",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed8e4ff",
+   "verdict": "ok"
+  },
+  {
+   "id": "e44c2ef",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebaea76",
+   "verdict": "ok"
+  },
+  {
+   "id": "e917d5f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e507d44",
+   "verdict": "ok"
+  },
+  {
+   "id": "e477c05",
+   "verdict": "ok"
+  },
+  {
+   "id": "edd23fa",
+   "verdict": "ok"
+  },
+  {
+   "id": "e04da51",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6f2f74",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2e5f9e",
+   "verdict": "refuse",
+   "motif": "Critère 1 (« Un institut qui tient sa fiche Google à jour. » est un fragment sans verbe principal), critère 3 et critère 2 (« elle réserve son soin sans avoir à appeler » suppose une réservation en ligne dont rien ne parle, alors que le texte Instagram dit qu'elle vérifie l'heure et vient).",
+   "proposition": "Elle voit un institut qui tient sa fiche Google à jour, et elle vient sans hésiter."
+  },
+  {
+   "id": "e522863",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee842ea",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2a8499",
+   "verdict": "ok"
+  },
+  {
+   "id": "edeea33",
+   "verdict": "ok"
+  },
+  {
+   "id": "e00c2dc",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5dacf4",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7c3f97",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3fa2a2",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5dcf2c",
+   "verdict": "ok"
+  },
+  {
+   "id": "e515894",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee0c7eb",
+   "verdict": "refuse",
+   "motif": "Critère 1 (« Votre vitrine sur Google ? » est un télégramme sans verbe) et critère 4 (l'accroche affichée ne nomme pas la fiche Google).",
+   "proposition": "Votre *fiche Google* montre votre vitrine ?"
+  },
+  {
+   "id": "e592234",
+   "verdict": "refuse",
+   "motif": "Critère 1 (« Votre pain, sur Google ? » est un télégramme sans verbe) et critère 4 (l'accroche affichée ne nomme pas la fiche Google).",
+   "proposition": "Votre pain donne faim sur votre *fiche Google* ?"
+  },
+  {
+   "id": "eba4af3",
+   "verdict": "ok"
+  },
+  {
+   "id": "e501288",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec31fe6",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed3a9af",
+   "verdict": "ok"
+  },
+  {
+   "id": "e749336",
+   "verdict": "refuse",
+   "motif": "Critère 3. « C'est votre vitrine qu'on choisit » présente comme certain un résultat que Proenligne ne promet pas.",
+   "proposition": "Et sur Google, votre vitrine donne envie d'entrer."
+  },
+  {
+   "id": "e84119b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2edace",
+   "verdict": "refuse",
+   "motif": "Critère 4 (l'accroche A ne nomme pas la fiche Google, alors que le texte à l'écran de la vidéo doit la nommer) et critère 1 (dite seule, « son travail » n'a pas d'antécédent et la phrase ne s'adresse pas au chauffagiste).",
+   "proposition": "Chauffagiste à Montpellier, votre concurrent montre son travail sur sa *fiche Google*. Et vous ?"
+  },
+  {
+   "id": "ed0085f",
+   "verdict": "refuse",
+   "motif": "Critère 1. « Sa fiche Google vit » est une image obscure, « sa » n'a pas d'antécédent quand l'accroche est dite, et « Et vous ? » ne répond pas à « sa fiche Google » (il faudrait « Et la vôtre ? »).",
+   "proposition": "Chauffagiste à Montpellier, la *fiche Google* de votre concurrent montre ses chantiers. Et la vôtre ?"
+  },
+  {
+   "id": "e3144c3",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef5d9f9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e45e714",
+   "verdict": "ok"
+  },
+  {
+   "id": "e119f1a",
+   "verdict": "refuse",
+   "motif": "Critère 3. « C'est vous qu'on appelle » promet un résultat comme une certitude, ce que Proenligne ne promet pas (photo le lundi, publication le jeudi, réponse aux avis).",
+   "proposition": "Et le client voit aussi votre travail."
+  },
+  {
+   "id": "e584a22",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef6a4d7",
+   "verdict": "refuse",
+   "motif": "Critère 1. « Sa » n'a pas d'antécédent (le lecteur, interpellé par « Chauffagiste à Montpellier », ne sait pas de qui on parle) et « sa fiche Google vit » est une image floue lue seule.",
+   "proposition": "Chauffagiste à Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?"
+  },
+  {
+   "id": "e25776e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6bb402",
+   "verdict": "refuse",
+   "motif": "Critère 1. Même accroche que le post, « sa » sans antécédent et « vit » trop vague pour être compris seul.",
+   "proposition": "Chauffagiste à Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?"
+  },
+  {
+   "id": "eea2b08",
+   "verdict": "refuse",
+   "motif": "Critère 1. « Même note sur Google Maps. » est un télégramme sans verbe, et « L'une… l'autre rien de neuf » laisse deviner de quelles fiches Google on parle.",
+   "proposition": "Chauffagiste à Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?\nLa fiche Google, c'est ce qui s'affiche quand un client cherche « chauffagiste » sur Google Maps. À note égale, il voit d'un côté des chaudières posées cette semaine, et de l'autre aucune photo récente.\n\n#FicheGoogle #Chauffagiste #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "e4f0088",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed49424",
+   "verdict": "refuse",
+   "motif": "Critère 12. Le premier commentaire redit la validation des réponses aux avis négatifs, déjà dans le texte Instagram et sur la slide 4, au lieu d'apporter un complément.",
+   "proposition": "Un exemple de publication du jeudi. « Cette semaine, l'équipe a installé une chaudière neuve dans une maison de famille. Merci pour l'accueil. » 30 jours offerts, le lien est en bio."
+  },
+  {
+   "id": "ed786d7",
+   "verdict": "ok"
+  },
+  {
+   "id": "eeab1cb",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5de0e3",
+   "verdict": "refuse",
+   "motif": "Critère 1. Le titre du visuel n'a pas de verbe (les titres de visuel doivent avoir un sujet et un verbe).",
+   "proposition": "Trois gestes par semaine font vivre votre fiche Google"
+  },
+  {
+   "id": "ee9530d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e921686",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea94f8c",
+   "verdict": "refuse",
+   "motif": "Critère 1. « validée par vous si négatif » est une ellipse qui se lit mal (c'est l'avis qui est négatif, pas la réponse).",
+   "proposition": "Une réponse à chaque avis, que vous validez si l'avis est négatif"
+  },
+  {
+   "id": "ea74e50",
+   "verdict": "refuse",
+   "motif": "Critère 1. Titre de slide sans verbe, en style télégraphique.",
+   "proposition": "Le lundi, on montre votre travail"
+  },
+  {
+   "id": "eda5c6f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6e6c4b",
+   "verdict": "refuse",
+   "motif": "Critère 1. Titre de slide sans verbe, en style télégraphique.",
+   "proposition": "Le jeudi, une actualité est publiée"
+  },
+  {
+   "id": "e13daa5",
+   "verdict": "ok"
+  },
+  {
+   "id": "edcbcc6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7f8230",
+   "verdict": "ok"
+  },
+  {
+   "id": "e667a55",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea714e8",
+   "verdict": "ok"
+  },
+  {
+   "id": "effd4fc",
+   "verdict": "ok"
+  },
+  {
+   "id": "e57589c",
+   "verdict": "refuse",
+   "motif": "Critère 10. L'apostrophe « Thomas » doit être encadrée de virgules (« Merci, Thomas, pour… »).",
+   "proposition": "Un exemple de réponse à un avis. « Merci, Thomas, pour votre confiance, et bonne route avec votre embrayage tout neuf. » Le client qui lit voit un garage qui suit ses clients."
+  },
+  {
+   "id": "ef04555",
+   "verdict": "refuse",
+   "motif": "Critère 1. « Garagiste, en panne, le client… » se lit comme si le garagiste était en panne ; l'ellipse est ambiguë.",
+   "proposition": "Garagiste, quand sa voiture tombe en panne, le client compare les fiches Google. Qui appelle-t-il ?"
+  },
+  {
+   "id": "e6a3593",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef27e1b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8e234c",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4a85cc",
+   "verdict": "refuse",
+   "motif": "Critère 1. La première ligne « Garagiste à Tours, en panne, le client… » est ambiguë (qui est en panne ?).",
+   "proposition": "Garagiste à Tours, quand sa voiture tombe en panne, le client compare les fiches Google. Qui appelle-t-il ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos et le bouton Appeler. C'est elle qu'on regarde avant de vous appeler.\n\nProenligne publie une photo de votre atelier le lundi, une actualité le jeudi, et répond à chaque avis.\n\nQue regardez-vous en premier sur la fiche Google d'un garage ?\n\n#FicheGoogle #Garagiste #Tours"
+  },
+  {
+   "id": "ec32694",
+   "verdict": "refuse",
+   "motif": "Critère 1. Le développement n'est qu'une suite de groupes nominaux sans verbe (« Deux garages sur Google Maps, la même note. Sur l'une des fiches Google, des photos anciennes… »), et la fiche Google n'y est pas expliquée (critère 4).",
+   "proposition": "Garagiste à Tours, une voiture tombe en panne et le client fait défiler les fiches Google. Il appelle laquelle ?\n\nSur Google Maps, chaque garage a sa fiche Google, l'encadré avec la note, les photos et les avis. Ici, deux garages ont la même note. Le premier n'a que des photos anciennes et laisse ses avis sans réponse. Le second montre son atelier cette semaine et remercie sous chaque avis.\n\nLe client ne connaît ni l'un ni l'autre. Il appelle souvent celui qui a l'air de s'occuper de ses clients.\n\nCombien d'avis de votre fiche Google attendent une réponse ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Garagiste #Garage #Tours #ReferencementLocal"
+  },
+  {
+   "id": "ec10b85",
+   "verdict": "refuse",
+   "motif": "Critère 2. L'accroche annonce « la plus belle photo » alors que le quiz et le visuel demandent laquelle « rassure le plus » ; la bonne réponse (une chaudière posée) n'est pas la plus belle.",
+   "proposition": "La photo qui rassure le plus sur une fiche Google de chauffagiste n'est pas toujours celle qu'on croit. Voici le petit quiz du dimanche."
+  },
+  {
+   "id": "e96128e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9994c4",
+   "verdict": "refuse",
+   "motif": "Critère 2. La première ligne parle de « la plus belle photo » alors que la question du quiz porte sur celle qui rassure le plus.",
+   "proposition": "La photo qui rassure le plus sur une fiche Google de chauffagiste n'est pas toujours celle qu'on croit. Voici le petit quiz du dimanche.\n\nAvant d'appeler, le client ouvre votre fiche Google sur Google Maps, l'encadré avec la note, les avis et les photos. Ce sont souvent les photos qu'il regarde en premier.\n\nA. Le logo sur la camionnette.\nB. Une chaudière posée cette semaine.\nC. Une photo d'un catalogue.\n\nLaquelle rassure le plus ? Réponse dans le carrousel. Et vous, A, B ou C ?\n\n#FicheGoogle #Chauffagiste #Chauffage #ReferencementLocal #GoogleBusinessProfile"
+  },
+  {
+   "id": "eaad5d4",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea1d138",
+   "verdict": "ok"
+  },
+  {
+   "id": "efa1682",
+   "verdict": "ok"
+  },
+  {
+   "id": "eaa19b1",
+   "verdict": "ok"
+  },
+  {
+   "id": "efa9d19",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1a9fed",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebf30aa",
+   "verdict": "ok"
+  },
+  {
+   "id": "edc885d",
+   "verdict": "ok"
+  },
+  {
+   "id": "eef6d1c",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 10. Titre sans verbe et question sans point d'interrogation.",
+   "proposition": "Le logo ne suffit pas"
+  },
+  {
+   "id": "ed3156f",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee813ed",
+   "verdict": "refuse",
+   "motif": "Critère 1. Titre de slide sans verbe.",
+   "proposition": "La photo de catalogue ne trompe personne"
+  },
+  {
+   "id": "e44219b",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb5b6db",
+   "verdict": "ok"
+  },
+  {
+   "id": "e819133",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea9738a",
+   "verdict": "refuse",
+   "motif": "Critère 1. « pendant que la cabine refroidit » est une image obscure pour une esthéticienne (une cabine de soins ne refroidit pas), et elle contredit la vidéo qui dit « la cabine est rangée » (critère 2).",
+   "proposition": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?"
+  },
+  {
+   "id": "e17eb71",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8000cd",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef06a0d",
+   "verdict": "refuse",
+   "motif": "Critère 1. « encore le soir sur votre fiche Google ? » n'a pas de verbe ; c'est une ellipse.",
+   "proposition": "Esthéticienne à Rennes, vous passez encore vos soirées sur votre fiche Google ?"
+  },
+  {
+   "id": "e5eea8c",
+   "verdict": "refuse",
+   "motif": "Critère 1. Même première ligne obscure (« la cabine refroidit »).",
+   "proposition": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\nEt la soirée file sur le téléphone.\n\n#FicheGoogle #Estheticienne #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "ecf92fc",
+   "verdict": "refuse",
+   "motif": "Critère 1. Même première ligne obscure (« la cabine refroidit »), qui contredit aussi « une fois la cabine rangée » plus bas (critère 2).",
+   "proposition": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nVotre fiche Google, c'est ce que voit une cliente quand elle cherche un institut sur Google Maps, avec vos photos, vos avis et vos horaires. Elle lit vos réponses avant de réserver.\n\nAlors le soir, une fois la cabine rangée, vous répondez. Un avis, puis un autre, puis une photo à publier. Et la soirée y passe.\n\nVous gardez un moment fixe pour vos avis, ou vous répondez au fil de l'eau ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
+  },
+  {
+   "id": "e907c9d",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb216c0",
+   "verdict": "refuse",
+   "motif": "Critère 1. Même première ligne obscure (« la cabine refroidit »).",
+   "proposition": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nAvant de réserver, beaucoup de clientes lisent la fiche Google de l'institut, ce que Google affiche avec les photos, les avis et les horaires. Elles regardent aussi si vous répondez.\n\nRépondre prend peu de temps à chaque fois. Mis bout à bout, ce sont souvent des soirées entières.\n\nCombien de soirées par semaine donnez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
+  },
+  {
+   "id": "e968cd6",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 4. Accroche sans verbe (« encore sur vos avis Google ? »), et elle ne nomme pas la fiche Google.",
+   "proposition": "Esthéticienne à Rennes, vous répondez encore aux avis de votre *fiche Google* ?"
+  },
+  {
+   "id": "e9e52ef",
+   "verdict": "refuse",
+   "motif": "Critère 1. « la fiche Google finit vos soirées » est ambigu (elle les termine ? elle les occupe ?) et « la » ne dit pas de quelle fiche Google il s'agit.",
+   "proposition": "Esthéticienne à Rennes, votre *fiche Google* vous prend vos soirées ?"
+  },
+  {
+   "id": "ebfdc15",
+   "verdict": "refuse",
+   "motif": "Critère 10. Une heure s'écrit « 22 h 15 » en français ; de plus 15 ne fait pas partie des chiffres autorisés par les règles éditoriales, on garde « 22 h ».",
+   "proposition": "22 h"
+  },
+  {
+   "id": "ec62051",
+   "verdict": "ok"
+  },
+  {
+   "id": "efb960f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2cc9be",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed01eb1",
+   "verdict": "refuse",
+   "motif": "Critère 1. « Essayez trente jours offerts » bute à l'oral, le verbe n'a pas de complément logique.",
+   "proposition": "Essayez gratuitement, trente jours offerts, lien en bio."
+  },
+  {
+   "id": "e694482",
+   "verdict": "refuse",
+   "motif": "Critère 1. « Garagiste à Tours, en panne, on fait défiler… » est une ellipse ambiguë (qui est en panne ?).",
+   "proposition": "Garagiste à Tours, quand on tombe en panne, on fait défiler les *fiches Google*. On appelle qui ?"
+  },
+  {
+   "id": "eef6467",
+   "verdict": "refuse",
+   "motif": "Critère 1. « des avis sans réponse, et on passe votre fiche Google ? » est elliptique et ne se comprend pas à la première lecture.",
+   "proposition": "Garagiste à Tours, vos avis restent sans réponse sur votre *fiche Google* ?"
+  },
+  {
+   "id": "e6219c2",
+   "verdict": "ok"
+  },
+  {
+   "id": "eeb04f2",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed17ddf",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2b764c",
+   "verdict": "ok"
+  }
+ ]
+}

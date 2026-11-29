@@ -8,7 +8,7 @@
  "valeur": "0",
  "accroches": [
   "Maçon à Bordeaux, votre *fiche Google* reste muette ?",
-  "Maçon à Bordeaux, vos *chantiers* sont sur Google ?"
+  "Maçon à Bordeaux, votre *fiche Google* montre vos chantiers ?"
  ],
  "voix": [
   {
@@ -21,7 +21,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Le client voit que vous travaillez, et il appelle.",
+   "texte": "Le client voit que vous travaillez en ce moment.",
    "ancre": 3.0
   },
   {

@@ -7,8 +7,12 @@
  "ambiance": 2,
  "valeur": "Celui d'à côté",
  "accroches": [
-  "Chauffagiste à Montpellier, on voit son travail sur *Google*.",
-  "Chauffagiste à Montpellier, sa *fiche Google* vit. Et vous ?"
+  "Chauffagiste à Montpellier, sa *fiche Google* rassure plus ?",
+  "Chauffagiste à Montpellier, et votre *fiche Google* à vous ?"
+ ],
+ "accroches_dites": [
+  "Chauffagiste à Montpellier, la fiche Google de votre concurrent rassure plus que la vôtre ?",
+  "Chauffagiste à Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?"
  ],
  "voix": [
   {
@@ -21,7 +25,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et cette fois, c'est vous qu'on appelle.",
+   "texte": "Et le client voit aussi votre travail.",
    "ancre": 3.0
   },
   {

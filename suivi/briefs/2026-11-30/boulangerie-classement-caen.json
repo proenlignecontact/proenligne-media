@@ -8,12 +8,12 @@
  "entreprise": "",
  "lieu": "",
  "accroches": [
-  "Votre vitrine sur *Google* ?",
-  "Votre pain, sur *Google* ?"
+  "*Google* montre vos pains ?",
+  "Google montre vos *tartes* ?"
  ],
  "accroches_dites": [
-  "Boulangerie à Caen, votre vitrine se voit sur Google ?",
-  "Boulangerie à Caen, votre pain se voit sur votre fiche Google ?"
+  "Boulangerie à Caen, votre fiche Google montre-t-elle vos pains ?",
+  "Boulangerie à Caen, vos tartes se voient sur votre fiche Google ?"
  ],
  "voix": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et sur Google, c'est votre vitrine qu'on choisit.",
+   "texte": "Et sur Google, votre vitrine donne envie d'entrer.",
    "ancre": 3.0
   },
   {

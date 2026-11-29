@@ -7,8 +7,8 @@
  "ambiance": 1,
  "entreprise": "",
  "accroches": [
-  "Garagiste à Tours, en panne, on fait défiler les fiches Google. On appelle qui ?",
-  "Garagiste à Tours, des avis sans réponse, et on passe votre fiche Google ?"
+  "Garagiste à Tours, en cas de panne, quelle fiche Google appelle-t-on ?",
+  "Garagiste à Tours, vos avis restent sans réponse sur votre fiche Google ?"
  ],
  "voix": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "scene": "Offre",
-   "texte": "Lien en bio, trente jours offerts pour tester."
+   "texte": "Lien en bio, trente jours offerts."
   }
  ],
  "offre_ligne": "Des avis qui *ont une réponse.*",

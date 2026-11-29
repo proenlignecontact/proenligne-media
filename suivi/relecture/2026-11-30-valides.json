@@ -1,0 +1,713 @@
+{
+ "lundi": "2026-11-30",
+ "valides": {
+  "2026-11-30 13:00|plan|accroche": {
+   "h": "ced36a18ea5d",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|premier_commentaire": {
+   "h": "63bb9b18a472",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|texte instagram": {
+   "h": "7b46b5e284a1",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel surtitre": {
+   "h": "f4f9f3be7fd6",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel titre": {
+   "h": "d35e12ac5943",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel question": {
+   "h": "1cc5c0adfb41",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel point 1": {
+   "h": "83eb067eb9e4",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel point 2": {
+   "h": "5c7d497ec626",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel point 3": {
+   "h": "51d27ca5f95d",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 2 titre": {
+   "h": "85a25727c36b",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 2 texte": {
+   "h": "8587c95eebd5",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 3 titre": {
+   "h": "25cd932ed4aa",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 3 texte": {
+   "h": "20983fb7b6bf",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 4 titre": {
+   "h": "cbc040b5e548",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 4 texte": {
+   "h": "c162f5ebd032",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 5 titre": {
+   "h": "c05f95d5854c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 13:00|plan|visuel slide 5 texte": {
+   "h": "830db3e0995e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|accroche": {
+   "h": "9909fac56147",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|premier_commentaire": {
+   "h": "20a1b49ca884",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|youtube_title": {
+   "h": "afdb41374fd2",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|tiktok_title": {
+   "h": "267a1f09c110",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|texte tiktok": {
+   "h": "ba2621a2fa32",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|texte instagram": {
+   "h": "537880a11c41",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|texte youtube": {
+   "h": "45c0582f6b71",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|plan|texte facebook": {
+   "h": "925e59b69fca",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|accroche": {
+   "h": "10800bce7a45",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|texte instagram": {
+   "h": "c2fb79256de1",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|texte linkedin": {
+   "h": "2444cd9e455c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel surtitre": {
+   "h": "a4a21cb7ec10",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel question": {
+   "h": "a038677603cf",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel carte enseigne": {
+   "h": "d28ed41cba90",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel carte metier": {
+   "h": "8ef69ad3c131",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel carte avant": {
+   "h": "cdc8e5edcc0d",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel carte apres": {
+   "h": "ec885d8ec0b4",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 2 titre": {
+   "h": "915789bbbe20",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 2 texte": {
+   "h": "17ee033b11cd",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 3 titre": {
+   "h": "773de25e3c02",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 3 texte": {
+   "h": "3998a8823ec3",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 4 titre": {
+   "h": "275c01ab0bf6",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 4 texte": {
+   "h": "e68622552bfe",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 5 titre": {
+   "h": "df0dc714a578",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 13:00|plan|visuel slide 5 texte": {
+   "h": "9e0ef1f7bffe",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|accroche": {
+   "h": "50632f9bf921",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|premier_commentaire": {
+   "h": "5caa63960b16",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|youtube_title": {
+   "h": "677e6e405789",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|tiktok_title": {
+   "h": "20be162e62c9",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|texte tiktok": {
+   "h": "e84fbb6c0c0f",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|texte instagram": {
+   "h": "2e209c945a76",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|texte youtube": {
+   "h": "2be28baef5d7",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|plan|texte facebook": {
+   "h": "3c641cbfc52c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|accroche": {
+   "h": "962553524da3",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel surtitre": {
+   "h": "af44aadb17d8",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel titre": {
+   "h": "ba576560cd1f",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel question": {
+   "h": "48fd04698573",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel réponse 1": {
+   "h": "db7867f2a845",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel réponse 2": {
+   "h": "a9524580e844",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel réponse 3": {
+   "h": "2b1e2fc44f61",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 2 titre": {
+   "h": "51f6631348a4",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 2 texte": {
+   "h": "b038d60de392",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 3 titre": {
+   "h": "572b81c68460",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 3 texte": {
+   "h": "1dc8897d1df7",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 4 titre": {
+   "h": "839fd1a62a6e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 4 texte": {
+   "h": "4cbd2822d990",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 5 titre": {
+   "h": "2d6aed026724",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 13:00|plan|visuel slide 5 texte": {
+   "h": "15757410ba4f",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|plan|accroche": {
+   "h": "c562b05d77bd",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|plan|premier_commentaire": {
+   "h": "0f14fd8a5fdb",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|plan|youtube_title": {
+   "h": "8645c325ecad",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|plan|texte instagram": {
+   "h": "767ada4e7c71",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|plan|texte youtube": {
+   "h": "93878a3edbed",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|plan|texte facebook": {
+   "h": "46ec81cde59d",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|brief:coiffeuse-swipe-soirees-angers|accroche B": {
+   "h": "9e48dfebd1ec",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|brief:coiffeuse-swipe-soirees-angers|voix 1 (Probleme, dite)": {
+   "h": "e82faa35ec28",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|brief:coiffeuse-swipe-soirees-angers|voix 2 (Bascule, dite)": {
+   "h": "847f19858591",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|brief:coiffeuse-swipe-soirees-angers|voix 3 (Bascule, dite)": {
+   "h": "8f2a52a3cfdb",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-02 19:00|brief:coiffeuse-swipe-soirees-angers|voix 4 (Offre, dite)": {
+   "h": "a4e08736c49f",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|accroche A": {
+   "h": "3f7913592617",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|valeur": {
+   "h": "5feceb66ffc8",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|voix 1 (Probleme, dite)": {
+   "h": "f6f788f5b45c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|voix 2 (Bascule, dite)": {
+   "h": "534b56115d63",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-11-30 19:00|brief:macon-appels-bordeaux|voix 4 (Offre, dite)": {
+   "h": "286220c51666",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|accroche A": {
+   "h": "61ede217d628",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|accroche dite A": {
+   "h": "a80a7a168e19",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|voix 1 (Probleme, dite)": {
+   "h": "46ef9e5ea232",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|voix 2 (Bascule, dite)": {
+   "h": "7c9ab93fe819",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-01 19:00|brief:serrurier-classement-quimper|voix 4 (Offre, dite)": {
+   "h": "17e5a2f6ffb5",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 12:30|plan|premier_commentaire": {
+   "h": "c6137718d0fe",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|accroche": {
+   "h": "adca207bf3e3",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|texte instagram": {
+   "h": "fa71783d00a5",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel surtitre": {
+   "h": "22026b5f8e6e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel question": {
+   "h": "33bdacf37453",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel point 1": {
+   "h": "75145a25b2b6",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel point 2": {
+   "h": "74b91429fbe4",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel point 3": {
+   "h": "0ccf39a1a24f",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 2 titre": {
+   "h": "f818956cd0d5",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 2 texte": {
+   "h": "37aa68e9d674",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 3 titre": {
+   "h": "0e111689607b",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 3 texte": {
+   "h": "4d053682c365",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 4 titre": {
+   "h": "f320926e2ade",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 4 texte": {
+   "h": "d2ceeefc8427",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 5 titre": {
+   "h": "49aa953a3d1e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 13:00|plan|visuel slide 5 texte": {
+   "h": "1ecc1c913e18",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|plan|accroche": {
+   "h": "50524eb47295",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|plan|premier_commentaire": {
+   "h": "b245a429970c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|plan|texte facebook": {
+   "h": "3a1ccc1c7096",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|accroche": {
+   "h": "c9284f8cd4ce",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|premier_commentaire": {
+   "h": "c2655527929e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|texte instagram": {
+   "h": "6d25c02b7b52",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel surtitre": {
+   "h": "1c4f60f08426",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel question": {
+   "h": "ca926460afe7",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel carte enseigne": {
+   "h": "ddc75f828a27",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel carte metier": {
+   "h": "f99b52450545",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel carte avant": {
+   "h": "c4b1240b82cb",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel carte apres": {
+   "h": "21d7fd2f0a6d",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 2 titre": {
+   "h": "d5d630b38f0f",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 2 texte": {
+   "h": "b00d4a2bb748",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 3 titre": {
+   "h": "af466440b773",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 3 texte": {
+   "h": "d0bae313bb2e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 4 titre": {
+   "h": "50e4537bc2f3",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 5 titre": {
+   "h": "c05f95d5854c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 13:00|plan|visuel slide 5 texte": {
+   "h": "967fd6057b0b",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|accroche": {
+   "h": "ce86bf76e606",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|premier_commentaire": {
+   "h": "b62971719015",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|youtube_title": {
+   "h": "19e0078656af",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|tiktok_title": {
+   "h": "e868f3bdb4d8",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|texte tiktok": {
+   "h": "1655953a0288",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|texte instagram": {
+   "h": "020148272a96",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|texte youtube": {
+   "h": "2b0e70bcb8ba",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|plan|texte facebook": {
+   "h": "6d9a853003d1",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|accroche dite A": {
+   "h": "5d683e7f5cbc",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|accroche dite B": {
+   "h": "a25b5603efcc",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|voix 1 (Probleme, dite)": {
+   "h": "5dae32357163",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|voix 2 (Bascule, dite)": {
+   "h": "b95146d39cd0",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-04 19:00|brief:boulangerie-classement-caen|voix 4 (Offre, dite)": {
+   "h": "e9eed52a7292",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|valeur": {
+   "h": "3fdd8fa9aefa",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|voix 1 (Probleme, dite)": {
+   "h": "d564ca7990d7",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|voix 2 (Bascule, dite)": {
+   "h": "43b5c7587e83",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-03 19:00|brief:chauffagiste-concurrent-montpellier|voix 4 (Offre, dite)": {
+   "h": "ffc66ac21315",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 12:30|plan|premier_commentaire": {
+   "h": "c32c08450164",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|accroche": {
+   "h": "26a0825a766c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|texte instagram": {
+   "h": "6217d81d0692",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel surtitre": {
+   "h": "3173ad631a4c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel point 1": {
+   "h": "b991ba06277e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel point 2": {
+   "h": "56993b21cd76",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 2 texte": {
+   "h": "a3e8e4d03470",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 3 texte": {
+   "h": "d291456a05cc",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 4 titre": {
+   "h": "fb7a0d32a518",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 4 texte": {
+   "h": "5f00192b94b7",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 5 titre": {
+   "h": "ceca8e3b5c77",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 13:00|plan|visuel slide 5 texte": {
+   "h": "882ee2bfae1c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|plan|accroche": {
+   "h": "ba2b45d38a4b",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|plan|tiktok_title": {
+   "h": "af33f8567c44",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|plan|texte tiktok": {
+   "h": "064fbe0aa3f5",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|plan|texte instagram": {
+   "h": "f9418d13d76c",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|premier_commentaire": {
+   "h": "ee5e3656a031",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel surtitre": {
+   "h": "b9bf30174d13",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel titre": {
+   "h": "bc7cc544ceae",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel question": {
+   "h": "11fab9d59c36",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel réponse 1": {
+   "h": "d63dea849a21",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel réponse 2": {
+   "h": "38ecf931f0e6",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel réponse 3": {
+   "h": "be4fc113d883",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 2 titre": {
+   "h": "98a01eb3a158",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 2 texte": {
+   "h": "aa99b552d1c8",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 3 texte": {
+   "h": "cc7b5c1ebe0e",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 4 texte": {
+   "h": "275029e601dd",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 5 titre": {
+   "h": "e7f057e10add",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 13:00|plan|visuel slide 5 texte": {
+   "h": "a8301d112e5b",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 19:00|plan|premier_commentaire": {
+   "h": "6c08c1350fc1",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 19:00|plan|youtube_title": {
+   "h": "edf137d44999",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 19:00|plan|texte youtube": {
+   "h": "d5407175b9d2",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 19:00|brief:estheticienne-soirees-rennes|voix 1 (Probleme, dite)": {
+   "h": "393a55a0bd1d",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 19:00|brief:estheticienne-soirees-rennes|voix 2 (Bascule, dite)": {
+   "h": "f535938b3142",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-06 19:00|brief:estheticienne-soirees-rennes|voix 3 (Bascule, dite)": {
+   "h": "81007a02ea0b",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|voix 1 (Probleme, dite)": {
+   "h": "c74580ca42c1",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|voix 2 (Bascule, dite)": {
+   "h": "56cdb0266207",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|voix 3 (Bascule, dite)": {
+   "h": "9fdc6be413f1",
+   "quand": "2026-11-29T08:47:33+00:00"
+  },
+  "2026-12-05 19:00|brief:garagiste-swipe-appels-tours|voix 4 (Offre, dite)": {
+   "h": "ff4d119fd7a7",
+   "quand": "2026-11-29T08:47:33+00:00"
+  }
+ }
+}

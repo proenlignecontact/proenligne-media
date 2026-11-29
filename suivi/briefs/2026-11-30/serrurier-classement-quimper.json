@@ -9,11 +9,11 @@
  "lieu": "",
  "accroches": [
   "Et votre *fiche Google* ?",
-  "Vous sortez sur *Google* ?"
+  "Google vous *trouve* vite ?"
  ],
  "accroches_dites": [
   "Serrurier à Quimper, et votre fiche Google, elle sort où ?",
-  "Serrurier à Quimper, en urgence, vous sortez sur Google ?"
+  "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?"
  ],
  "voix": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et le client bloqué dehors tombe sur vous.",
+   "texte": "Et le client bloqué dehors lit vos réponses aux avis.",
    "ancre": 3.0
   },
   {
@@ -34,7 +34,7 @@
    "texte": "Lien en bio, avec trente jours offerts."
   }
  ],
- "offre_ligne": "Bloqué dehors, *on vous trouve.*",
+ "offre_ligne": "Une *fiche Google* qui rassure.",
  "musique": true,
  "audio_src": {}
 }
