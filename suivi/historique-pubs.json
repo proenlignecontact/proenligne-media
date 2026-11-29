@@ -2705,5 +2705,152 @@
   "canaux": {
    "tiktok": "cmx039cq9013tkb7z2x4dgyw2"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "slug": "macon-appels-bordeaux",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "maçon",
+  "ville": "Bordeaux",
+  "valeur": "0",
+  "accroches": [
+   "Maçon à Bordeaux, votre *fiche Google* reste muette ?",
+   "Maçon à Bordeaux, votre *fiche Google* montre vos chantiers ?"
+  ],
+  "voix": [
+   "Avant d'appeler, on regarde vos photos de chantier.",
+   "Pro en ligne publie un chantier chaque lundi.",
+   "Le client voit que vous travaillez en ce moment.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.0
+ },
+ {
+  "date": "2026-12-01",
+  "slug": "serrurier-classement-quimper",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "serrurier",
+  "ville": "Quimper",
+  "valeur": "",
+  "accroches": [
+   "Et votre *fiche Google* ?",
+   "Votre *fiche Google* y est ?"
+  ],
+  "voix": [
+   "En urgence, on appelle souvent les premiers.",
+   "Pro en ligne fait vivre votre fiche Google.",
+   "Et le client bloqué dehors lit vos réponses aux avis.",
+   "Lien en bio, avec trente jours offerts."
+  ],
+  "ambiance": 0,
+  "duree": 17.5
+ },
+ {
+  "date": "2026-12-02",
+  "slug": "coiffeuse-swipe-soirees-angers",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "coiffeuse",
+  "ville": "Angers",
+  "valeur": "",
+  "accroches": [
+   "Coiffeuse à Angers, vous finissez vos soirées sur votre fiche Google ?",
+   "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?"
+  ],
+  "voix": [
+   "Le soir, tout s'empile.",
+   "Pro en ligne s'en charge pour vous.",
+   "Et ce soir, le salon fermé, vous rentrez.",
+   "Trente jours offerts, et le lien est en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.0
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "chauffagiste-concurrent-montpellier",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "chauffagiste",
+  "ville": "Montpellier",
+  "valeur": "Celui d'à côté",
+  "accroches": [
+   "Chauffagiste à Montpellier, sa *fiche Google* rassure plus ?",
+   "Chauffagiste à Montpellier, et votre *fiche Google* à vous ?"
+  ],
+  "voix": [
+   "À note égale, on regarde les photos.",
+   "Pro en ligne montre vos chaudières chaque lundi.",
+   "Et le client voit aussi votre travail.",
+   "Trente jours offerts pour essayer, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 18.0
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "boulangerie-classement-caen",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "boulangerie",
+  "ville": "Caen",
+  "valeur": "",
+  "accroches": [
+   "*Google* montre vos pains ?",
+   "Google montre vos *tartes* ?"
+  ],
+  "voix": [
+   "On pousse souvent la porte qui donne faim.",
+   "Pro en ligne montre vos pains chaque lundi.",
+   "Et sur Google, votre vitrine donne envie d'entrer.",
+   "C'est trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 17.5
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "garagiste-swipe-appels-tours",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "garagiste",
+  "ville": "Tours",
+  "valeur": "",
+  "accroches": [
+   "Garagiste à Tours, en cas de panne, quelle fiche Google appelle-t-on ?",
+   "Garagiste à Tours, vos avis restent sans réponse sur votre fiche Google ?"
+  ],
+  "voix": [
+   "Des avis sans réponse, alors on passe.",
+   "Pro en ligne répond à chaque avis.",
+   "Et c'est votre numéro qu'on compose.",
+   "Lien en bio, trente jours offerts."
+  ],
+  "ambiance": 1,
+  "duree": 16.0
+ },
+ {
+  "date": "2026-12-06",
+  "slug": "estheticienne-soirees-rennes",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "esthéticienne",
+  "ville": "Rennes",
+  "valeur": "22 h",
+  "accroches": [
+   "Esthéticienne à Rennes, votre *fiche Google* vous retient ?",
+   "Esthéticienne à Rennes, votre *fiche Google* vous occupe ?"
+  ],
+  "voix": [
+   "La cabine est rangée, mais les avis attendent.",
+   "Pro en ligne y répond à votre place.",
+   "Et votre soirée redevient la vôtre.",
+   "Essayez gratuitement, trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.5
  }
 ]

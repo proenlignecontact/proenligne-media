@@ -179,3 +179,14 @@ Chaque lot hebdomadaire ajoute ici ses décisions, avec le chiffre qui les justi
 - **Moteurs vidéo** : toujours aucune vidéo mesurable par post sur TikTok ; rotation swipe / cinétique / plan-séquence conservée telle que tirée.
 - **Mix** : 11 utiles, 2 preuves (maçon et institut, avant / après sans chiffre), 1 offre (samedi). Tons : scène 3, question 4, avant-après 2, constat 2, réplique 2, contre-intuitif 2.
 - **Écart au tirage** : plombier du jeudi tiré « Le Mans », passé à **Brest** (« à Le Mans » ne passe pas dans l'accroche, même problème que le 15/11).
+
+## 2026-11-29 (dimanche) — Tâche hebdomadaire, semaine du 30/11
+
+- **Relevé frais du 29/11 (action réussie, 08 h 36 UTC)** : 118 publications mesurées (88 fiches). Engagement médian toujours nul sur tous les canaux : décision sur l'« indice vues ».
+- **Seul verdict au seuil** : symptôme « aucune-publication », indice vues **1,50** sur 6 publications (à renforcer). Passé de 1 à 4 créneaux cette semaine (paysagiste avant / après publications, sondage plombier, idées de publications auto-école, vidéo boulangerie Caen). Autres signaux sous le seuil, non suivis : avis-négatif-seul 1,33 (3 posts), format vidéo « avis » 1,17 (6 posts).
+- **Conversion TikTok** : 2 abonnés pour 12 873 vues, soit **0,16 pour 1 000**, inchangé depuis le 15/11 (+0 abonné, +0 vue au niveau du compte). Tant que les TikTok restent en UPLOAD dans la boîte de réception sans être publiés à la main, ni les vues ni le ratio ne bougent.
+- **Comptes** : Facebook 106 engagements (+3), YouTube 131 min regardées (+6), LinkedIn 36 commentaires, TikTok 23 vidéos publiées (inchangé).
+- **Amplification** : 1 sujet à reprendre, plombier swipe Brest « même note, mais sa fiche Google montre ses chantiers » (YouTube 182 vues pour une médiane de 43, meilleur score à ce jour). Repris deux fois : carrousel électricien « même note, fiche Google qui montre les chantiers » (lundi 13:00) et vidéo cinétique « Face au concurrent » chauffagiste Montpellier (jeudi 19:00, A/B, variante B samedi 12:30). Passé dans `repris`.
+- **Moteurs vidéo** : aucune vidéo swipe / cinétique / plan-séquence mesurable par post sur TikTok (UPLOAD). Sur YouTube, la meilleure vidéo mesurée est un swipe « Face au concurrent » : un seul point, pas une décision ; rotation des trois moteurs conservée.
+- **Mix** : 10 utiles, 3 preuves (paysagiste et institut avant / après sans chiffre, garagiste démonstration de deux fiches Google), 1 offre (samedi). Tons : question 3, contre-intuitif 2, avant-après 2, scène 2, constat 2, pendant-que 2, réplique 1.
+- **Écart au tirage** : maçon du lundi tiré « Le Mans », passé à **Bordeaux** (même problème « à Le Mans » que les semaines précédentes ; Le Mans devrait sortir de `suivi/villes-pubs.json` ou l'outil accepter « au Mans »).

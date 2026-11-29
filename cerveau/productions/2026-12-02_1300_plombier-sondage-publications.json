@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-02_1300_plombier-sondage-publications",
+ "date_paris": "2026-12-02",
+ "heure_paris": "13:00",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Un exemple de publication pour cette semaine. « Nous avons purgé et protégé ce robinet extérieur avant les gelées. Pensez à faire de même chez vous. » Une photo du robinet, et c'est prêt.",
+ "jour_semaine": "mercredi",
+ "creneau": "visuel",
+ "metier": "plombier",
+ "angle": "peur-de-perdre",
+ "format": "question",
+ "ton": "constat",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Sur votre fiche Google, il existe une rubrique pour publier des actualités. Beaucoup de plombiers ne l'ont jamais ouverte.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#Plomberie",
+  "#Plombier",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/aZdiZMNkE6.png",
+   "https://media.glidy.uk/k3gN7iqjmU.png",
+   "https://media.glidy.uk/jGigfe4MFP.png",
+   "https://media.glidy.uk/QqVBkQHNwk.png",
+   "https://media.glidy.uk/iYzJm4OfUS.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mr3z4014rkb7zrbi8rwng",
+   "caracteres": 695,
+   "texte": "Sur votre fiche Google, il existe une rubrique pour publier des actualités. Beaucoup de plombiers ne l'ont jamais ouverte.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche « plombier » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Elle peut aussi montrer de petites publications, avec une photo et deux phrases.\n\nUn ballon d'eau chaude remplacé, un conseil contre le gel, un chantier terminé. Le client qui compare voit une entreprise qui travaille en ce moment.\n\nEt vous, vous avez déjà publié une actualité sur votre fiche Google ? De temps en temps, une fois, ou jamais ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

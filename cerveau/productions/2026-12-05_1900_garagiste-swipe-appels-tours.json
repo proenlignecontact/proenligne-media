@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-05_1900_garagiste-swipe-appels-tours",
+ "date_paris": "2026-12-05",
+ "heure_paris": "19:45",
+ "creneau_nominal": "19:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Un exemple de réponse à un avis. « Merci, Thomas, pour votre confiance, et bonne route avec votre embrayage tout neuf. » Le client qui lit voit un garage qui suit ses clients.",
+ "jour_semaine": "samedi",
+ "creneau": "video",
+ "metier": "garage",
+ "angle": "preuve",
+ "format": "avis",
+ "ton": "scene",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Garagiste à Tours, une voiture tombe en panne et le client fait défiler les fiches Google. Il appelle laquelle ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Garage",
+  "#Garagiste",
+  "#ReferencementLocal",
+  "#Tours"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/TFMjIOU6MS.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx1mtb71015tkb7z2ufe1pro",
+   "caracteres": 312,
+   "texte": "Garagiste à Tours, une voiture tombe en panne et le client fait défiler les fiches Google. Il appelle laquelle ?\nCelle qui montre l'atelier et des avis avec une réponse lui donne confiance.\n\n#FicheGoogle #Garagiste #Tours\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mtb8x015vkb7z2345jac0",
+   "caracteres": 570,
+   "texte": "Garagiste à Tours, une voiture tombe en panne et le client fait défiler les fiches Google. Il appelle laquelle ?\n\nUne démonstration simple. Sur Google Maps, il voit deux garages. Le premier a une fiche Google sans photo récente, et des avis laissés sans réponse. Le second montre son atelier cette semaine, et chaque avis a quelques mots de merci.\n\nLa même note, pas la même impression. C'est le second qu'il appelle.\n\nSur votre fiche Google, vos avis ont-ils tous une réponse ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Garagiste #Garage #Tours #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmx1mtbab015xkb7zzwh4vpg4",
+   "caracteres": 454,
+   "texte": "Garagiste à Tours, quand sa voiture tombe en panne, le client compare les fiches Google. Qui appelle-t-il ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos et le bouton Appeler. C'est elle qu'on regarde avant de vous appeler.\n\nProenligne publie une photo de votre atelier le lundi, une actualité le jeudi, et répond à chaque avis.\n\nQue regardez-vous en premier sur la fiche Google d'un garage ?\n\n#FicheGoogle #Garagiste #Tours"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmx1mtbb2015zkb7zdpl3d52p",
+   "caracteres": 675,
+   "texte": "Garagiste à Tours, une voiture tombe en panne et le client fait défiler les fiches Google. Il appelle laquelle ?\n\nSur Google Maps, chaque garage a sa fiche Google, l'encadré avec la note, les photos et les avis. Ici, deux garages ont la même note. Le premier n'a que des photos anciennes et laisse ses avis sans réponse. Le second montre son atelier cette semaine et remercie sous chaque avis.\n\nLe client ne connaît ni l'un ni l'autre. Il appelle souvent celui qui a l'air de s'occuper de ses clients.\n\nCombien d'avis de votre fiche Google attendent une réponse ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Garagiste #Garage #Tours #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "swipe",
+ "angle_video": "Plus d'appels",
+ "ville_video": "Tours",
+ "duree_video": 16.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

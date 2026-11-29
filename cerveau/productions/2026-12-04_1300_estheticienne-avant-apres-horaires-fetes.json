@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-04_1300_estheticienne-avant-apres-horaires-fetes",
+ "date_paris": "2026-12-04",
+ "heure_paris": "13:00",
+ "creneau_nominal": "13:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Une précision utile. Votre fiche Google accepte des horaires exceptionnels pour un jour précis, comme la veille de Noël, sans toucher à vos horaires habituels.",
+ "jour_semaine": "vendredi",
+ "creneau": "visuel",
+ "metier": "estheticienne",
+ "angle": "preuve",
+ "format": "avant-apres",
+ "ton": "avant-apres",
+ "symptome": "horaires-faux",
+ "offre": "essai",
+ "accroche": "Avant, la fiche Google de l'institut Bernard affichait ses horaires d'été en décembre. Après, elle montre les horaires des fêtes.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Estheticienne",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#InstitutDeBeaute",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/4n924cwT02.png",
+   "https://media.glidy.uk/O2gRS4nPul.png",
+   "https://media.glidy.uk/73HWJ3wDUi.png",
+   "https://media.glidy.uk/KG2x5xAt51.png",
+   "https://media.glidy.uk/Z1cefV7WNv.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1msleu015fkb7zekg1lczb",
+   "caracteres": 715,
+   "texte": "Avant, la fiche Google de l'institut Bernard affichait ses horaires d'été en décembre. Après, elle montre les horaires des fêtes.\n\nSur Google Maps, chaque institut a sa fiche Google, avec la note, les photos et les horaires. Une cliente qui veut offrir un soin vérifie souvent l'heure d'ouverture avant de se déplacer.\n\nAvant, la fiche Google affichait encore les horaires de juillet. Après, les ouvertures du dimanche et la fermeture du jour de Noël sont indiquées jour par jour.\n\nLa cliente voit un institut qui suit sa fiche Google. Elle vient sans hésiter.\n\nVos horaires de décembre sont-ils déjà sur votre fiche Google ?\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

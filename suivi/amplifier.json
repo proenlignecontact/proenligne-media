@@ -1,28 +1,6 @@
 {
  "_lisezmoi": "Posts qui ont décollé (audience ≥ 50 vues ET > 2 × médiane du canal sur 14 jours, cerveau/amplifier.py). Écrit par la tâche quotidienne, lu et vidé par la tâche hebdomadaire après reprise.",
- "a_reprendre": [
-  {
-   "fiche": "2026-11-26_1900_plombier-swipe-concurrent-brest",
-   "canal": "youtube",
-   "audience": 182,
-   "mediane_canal": 43,
-   "partages": null,
-   "commentaires": 0,
-   "metier": "plombier",
-   "angle": "peur-de-perdre",
-   "ton": "scene",
-   "intention": "utile",
-   "format": "fiche",
-   "creneau": "video",
-   "accroche": "Plombier à Brest, le voisin a la même note que vous, mais sa fiche Google montre ses chantiers.",
-   "detecte_le": "2026-11-28",
-   "variante_programmee": {
-    "date": "2026-11-29",
-    "postiz_id": "cmx039cq9013tkb7z2x4dgyw2",
-    "ab": "B"
-   }
-  }
- ],
+ "a_reprendre": [],
  "repris": [
   {
    "fiche": "2026-11-02_1900_paysagiste-fiche-endormie-hiver",
@@ -180,6 +158,29 @@
    },
    "repris_le": "2026-11-22",
    "note": "Repris dans la semaine du 23/11 : même angle (nouveauté absente de la fiche Google) sur un autre métier en carrousel (coiffeur, lundi 13:00), et vidéo esthéticienne avec une autre accroche (swipe Lyon, lundi 19:00)."
+  },
+  {
+   "fiche": "2026-11-26_1900_plombier-swipe-concurrent-brest",
+   "canal": "youtube",
+   "audience": 182,
+   "mediane_canal": 43,
+   "partages": null,
+   "commentaires": 0,
+   "metier": "plombier",
+   "angle": "peur-de-perdre",
+   "ton": "scene",
+   "intention": "utile",
+   "format": "fiche",
+   "creneau": "video",
+   "accroche": "Plombier à Brest, le voisin a la même note que vous, mais sa fiche Google montre ses chantiers.",
+   "detecte_le": "2026-11-28",
+   "variante_programmee": {
+    "date": "2026-11-29",
+    "postiz_id": "cmx039cq9013tkb7z2x4dgyw2",
+    "ab": "B"
+   },
+   "repris_le": "2026-11-29",
+   "note": "Repris dans la semaine du 30/11 : même angle (à note égale, la fiche Google qui montre les chantiers) sur un autre métier en carrousel (électricien, lundi 13:00) et en vidéo cinétique « Face au concurrent » (chauffagiste Montpellier, jeudi 19:00, variante B samedi 12:30)."
   }
  ]
 }

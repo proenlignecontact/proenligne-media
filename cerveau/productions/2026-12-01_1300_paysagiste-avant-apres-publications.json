@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-01_1300_paysagiste-avant-apres-publications",
+ "date_paris": "2026-12-01",
+ "heure_paris": "12:45",
+ "creneau_nominal": "13:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Une astuce de plus. Prenez la photo sous le même angle avant et après votre passage, le client voit tout de suite le travail accompli.",
+ "jour_semaine": "mardi",
+ "creneau": "visuel",
+ "metier": "paysagiste",
+ "angle": "preuve",
+ "format": "avant-apres",
+ "ton": "avant-apres",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Avant, la fiche Google du paysagiste Durand n'avait aucune publication. Après, elle raconte un chantier chaque jeudi.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#Jardin",
+  "#Paysagiste",
+  "#ReferencementLocal",
+  "#TPE"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/Lru0i7VJzx.png",
+   "https://media.glidy.uk/wcv4BAkEbJ.png",
+   "https://media.glidy.uk/e7aKtrVjj4.png",
+   "https://media.glidy.uk/Vc8JA3SxkI.png",
+   "https://media.glidy.uk/UiIkkND0xi.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mqgvp014fkb7z4ko3keyj",
+   "caracteres": 716,
+   "texte": "Avant, la fiche Google du paysagiste Durand n'avait aucune publication. Après, elle raconte un chantier chaque jeudi.\n\nQuand on tape « paysagiste près de moi », Google affiche des fiches Google avec photos, avis et horaires. La vôtre en fait partie, et elle peut aussi porter des publications, comme de petites actualités.\n\nAvant, il y avait une adresse et un téléphone, rien d'autre. Après, chaque jeudi, deux phrases et une photo montrent la haie taillée ou le massif préparé pour l'hiver.\n\nLe client qui compare voit tout de suite quelle entreprise travaille en ce moment.\n\nQuand votre fiche Google a-t-elle eu sa dernière publication ?\n\n#FicheGoogle #Paysagiste #Jardin #ReferencementLocal #GoogleBusinessProfile"
+  },
+  {
+   "canal": "linkedin",
+   "postiz_id": "cmx1mqgx4014hkb7zgt2ypxb9",
+   "caracteres": 1110,
+   "texte": "La fiche Google d'une entreprise peut porter des publications, comme de petites actualités.\nBeaucoup de dirigeants l'ignorent, et laissent cette rubrique vide.\n\nLa fiche Google, c'est l'encadré que Google affiche quand on cherche votre métier dans votre ville, avec la note, les photos, les horaires et le téléphone.\n\nUn exemple fictif. Avant, la fiche Google de Paysages Durand affichait une adresse et un numéro, sans aucune publication. Le prospect ne savait pas ce que faisait l'équipe.\n\nAprès, chaque jeudi, une publication courte présente le chantier de la semaine, avec une photo. Une haie taillée, un massif préparé pour l'hiver, une terrasse posée.\n\nPour un client qui compare plusieurs entreprises, la différence se voit en quelques secondes. L'une donne des nouvelles, l'autre semble à l'arrêt.\n\nC'est ce que fait Proenligne chaque semaine, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Paysagiste #TPE"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

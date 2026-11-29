@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-04_1900_boulangerie-classement-caen",
+ "date_paris": "2026-12-04",
+ "heure_paris": "19:15",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "En décembre, une photo de la vitrine des fêtes ou des premières bûches sur votre fiche Google donne une bonne raison de pousser votre porte.",
+ "jour_semaine": "vendredi",
+ "creneau": "video",
+ "metier": "boulangerie",
+ "angle": "peur-de-perdre",
+ "format": "recherche",
+ "ton": "question",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Boulangerie à Caen, quand on cherche une boulangerie sur Google, votre fiche Google donne envie d'entrer ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Boulanger",
+  "#Boulangerie",
+  "#Caen",
+  "#FicheGoogle",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/17wU5gUtdn.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx1mslgl015hkb7zuh3y8hck",
+   "caracteres": 334,
+   "texte": "Boulangerie à Caen, quand on cherche une boulangerie sur Google, votre fiche Google donne envie d'entrer ?\nTapez « boulangerie Caen » sur Google Maps. On choisit souvent celle dont les photos donnent faim.\n\n#FicheGoogle #Boulangerie #Caen\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mslig015jkb7znrmsyaeo",
+   "caracteres": 602,
+   "texte": "Boulangerie à Caen, quand on cherche une boulangerie sur Google, votre fiche Google donne envie d'entrer ?\n\nCherchez « boulangerie » dans votre ville. Les encadrés avec une note et des photos sont des fiches Google. C'est là qu'un client de passage choisit où acheter son pain.\n\nUne vitrine photographiée cette semaine, une publication pour les fêtes, un horaire à jour. Il voit une boulangerie vivante et prend l'itinéraire.\n\nQuelle photo de votre vitrine mettriez-vous en premier sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Boulangerie #Boulanger #Caen #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmx1msljt015lkb7zj40zqtu5",
+   "caracteres": 482,
+   "texte": "Boulangerie à Caen, quand on cherche sur Google, votre fiche Google donne envie d'entrer ?\n\nQuand on tape « boulangerie près de moi », Google affiche des fiches Google avec photos, avis et horaires. La vôtre en fait partie. Le client de passage choisit souvent celle qui donne faim.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nAvez-vous déjà cherché votre boulangerie sur Google Maps, comme un client ?\n\n#FicheGoogle #Boulangerie #Caen"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmx1msllb015nkb7znni67y7l",
+   "caracteres": 554,
+   "texte": "Boulangerie à Caen, quand on cherche une boulangerie sur Google, votre fiche Google donne envie d'entrer ?\n\nUn client de passage ouvre Google Maps et tape « boulangerie ». Il voit des fiches Google, avec la note, les photos et l'itinéraire.\n\nIl regarde les vitrines, les pains, les horaires. Une fiche Google sans photo récente ne lui dit rien, et il marche jusqu'à la suivante.\n\nVotre fiche Google montre-t-elle votre vitrine des fêtes ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Boulangerie #Boulanger #Caen #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Plus de clients",
+ "ville_video": "Caen",
+ "duree_video": 17.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

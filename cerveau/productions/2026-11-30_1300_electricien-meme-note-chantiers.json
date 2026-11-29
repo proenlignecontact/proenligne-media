@@ -1,0 +1,47 @@
+{
+ "id": "2026-11-30_1300_electricien-meme-note-chantiers",
+ "date_paris": "2026-11-30",
+ "heure_paris": "13:45",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Un tableau électrique refait, photographié porte ouverte et bien éclairé, montre votre soin du détail mieux qu'une longue description.",
+ "jour_semaine": "lundi",
+ "creneau": "visuel",
+ "metier": "electricien",
+ "angle": "peur-de-perdre",
+ "format": "conseil",
+ "ton": "contre-intuitif",
+ "symptome": "concurrent-plus-riche",
+ "offre": "essai",
+ "accroche": "Deux électriciens ont la même note sur Google. Le client appelle pourtant celui dont la fiche Google montre ses chantiers.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Electricien",
+  "#Electricite",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/x9o7wHmhrv.png",
+   "https://media.glidy.uk/F5ydUELs5U.png",
+   "https://media.glidy.uk/pcyppS6J4S.png",
+   "https://media.glidy.uk/K1Ngi9x1d2.png",
+   "https://media.glidy.uk/qXZaQwDc9A.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mpol00145kb7zob3kzw7h",
+   "caracteres": 658,
+   "texte": "Deux électriciens ont la même note sur Google. Le client appelle pourtant celui dont la fiche Google montre ses chantiers.\n\nLa fiche Google, c'est la carte de visite que Google montre à votre place, avec vos photos, vos avis, vos horaires et votre téléphone. Quand deux notes se valent, le client regarde le reste.\n\nTrois façons de faire la différence.\n1. Publiez une photo de chantier chaque semaine.\n2. Montrez un tableau refait plutôt que votre camion.\n3. Répondez aux avis, même aux plus courts.\n\nQuelle photo de chantier mettriez-vous en premier sur votre fiche Google ?\n\n#FicheGoogle #Electricien #Electricite #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

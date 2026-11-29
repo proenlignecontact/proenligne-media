@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-03_1230_serrurier-classement-quimper",
+ "date_paris": "2026-12-03",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "En urgence, le client lit souvent deux ou trois avis avant d'appeler. Une réponse calme sous chaque avis peut faire pencher son choix.",
+ "jour_semaine": "jeudi",
+ "creneau": "video",
+ "metier": "serrurier",
+ "angle": "peur-de-perdre",
+ "format": "recherche",
+ "ton": "scene",
+ "symptome": "fiche-oubliee",
+ "offre": "essai",
+ "accroche": "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Quimper",
+  "#Serrurier"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/f48jPErKPc.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx1mrz150151kb7zr5iqld0m",
+   "caracteres": 288,
+   "texte": "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?\nIl ouvre Google Maps et appelle souvent l'une des premières fiches Google qu'il voit.\n\n#FicheGoogle #Serrurier #Quimper\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Plus de clients",
+ "ville_video": "Quimper",
+ "duree_video": 18.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

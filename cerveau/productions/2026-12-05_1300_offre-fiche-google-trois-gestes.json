@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-05_1300_offre-fiche-google-trois-gestes",
+ "date_paris": "2026-12-05",
+ "heure_paris": "13:45",
+ "creneau_nominal": "13:00",
+ "intention": "offre",
+ "ab": null,
+ "premier_commentaire": "Un exemple de publication du jeudi. « Cette semaine, l'équipe a installé une chaudière neuve dans une maison de famille. Merci pour l'accueil. » 30 jours offerts, le lien est en bio.",
+ "jour_semaine": "samedi",
+ "creneau": "visuel",
+ "metier": "general",
+ "angle": "gain-de-temps",
+ "format": "conseil",
+ "ton": "constat",
+ "symptome": null,
+ "offre": "essai",
+ "accroche": "Une fiche Google vivante tient en trois gestes par semaine. Proenligne les fait à votre place.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Artisan",
+  "#Commercant",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/RD0nB8rrl6.png",
+   "https://media.glidy.uk/XAf301NMNW.png",
+   "https://media.glidy.uk/PbYhOp6B5j.png",
+   "https://media.glidy.uk/OXvL1mq8ud.png",
+   "https://media.glidy.uk/f5JGWGnF6t.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mtb5d015rkb7z86s94323",
+   "caracteres": 646,
+   "texte": "Une fiche Google vivante tient en trois gestes par semaine. Proenligne les fait à votre place.\n\nLa fiche Google, c'est la carte de visite que Google montre à votre place, avec vos photos, vos avis, vos horaires et votre téléphone. Pour qu'elle montre une entreprise active, il faut s'en occuper chaque semaine.\n\nAvec Proenligne\n✅ une photo de votre travail est publiée le lundi\n✅ une publication paraît le jeudi\n✅ chaque avis reçoit une réponse, et vous validez celles aux avis négatifs\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Lien en bio.\n\n#FicheGoogle #Artisan #Commercant #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

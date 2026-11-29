@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-01_1900_serrurier-classement-quimper",
+ "date_paris": "2026-12-01",
+ "heure_paris": "19:30",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": "A",
+ "premier_commentaire": "Faites le test depuis le téléphone d'un proche, pas le vôtre. Tapez « serrurier » et votre ville sur Google Maps, et notez les fiches Google qui sortent avant la vôtre.",
+ "jour_semaine": "mardi",
+ "creneau": "video",
+ "metier": "serrurier",
+ "angle": "peur-de-perdre",
+ "format": "recherche",
+ "ton": "scene",
+ "symptome": "fiche-oubliee",
+ "offre": "essai",
+ "accroche": "Serrurier à Quimper, un client bloqué dehors tape votre métier sur Google. Votre fiche Google apparaît où ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Quimper",
+  "#ReferencementLocal",
+  "#Serrurerie",
+  "#Serrurier"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/iacUtH37j0.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx1mqgyv014jkb7z4gz1oghw",
+   "caracteres": 319,
+   "texte": "Serrurier à Quimper, un client bloqué dehors tape votre métier sur Google. Votre fiche Google apparaît où ?\nSur Google Maps, il appelle souvent l'une des premières fiches Google qu'il voit.\n\n#FicheGoogle #Serrurier #Quimper\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mqh0r014lkb7zp5x1e610",
+   "caracteres": 568,
+   "texte": "Serrurier à Quimper, un client bloqué dehors tape votre métier sur Google. Votre fiche Google apparaît où ?\n\nIl est tard, la clé est restée à l'intérieur. Il sort son téléphone et tape « serrurier » sur Google Maps. Google lui montre des fiches Google, ces encadrés avec la note, les avis et le bouton Appeler.\n\nIl ne fait pas défiler longtemps. Il regarde les premières, lit deux avis, et appelle.\n\nVous avez déjà fait le test ? Votre fiche Google sort à quelle place ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Serrurier #Serrurerie #Quimper #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmx1mqh2h014nkb7zfao96gyl",
+   "caracteres": 471,
+   "texte": "Serrurier à Quimper, un client bloqué dehors cherche sur Google. Votre fiche Google apparaît où ?\n\nAvant d'appeler un serrurier, le client ouvre sa fiche Google sur Google Maps et lit les avis, les horaires et vos réponses. En urgence, il choisit vite.\n\nProenligne fait vivre votre fiche Google, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis.\n\nAvez-vous déjà cherché votre propre métier sur Google Maps ?\n\n#FicheGoogle #Serrurier #Quimper"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmx1mqh45014pkb7zxip5xcyx",
+   "caracteres": 577,
+   "texte": "Serrurier à Quimper, un client bloqué dehors tape votre métier sur Google. Votre fiche Google apparaît où ?\n\nEn urgence, personne ne fait défiler toute la liste. On ouvre Google Maps, on regarde les premières fiches Google, avec la note, les avis et le téléphone, et on appelle.\n\nUne fiche Google tenue à jour, avec des photos récentes et des avis qui ont une réponse, rassure tout de suite.\n\nQuand avez-vous regardé votre fiche Google pour la dernière fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Serrurier #Serrurerie #Quimper #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Plus de clients",
+ "ville_video": "Quimper",
+ "duree_video": 17.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

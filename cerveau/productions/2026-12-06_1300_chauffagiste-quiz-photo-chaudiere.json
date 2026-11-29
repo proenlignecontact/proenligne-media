@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-06_1300_chauffagiste-quiz-photo-chaudiere",
+ "date_paris": "2026-12-06",
+ "heure_paris": "13:15",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une astuce de prise de vue. Photographiez l'installation à hauteur d'yeux, chaufferie rangée, et sans le carton d'emballage dans le coin.",
+ "jour_semaine": "dimanche",
+ "creneau": "visuel",
+ "metier": "chauffagiste",
+ "angle": "peur-de-perdre",
+ "format": "question",
+ "ton": "contre-intuitif",
+ "symptome": "photos-anciennes",
+ "offre": "essai",
+ "accroche": "La photo qui rassure le plus sur une fiche Google de chauffagiste n'est pas toujours celle qu'on croit. Voici le petit quiz du dimanche.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Chauffage",
+  "#Chauffagiste",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/qediHqriC2.png",
+   "https://media.glidy.uk/fNrI2ZoAkv.png",
+   "https://media.glidy.uk/ypl80iizMY.png",
+   "https://media.glidy.uk/Ioq1I8BRru.png",
+   "https://media.glidy.uk/RJouqLyHaW.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mtx7w0161kb7zo5au9cjs",
+   "caracteres": 564,
+   "texte": "La photo qui rassure le plus sur une fiche Google de chauffagiste n'est pas toujours celle qu'on croit. Voici le petit quiz du dimanche.\n\nAvant d'appeler, le client ouvre votre fiche Google sur Google Maps, l'encadré avec la note, les avis et les photos. Ce sont souvent les photos qu'il regarde en premier.\n\nA. Le logo sur la camionnette.\nB. Une chaudière posée cette semaine.\nC. Une photo d'un catalogue.\n\nLaquelle rassure le plus ? Réponse dans le carrousel. Et vous, A, B ou C ?\n\n#FicheGoogle #Chauffagiste #Chauffage #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

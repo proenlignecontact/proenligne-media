@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-06_1900_estheticienne-soirees-rennes",
+ "date_paris": "2026-12-06",
+ "heure_paris": "19:00",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une astuce. Répondez aux avis par petits paquets, deux fois par semaine, plutôt qu'un peu chaque soir. Vous gagnez des soirées entières.",
+ "jour_semaine": "dimanche",
+ "creneau": "video",
+ "metier": "estheticienne",
+ "angle": "gain-de-temps",
+ "format": "journee",
+ "ton": "pendant-que",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Estheticienne",
+  "#FicheGoogle",
+  "#InstitutDeBeaute",
+  "#ReferencementLocal",
+  "#Rennes"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/W7bQ4pfmDm.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx1mtx950163kb7z2lz52oah",
+   "caracteres": 419,
+   "texte": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\nVotre fiche Google, c'est l'encadré que Google Maps montre quand une cliente cherche un institut. Elle y lit vos réponses, alors vous répondez, et la soirée file sur le téléphone.\n\n#FicheGoogle #Estheticienne #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmx1mtxat0165kb7zh3dfxfzs",
+   "caracteres": 609,
+   "texte": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nVotre fiche Google, c'est ce que voit une cliente quand elle cherche un institut sur Google Maps, avec vos photos, vos avis et vos horaires. Elle lit vos réponses avant de réserver.\n\nAlors le soir, une fois la cabine rangée, vous répondez. Un avis, puis un autre, puis une photo à publier. Et la soirée y passe.\n\nVous gardez un moment fixe pour vos avis, ou vous répondez au fil de l'eau ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmx1mtxc40167kb7zhcbq1xg6",
+   "caracteres": 471,
+   "texte": "Esthéticienne à Rennes, vous répondez encore le soir aux avis de votre fiche Google ?\n\nLa fiche Google, c'est l'encadré qui présente votre institut sur Google et Google Maps, avec vos photos, vos avis et vos horaires. Les réponses aux avis comptent pour la cliente qui hésite.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis à votre place.\n\nÀ quelle heure répondez-vous d'habitude à vos avis ?\n\n#FicheGoogle #Estheticienne #Rennes"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmx1mtxdj0169kb7zv5i7a46n",
+   "caracteres": 589,
+   "texte": "Esthéticienne à Rennes, la dernière cliente est partie et vous répondez encore aux avis de votre fiche Google ?\n\nAvant de réserver, beaucoup de clientes lisent la fiche Google de l'institut, ce que Google affiche avec les photos, les avis et les horaires. Elles regardent aussi si vous répondez.\n\nChaque réponse prend peu de temps. Mises bout à bout, elles occupent souvent des soirées entières.\n\nCombien de soirées par semaine donnez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #Rennes #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "cinetique",
+ "angle_video": "Du temps libre",
+ "ville_video": "Rennes",
+ "duree_video": 16.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-05_1230_chauffagiste-concurrent-montpellier",
+ "date_paris": "2026-12-05",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Une photo d'installation par semaine suffit à montrer que votre entreprise travaille en ce moment.",
+ "jour_semaine": "samedi",
+ "creneau": "video",
+ "metier": "chauffagiste",
+ "angle": "peur-de-perdre",
+ "format": "fiche",
+ "ton": "replique",
+ "symptome": "concurrent-plus-riche",
+ "offre": "essai",
+ "accroche": "Chauffagiste à Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Chauffagiste",
+  "#FicheGoogle",
+  "#Montpellier"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/Zsw1obOcfw.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx1mtb47015pkb7zl9hfhqd7",
+   "caracteres": 431,
+   "texte": "Chauffagiste à Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?\nLa fiche Google, c'est ce qui s'affiche quand un client cherche « chauffagiste » sur Google Maps. À note égale, il voit d'un côté des chaudières posées cette semaine, et de l'autre aucune photo récente.\n\n#FicheGoogle #Chauffagiste #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "cinetique",
+ "angle_video": "Face au concurrent",
+ "ville_video": "Montpellier",
+ "duree_video": 18.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}
