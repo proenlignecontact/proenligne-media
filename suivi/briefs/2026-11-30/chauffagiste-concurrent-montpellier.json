@@ -35,5 +35,14 @@
  ],
  "offre_ligne": "Vos chaudières *se montrent aussi.*",
  "musique": true,
- "audio_src": {}
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/qampXcbGKLBbxbwzNrSD/LlCSHzIhHDuTaUV8tQQc/content.mp3?Expires=1795950000&KeyName=assets-cdn-key-1&Signature=oOohP0tp2LJ3FUffTYG6jz-Ma0s=",
+   "duree": 14.56
+  },
+  "prise-B": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/3coO9UVAY7u7MtZoptKh/Q7mavIlxPK88fK9sEQa7/content.mp3?Expires=1795950000&KeyName=assets-cdn-key-1&Signature=UC9gmtguY_DYZw1gRbvp_bkWZV8=",
+   "duree": 15.52
+  }
+ }
 }
