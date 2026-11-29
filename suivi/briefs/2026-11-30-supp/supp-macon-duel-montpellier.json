@@ -8,7 +8,7 @@
  "entreprise": "",
  "lieu": "",
  "accroches": [
-  "Maçon à Montpellier, sa *fiche Google* montre ses chantiers.",
+  "Maçon à Montpellier, l'autre *fiche Google* montre ses murs.",
   "Maçon à Montpellier, quelle *fiche Google* donne confiance ?"
  ],
  "voix": [
@@ -22,7 +22,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et pour sa terrasse, c'est vous qu'on appelle.",
+   "texte": "Et pour une terrasse, c'est vous qu'on appelle.",
    "ancre": 3.0
   },
   {

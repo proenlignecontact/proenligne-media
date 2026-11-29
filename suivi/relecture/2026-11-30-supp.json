@@ -1,0 +1,37 @@
+[
+ {
+  "slug": "supp-peintre-duel-rennes",
+  "champ": "accroche A",
+  "critere": "1 (compréhensible seul)",
+  "motif": "Lue seule à la 1re image, « Peintre à Rennes, sa fiche Google montre ses chantiers » fait croire que « sa » désigne le peintre à qui l'on parle. Aucun concurrent n'est nommé ni affiché (pas d'étiquette en plan-séquence), et c'est déjà le motif d'un refus du 16/11 pour la même tournure.",
+  "proposition": "Peintre à Rennes, l'autre *fiche Google* montre son travail."
+ },
+ {
+  "slug": "supp-macon-duel-montpellier",
+  "champ": "accroche A",
+  "critere": "1 (compréhensible seul)",
+  "motif": "Lue seule, « Maçon à Montpellier, sa fiche Google montre ses chantiers » fait croire que « sa » désigne le maçon à qui l'on parle. Le concurrent n'est nommé nulle part sur la 1re image.",
+  "proposition": "Maçon à Montpellier, l'autre *fiche Google* montre ses murs."
+ },
+ {
+  "slug": "supp-macon-duel-montpellier",
+  "champ": "voix 3",
+  "critere": "1 (compréhensible seul)",
+  "motif": "Juste après « Chez lui, une terrasse coulée cette semaine », « Et pour sa terrasse, c'est vous qu'on appelle » s'entend comme si le concurrent vous appelait pour sa propre terrasse.",
+  "proposition": "Et pour une terrasse, c'est vous qu'on appelle."
+ },
+ {
+  "slug": "supp-fromager-semaine-bordeaux",
+  "champ": "accroche A",
+  "critere": "1 (compréhensible seul)",
+  "motif": "« vos soirées pour la fiche Google ? » n'a pas de verbe. C'est un enchaînement de noms qu'on ne comprend pas tout de suite (on ne sait pas si on donne ses soirées à la fiche Google ou si on la consulte le soir).",
+  "proposition": "Fromager à Bordeaux, la *fiche Google* mange vos soirées ?"
+ },
+ {
+  "slug": "supp-fleuriste-cinetique-toulouse",
+  "champ": "textes.facebook",
+  "critere": "1 (compréhensible seul)",
+  "motif": "« En décembre, les soirées raccourcissent vite » se lit comme une remarque sur la météo, et c'est faux au sens propre (en décembre, les soirées sombres sont les plus longues). On ne comprend pas tout de suite qu'il s'agit du temps libre qui manque.",
+  "proposition": "Fleuriste à Toulouse, il est 20h30 et vous publiez encore vos bouquets sur votre fiche Google ?\n\nLa fiche Google, c'est ce que voit un client quand il cherche un fleuriste sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Les bouquets en photo donnent envie de passer.\n\nMais chaque photo, chaque réponse à un avis se fait souvent après la fermeture. En décembre, avec les commandes des fêtes, il ne reste vite plus grand-chose de la soirée.\n\nCombien de temps passez-vous sur votre fiche Google après la fermeture ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Fleuriste #Toulouse #ReferencementLocal"
+ }
+]
