@@ -10,7 +10,7 @@ B = [
             {'scene': 'Offre', 'texte': "Trente jours offerts, le lien est en bio."}],
       offre_ligne="Vos murs parlent *pour vous.*"),
  dict(slug='serrurier-classement-quimper', moteur='plan-sequence', angle='Plus de clients', metier='serrurier', ville='Quimper', ambiance=0, entreprise='', lieu='',
-      accroches=["Et votre *fiche Google* ?", "Vous figurez sur *Google* ?"],
+      accroches=["Et votre *fiche Google* ?", "Votre *fiche Google* y est ?"],
       accroches_dites=["Serrurier à Quimper, et votre fiche Google, elle sort où ?", "Serrurier à Quimper, un client bloqué dehors trouve-t-il votre fiche Google ?"],
       voix=[{'scene': 'Probleme', 'texte': "En urgence, on appelle souvent les premiers."},
             {'scene': 'Bascule', 'texte': "Pro en ligne fait vivre votre fiche Google."},

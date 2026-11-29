@@ -1,0 +1,39 @@
+{
+ "empreinte": "3958fd05484e6ab5",
+ "verdicts": [
+  {
+   "id": "e714558",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2e5f9e",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee842ea",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee813ed",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5eea8c",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb216c0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9e52ef",
+   "verdict": "ok"
+  },
+  {
+   "id": "e848b5b",
+   "verdict": "refuse",
+   "motif": "Critères 4 et 2, l'accroche affichée parle de « Google » sans nommer la fiche Google, alors que l'accroche dite B et tout le post portent sur la fiche Google du serrurier ; l'écran et la voix ne disent pas la même chose.",
+   "proposition": "Votre *fiche Google* y est ?"
+  }
+ ]
+}
