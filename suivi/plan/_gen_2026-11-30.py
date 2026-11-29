@@ -346,6 +346,8 @@ T(D, '13:00', 'visuel.slides.2.titre', P2['ee813ed'])
 T(D, '19:00', 'textes.tiktok', P2['e5eea8c'])
 T(D, '19:00', 'textes.facebook', P2['eb216c0'])
 
+# Longueur imposée par outils/visuel.py (titre de slide ≤ 40), relu à nouveau
+T(D, '13:00', 'visuel.slides.2.titre', "La photo de catalogue ne rassure pas")
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))
 p = os.path.join(ICI, f'{LUNDI}.json')

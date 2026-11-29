@@ -1,0 +1,12 @@
+{
+ "empreinte": "9944e8d1ef0fcb16",
+ "verdicts": [
+  {
+   "id": "ee813ed",
+   "verdict": "refuse",
+   "critere": 1,
+   "motif": "Critère 1 : lu avec le texte de la slide 4, le titre « Le catalogue » (masculin) laisse sans antécédent le « la » et le « Elle » qui suivent (« Le client la reconnaît vite. Elle montre un produit »), si bien que la slide ne se comprend pas à la première lecture ; le titre parle aussi du catalogue alors que la réponse C est « une photo d'un catalogue ».",
+   "proposition": "La photo de catalogue ne rassure pas"
+  }
+ ]
+}
