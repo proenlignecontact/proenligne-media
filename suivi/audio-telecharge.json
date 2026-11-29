@@ -1,15 +1,20 @@
 {
- "demande": "2026-11-29T09:03:17Z",
+ "demande": "2026-11-29T12:32:43Z",
  "telecharges": [
-  "medias/audio/boulangerie-classement-caen/prise-A.mp3",
-  "medias/audio/chauffagiste-concurrent-montpellier/prise-A.mp3",
-  "medias/audio/chauffagiste-concurrent-montpellier/prise-B.mp3",
-  "medias/audio/coiffeuse-swipe-soirees-angers/prise-A.mp3",
-  "medias/audio/estheticienne-soirees-rennes/prise-A.mp3",
-  "medias/audio/garagiste-swipe-appels-tours/prise-A.mp3",
-  "medias/audio/macon-appels-bordeaux/prise-A.mp3",
-  "medias/audio/serrurier-classement-quimper/prise-B.mp3",
-  "medias/audio/serrurier-classement-quimper/prise-A.mp3"
+  "medias/audio/supp-barbier-swipe-quimper/prise-A.mp3",
+  "medias/audio/supp-carrossier-swipe-lorient/prise-A.mp3",
+  "medias/audio/supp-caviste-cinetique-caen/prise-A.mp3",
+  "medias/audio/supp-cordonnier-swipe-saint-brieuc/prise-A.mp3",
+  "medias/audio/supp-couvreur-swipe-nantes/prise-A.mp3",
+  "medias/audio/supp-electricien-swipe-brest/prise-A.mp3",
+  "medias/audio/supp-fleuriste-cinetique-toulouse/prise-A.mp3",
+  "medias/audio/supp-fromager-semaine-bordeaux/prise-A.mp3",
+  "medias/audio/supp-macon-duel-montpellier/prise-A.mp3",
+  "medias/audio/supp-menuisier-cinetique-angers/prise-A.mp3",
+  "medias/audio/supp-peintre-duel-rennes/prise-A.mp3",
+  "medias/audio/supp-plombier-semaine-lyon/prise-A.mp3",
+  "medias/audio/supp-pressing-swipe-lille/prise-A.mp3",
+  "medias/audio/supp-toiletteur-duel-vannes/prise-A.mp3"
  ],
  "echecs": []
 }
