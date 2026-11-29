@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-11-29T08:37:08.592Z",
+    "generatedAt": "2026-11-29T14:22:42.751Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 106,
+                        "latest": 1,
+                        "sum": 107,
                         "percentageChange": 5
                     },
                     {
@@ -77,8 +77,8 @@
                     },
                     {
                         "metric": "Following",
-                        "latest": 16,
-                        "sum": 16,
+                        "latest": 15,
+                        "sum": 15,
                         "percentageChange": 0
                     },
                     {
@@ -95,8 +95,8 @@
                     },
                     {
                         "metric": "Views",
-                        "latest": 12873,
-                        "sum": 12873,
+                        "latest": 12875,
+                        "sum": 12875,
                         "percentageChange": 0
                     },
                     {
@@ -9355,14 +9355,14 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 20,
-                        "sum": 20,
+                        "latest": 21,
+                        "sum": 21,
                         "percentageChange": 0
                     },
                     {
                         "metric": "Reach",
-                        "latest": 18,
-                        "sum": 18,
+                        "latest": 19,
+                        "sum": 19,
                         "percentageChange": 0
                     },
                     {
@@ -12199,14 +12199,14 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 13,
-                        "sum": 13,
+                        "latest": 15,
+                        "sum": 15,
                         "percentageChange": 0
                     },
                     {
                         "metric": "Reach",
-                        "latest": 11,
-                        "sum": 11,
+                        "latest": 12,
+                        "sum": 12,
                         "percentageChange": 0
                     },
                     {
@@ -12342,6 +12342,51 @@
                         "percentageChange": 0
                     }
                 ]
+            }
+        },
+        {
+            "id": "cmwrtw5pj0129kb7zh9z73uce",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-11-29T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/4724588344532486",
+            "content": "Menuisier \u00e0 Lorient, l'atelier voisin montre ses escaliers sur sa fiche Google.\n\nSur Google Maps, chaque menuisier a sa fiche Google, avec la note, les photos et le bouton Appeler. Pour un travail sur mesure, le client veut voir le bois avant d'appeler.\n\nUne fiche Google qui montre des escaliers et des placards r\u00e9cents donne envie de demander un devis. Une fiche Google sans r\u00e9alisation laisse le client deviner.\n\nVos plus belles r\u00e9alisations sont-elles sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Menuisier #Lorient #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmwrtw5ti012dkb7zq4kqb41p",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-11-29T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2126964562259742766",
+            "content": "Menuisier \u00e0 Lorient, sa fiche Google montre ses escaliers. Et la v\u00f4tre ? Pour du sur-mesure, le client veut voir le bois avant d'appeler. Proenligne publie vos r\u00e9alisations chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Menuisier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
             }
         },
         {
@@ -14064,8 +14109,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 16,
-                        "sum": 16,
+                        "latest": 20,
+                        "sum": 20,
                         "percentageChange": 0
                     },
                     {
@@ -14133,6 +14178,220 @@
                     },
                     {
                         "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmwrtw5vg012fkb7zrrq0fhqa",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-11-29T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=6EGKcaFphdM",
+            "content": "Menuisier \u00e0 Lorient, l'atelier voisin montre ses escaliers sur sa fiche Google. Et vous ?\n\nCherchez \u00ab menuisier \u00bb dans votre ville. Les encadr\u00e9s avec une note et des photos sont des fiches Google. Pour du sur-mesure, c'est la photo du travail fini qui rassure.\n\nProenligne publie une photo de vos r\u00e9alisations le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelle pi\u00e8ce de bois aimeriez-vous montrer cette semaine ?\n\n#FicheGoogle #Menuisier #Lorient #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmwrtw5ru012bkb7zeso34bfe",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-11-29T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgUdSmwJb8M/",
+            "content": "Menuisier \u00e0 Lorient, sa fiche Google montre ses escaliers. Et la v\u00f4tre ?\n\nUn couple r\u00e9nove une long\u00e8re et cherche un menuisier pour l'escalier. Il tape \u00ab menuisier \u00bb sur Google Maps. Google lui montre des fiches Google, avec la note, les photos et le bouton Appeler.\n\nChez l'atelier voisin, on voit un escalier en ch\u00eane, des placards sur mesure, une biblioth\u00e8que. Chez vous, la fa\u00e7ade de l'atelier. Il appelle celui dont il a vu le bois.\n\nProenligne publie une photo de vos r\u00e9alisations le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelle r\u00e9alisation de l'ann\u00e9e montreriez-vous en premier ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Menuisier #Lorient #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 19,
+                        "sum": 19,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 17,
+                        "sum": 17,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmwrtw5nn0127kb7zxd8k3hds",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-11-29T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7713515126271477782",
+            "content": "Menuisier \u00e0 Lorient, sa fiche Google montre ses escaliers.\nChez l'atelier voisin, on voit les escaliers et les placards pos\u00e9s. Le client qui compare va voir celui dont il conna\u00eet d\u00e9j\u00e0 le travail.\n\n#FicheGoogle #Menuisier #Lorient\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1ikll60141kb7z7n773vyg",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-11-29T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/p/DgUgvVNlHN4/",
+            "content": "Une fiche Google active demande un peu de temps chaque semaine. Proenligne le prend pour vous.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche votre m\u00e9tier sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Pour qu'elle montre une entreprise vivante, il faut la nourrir r\u00e9guli\u00e8rement.\n\nAvec Proenligne, chaque semaine\n\u2705 une photo de votre travail est publi\u00e9e le lundi\n\u2705 une publication para\u00eet le jeudi\n\u2705 chaque avis re\u00e7oit une r\u00e9ponse, et vous validez celles aux avis n\u00e9gatifs\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Lien en bio.\n\n#FicheGoogle #Artisan #Commercant #ReferencementLocal #GoogleBusinessProfile",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx039cq9013tkb7z2x4dgyw2",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-11-29T11:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7713553985298843651",
+            "content": "Plombier \u00e0 Brest, \u00e0 note \u00e9gale, on appelle la fiche Google qui montre des chantiers.\nSur Google Maps, deux fiches Google avec la m\u00eame note. Celle qui montre des chantiers r\u00e9cents rassure, l'autre fait h\u00e9siter.\n\n#FicheGoogle #Plombier #Brest\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmwrmisjl00ylkb7z5hws2507",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-11-29T12:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/p/DgUx6GAipIF/",
+            "content": "En hiver, le jardin dort, mais votre fiche Google n'a pas besoin de dormir avec lui. Petit quiz du dimanche.\n\nLa fiche Google, c'est la carte de visite que Google montre \u00e0 votre place quand on cherche un paysagiste, avec vos photos, vos avis et votre t\u00e9l\u00e9phone. Certains clients pr\u00e9parent d\u00e8s l'hiver leurs travaux du printemps et regardent d\u00e9j\u00e0 les fiches Google des paysagistes.\n\nQuelle photo publier en d\u00e9cembre ?\nA. Une pelouse de l'\u00e9t\u00e9 dernier.\nB. Une haie taill\u00e9e cette semaine.\nC. Le logo de l'entreprise.\n\nLa r\u00e9ponse est dans le carrousel. Et vous, quelle photo d'hiver publiez-vous cette semaine ?\n\n#FicheGoogle #Paysagiste #JardinDHiver #ReferencementLocal #GoogleBusinessProfile",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
                         "latest": 0,
                         "sum": 0,
                         "percentageChange": 0
