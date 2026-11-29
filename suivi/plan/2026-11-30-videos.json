@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-11-30",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "macon",
+  "ville": "Bordeaux",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-01",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "serrurier",
+  "ville": "Quimper",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-02",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "coiffeur",
+  "ville": "Angers",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-03",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "chauffagiste",
+  "ville": "Montpellier",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-04",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "boulangerie",
+  "ville": "Caen",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-05",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "garage",
+  "ville": "Tours",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-06",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "estheticienne",
+  "ville": "Rennes",
+  "ambiance": 2
+ }
+]

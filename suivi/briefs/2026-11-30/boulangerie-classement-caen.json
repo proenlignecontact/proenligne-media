@@ -1,0 +1,40 @@
+{
+ "slug": "boulangerie-classement-caen",
+ "moteur": "plan-sequence",
+ "angle": "Plus de clients",
+ "metier": "boulangerie",
+ "ville": "Caen",
+ "ambiance": 0,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Votre vitrine sur *Google* ?",
+  "Votre pain, sur *Google* ?"
+ ],
+ "accroches_dites": [
+  "Boulangerie à Caen, votre vitrine se voit sur Google ?",
+  "Boulangerie à Caen, votre pain se voit sur votre fiche Google ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "On pousse souvent la porte qui donne faim."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne montre vos pains chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et sur Google, c'est votre vitrine qu'on choisit.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "C'est trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Du four *à Google Maps.*",
+ "musique": true,
+ "audio_src": {}
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "macon-appels-bordeaux",
+ "moteur": "cinetique",
+ "angle": "Plus d'appels",
+ "metier": "maçon",
+ "ville": "Bordeaux",
+ "ambiance": 2,
+ "valeur": "0",
+ "accroches": [
+  "Maçon à Bordeaux, votre *fiche Google* reste muette ?",
+  "Maçon à Bordeaux, vos *chantiers* sont sur Google ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Avant d'appeler, on regarde vos photos de chantier."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie un chantier chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Le client voit que vous travaillez, et il appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Vos murs parlent *pour vous.*",
+ "musique": true,
+ "audio_src": {}
+}

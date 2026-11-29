@@ -1,0 +1,65 @@
+# Briefs vidéo de la semaine du 2026-11-30 (tirage suivi/plan/2026-11-30-videos.json, Le Mans → Bordeaux)
+import json, os
+ICI = os.path.dirname(os.path.abspath(__file__))
+B = [
+ dict(slug='macon-appels-bordeaux', moteur='cinetique', angle="Plus d'appels", metier='maçon', ville='Bordeaux', ambiance=2, valeur='0',
+      accroches=["Maçon à Bordeaux, votre *fiche Google* reste muette ?", "Maçon à Bordeaux, vos *chantiers* sont sur Google ?"],
+      voix=[{'scene': 'Probleme', 'texte': "Avant d'appeler, on regarde vos photos de chantier."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne publie un chantier chaque lundi."},
+            {'scene': 'Bascule', 'texte': "Le client voit que vous travaillez, et il appelle.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "Trente jours offerts, le lien est en bio."}],
+      offre_ligne="Vos murs parlent *pour vous.*"),
+ dict(slug='serrurier-classement-quimper', moteur='plan-sequence', angle='Plus de clients', metier='serrurier', ville='Quimper', ambiance=0, entreprise='', lieu='',
+      accroches=["Et votre *fiche Google* ?", "Vous sortez sur *Google* ?"],
+      accroches_dites=["Serrurier à Quimper, et votre fiche Google, elle sort où ?", "Serrurier à Quimper, en urgence, vous sortez sur Google ?"],
+      voix=[{'scene': 'Probleme', 'texte': "En urgence, on appelle souvent les premiers."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne fait vivre votre fiche Google."},
+            {'scene': 'Bascule', 'texte': "Et le client bloqué dehors tombe sur vous.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "Lien en bio, avec trente jours offerts."}],
+      offre_ligne="Bloqué dehors, *on vous trouve.*"),
+ dict(slug='coiffeuse-swipe-soirees-angers', moteur='swipe', angle='Du temps libre', metier='coiffeuse', ville='Angers', ambiance=1, entreprise='',
+      accroches=["Coiffeuse à Angers, le salon fermé, encore les avis de votre fiche Google ?",
+                 "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?"],
+      voix=[{'scene': 'Probleme', 'texte': "Le soir, tout s'empile."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne s'en charge pour vous."},
+            {'scene': 'Bascule', 'texte': "Et ce soir, le salon fermé, vous rentrez.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "Trente jours offerts, et le lien est en bio."}],
+      offre_ligne="Le salon fermé, *la soirée libre.*"),
+ dict(slug='chauffagiste-concurrent-montpellier', moteur='cinetique', angle='Face au concurrent', metier='chauffagiste', ville='Montpellier', ambiance=2, valeur="Celui d'à côté",
+      accroches=["Chauffagiste à Montpellier, on voit son travail sur *Google*.", "Chauffagiste à Montpellier, sa *fiche Google* vit. Et vous ?"],
+      voix=[{'scene': 'Probleme', 'texte': "À note égale, on regarde les photos."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne montre vos chaudières chaque lundi."},
+            {'scene': 'Bascule', 'texte': "Et cette fois, c'est vous qu'on appelle.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "Trente jours offerts pour essayer, lien en bio."}],
+      offre_ligne="Vos chaudières *se montrent aussi.*"),
+ dict(slug='boulangerie-classement-caen', moteur='plan-sequence', angle='Plus de clients', metier='boulangerie', ville='Caen', ambiance=0, entreprise='', lieu='',
+      accroches=["Votre vitrine sur *Google* ?", "Votre pain, sur *Google* ?"],
+      accroches_dites=["Boulangerie à Caen, votre vitrine se voit sur Google ?", "Boulangerie à Caen, votre pain se voit sur votre fiche Google ?"],
+      voix=[{'scene': 'Probleme', 'texte': "On pousse souvent la porte qui donne faim."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne montre vos pains chaque lundi."},
+            {'scene': 'Bascule', 'texte': "Et sur Google, c'est votre vitrine qu'on choisit.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "C'est trente jours offerts, lien en bio."}],
+      offre_ligne="Du four *à Google Maps.*"),
+ dict(slug='garagiste-swipe-appels-tours', moteur='swipe', angle="Plus d'appels", metier='garagiste', ville='Tours', ambiance=1, entreprise='',
+      accroches=["Garagiste à Tours, en panne, on fait défiler les fiches Google. On appelle qui ?",
+                 "Garagiste à Tours, des avis sans réponse, et on passe votre fiche Google ?"],
+      voix=[{'scene': 'Probleme', 'texte': "Des avis sans réponse, alors on passe."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne répond à chaque avis."},
+            {'scene': 'Bascule', 'texte': "Et c'est votre numéro qu'on compose.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "Lien en bio, trente jours offerts pour tester."}],
+      offre_ligne="Des avis qui *ont une réponse.*"),
+ dict(slug='estheticienne-soirees-rennes', moteur='cinetique', angle='Du temps libre', metier='esthéticienne', ville='Rennes', ambiance=2, valeur='22h15',
+      accroches=["Esthéticienne à Rennes, encore sur vos *avis Google* ?", "Esthéticienne à Rennes, la *fiche Google* finit vos soirées ?"],
+      voix=[{'scene': 'Probleme', 'texte': "La cabine est rangée, mais les avis attendent."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne y répond à votre place."},
+            {'scene': 'Bascule', 'texte': "Et votre soirée redevient la vôtre.", 'ancre': 3.0},
+            {'scene': 'Offre', 'texte': "Essayez trente jours offerts, le lien est en bio."}],
+      offre_ligne="Vos soirées, *rien qu'à vous.*"),
+]
+for b in B:
+    b.setdefault('musique', True)
+    p = os.path.join(ICI, b['slug'] + '.json')
+    if os.path.exists(p):
+        b['audio_src'] = json.load(open(p, encoding='utf-8')).get('audio_src', {})
+    json.dump(b, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(len(B), 'briefs')

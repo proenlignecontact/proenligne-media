@@ -1,0 +1,35 @@
+{
+ "slug": "estheticienne-soirees-rennes",
+ "moteur": "cinetique",
+ "angle": "Du temps libre",
+ "metier": "esthéticienne",
+ "ville": "Rennes",
+ "ambiance": 2,
+ "valeur": "22h15",
+ "accroches": [
+  "Esthéticienne à Rennes, encore sur vos *avis Google* ?",
+  "Esthéticienne à Rennes, la *fiche Google* finit vos soirées ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "La cabine est rangée, mais les avis attendent."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne y répond à votre place."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et votre soirée redevient la vôtre.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Essayez trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Vos soirées, *rien qu'à vous.*",
+ "musique": true,
+ "audio_src": {}
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2026-11-30",
+  "creneau_nominal": "13:00",
+  "heure": "13:45",
+  "utc": "2026-11-30T12:45:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-11-30",
+  "creneau_nominal": "19:00",
+  "heure": "19:45",
+  "utc": "2026-11-30T18:45:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ },
+ {
+  "date": "2026-12-01",
+  "creneau_nominal": "13:00",
+  "heure": "12:45",
+  "utc": "2026-12-01T11:45:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-12-01",
+  "creneau_nominal": "19:00",
+  "heure": "19:30",
+  "utc": "2026-12-01T18:30:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ },
+ {
+  "date": "2026-12-02",
+  "creneau_nominal": "13:00",
+  "heure": "13:00",
+  "utc": "2026-12-02T12:00:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-12-02",
+  "creneau_nominal": "19:00",
+  "heure": "19:00",
+  "utc": "2026-12-02T18:00:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ },
+ {
+  "date": "2026-12-03",
+  "creneau_nominal": "13:00",
+  "heure": "13:15",
+  "utc": "2026-12-03T12:15:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-12-03",
+  "creneau_nominal": "19:00",
+  "heure": "19:00",
+  "utc": "2026-12-03T18:00:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ },
+ {
+  "date": "2026-12-04",
+  "creneau_nominal": "13:00",
+  "heure": "13:00",
+  "utc": "2026-12-04T12:00:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-12-04",
+  "creneau_nominal": "19:00",
+  "heure": "19:15",
+  "utc": "2026-12-04T18:15:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ },
+ {
+  "date": "2026-12-05",
+  "creneau_nominal": "13:00",
+  "heure": "13:45",
+  "utc": "2026-12-05T12:45:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-12-05",
+  "creneau_nominal": "19:00",
+  "heure": "19:45",
+  "utc": "2026-12-05T18:45:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ },
+ {
+  "date": "2026-12-06",
+  "creneau_nominal": "13:00",
+  "heure": "13:15",
+  "utc": "2026-12-06T12:15:00Z",
+  "type": "visuel",
+  "canaux": "instagram (+ linkedin mardi et jeudi)"
+ },
+ {
+  "date": "2026-12-06",
+  "creneau_nominal": "19:00",
+  "heure": "19:00",
+  "utc": "2026-12-06T18:00:00Z",
+  "type": "video",
+  "canaux": "tiktok + instagram + youtube + facebook"
+ }
+]

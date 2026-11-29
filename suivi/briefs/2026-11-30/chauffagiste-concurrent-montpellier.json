@@ -1,0 +1,35 @@
+{
+ "slug": "chauffagiste-concurrent-montpellier",
+ "moteur": "cinetique",
+ "angle": "Face au concurrent",
+ "metier": "chauffagiste",
+ "ville": "Montpellier",
+ "ambiance": 2,
+ "valeur": "Celui d'à côté",
+ "accroches": [
+  "Chauffagiste à Montpellier, on voit son travail sur *Google*.",
+  "Chauffagiste à Montpellier, sa *fiche Google* vit. Et vous ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "À note égale, on regarde les photos."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne montre vos chaudières chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et cette fois, c'est vous qu'on appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts pour essayer, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos chaudières *se montrent aussi.*",
+ "musique": true,
+ "audio_src": {}
+}
