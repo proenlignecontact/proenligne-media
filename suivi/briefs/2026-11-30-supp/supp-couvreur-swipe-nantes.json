@@ -1,0 +1,34 @@
+{
+ "slug": "supp-couvreur-swipe-nantes",
+ "moteur": "swipe",
+ "angle": "Plus d'appels",
+ "metier": "couvreur",
+ "ville": "Nantes",
+ "ambiance": 1,
+ "entreprise": "",
+ "accroches": [
+  "Couvreur à Nantes, on passe votre fiche Google après la tempête ?",
+  "Couvreur à Nantes, votre fiche Google montre vos toitures refaites ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sans photo de toiture, on appelle le suivant."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos chantiers de toiture."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et après le coup de vent, on vous appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos toits refaits, *en photo le lundi.*",
+ "musique": true
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "supp-carrossier-swipe-lorient",
+ "moteur": "swipe",
+ "angle": "Plus de clients",
+ "metier": "carrossier",
+ "ville": "Lorient",
+ "ambiance": 0,
+ "entreprise": "",
+ "accroches": [
+  "Carrossier à Lorient, où est votre fiche Google ?",
+  "Carrossier à Lorient, votre fiche Google montre vos réparations ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sans réparation en photo, on passe au suivant."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne fait vivre votre fiche Google."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le client voit vos carrosseries réparées.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Vos réparations, *vues avant le devis.*",
+ "musique": true
+}

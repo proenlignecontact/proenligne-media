@@ -1,0 +1,35 @@
+{
+ "slug": "supp-macon-duel-montpellier",
+ "moteur": "plan-sequence",
+ "angle": "Face au concurrent",
+ "metier": "maçon",
+ "ville": "Montpellier",
+ "ambiance": 0,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Maçon à Montpellier, sa *fiche Google* montre ses chantiers.",
+  "Maçon à Montpellier, quelle *fiche Google* donne confiance ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Chez lui, une terrasse coulée cette semaine."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne montre vos chantiers chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et pour sa terrasse, c'est vous qu'on appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Testez trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos murs montés, *vus avant le devis.*",
+ "musique": true
+}

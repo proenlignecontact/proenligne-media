@@ -1,0 +1,35 @@
+{
+ "slug": "supp-plombier-semaine-lyon",
+ "moteur": "plan-sequence",
+ "angle": "Du temps libre",
+ "metier": "plombier",
+ "ville": "Lyon",
+ "ambiance": 2,
+ "entreprise": "",
+ "lieu": "Chantier",
+ "accroches": [
+  "Plombier à Lyon, combien de soirées pour la *fiche Google ?*",
+  "Plombier à Lyon, vos soirées partent sur la *fiche Google ?*"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Le dernier dépannage fini, il reste vos avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne s'en occupe, en pleine journée."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le soir, vous posez enfin la caisse à outils.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos avis traités, *vos soirées libres.*",
+ "musique": true
+}

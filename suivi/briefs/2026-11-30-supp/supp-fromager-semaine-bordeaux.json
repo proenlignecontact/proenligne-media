@@ -1,0 +1,35 @@
+{
+ "slug": "supp-fromager-semaine-bordeaux",
+ "moteur": "plan-sequence",
+ "angle": "Du temps libre",
+ "metier": "fromager",
+ "ville": "Bordeaux",
+ "ambiance": 0,
+ "entreprise": "",
+ "lieu": "Boutique",
+ "accroches": [
+  "Fromager à Bordeaux, vos soirées pour la *fiche Google ?*",
+  "Fromager à Bordeaux, la *fiche Google* prend vos soirées ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "La boutique fermée, restent les photos et les avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos fromages du moment."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et vos soirées redeviennent libres.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Essayez trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos fromages en ligne, *le soir libre.*",
+ "musique": true
+}

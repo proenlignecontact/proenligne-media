@@ -1,0 +1,34 @@
+{
+ "slug": "supp-barbier-swipe-quimper",
+ "moteur": "swipe",
+ "angle": "Du temps libre",
+ "metier": "barbier",
+ "ville": "Quimper",
+ "ambiance": 1,
+ "entreprise": "",
+ "accroches": [
+  "Barbier à Quimper, votre fiche Google vous attend encore ce soir ?",
+  "Barbier à Quimper, vos soirées passent sur votre fiche Google ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Le salon balayé, les avis s'empilent."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos coupes, répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et ce soir, la pile est enfin vide.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Le fauteuil rangé, *la soirée à vous.*",
+ "musique": true
+}

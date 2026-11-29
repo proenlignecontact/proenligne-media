@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2026-11-30",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "peintre",
+  "ville": "Rennes",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-11-30",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "cordonnier",
+  "ville": "Saint-Brieuc",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-01",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "plombier",
+  "ville": "Lyon",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-01",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "pressing",
+  "ville": "Lille",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-02",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "couvreur",
+  "ville": "Nantes",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-02",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "fleuriste",
+  "ville": "Toulouse",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-03",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "carrossier",
+  "ville": "Lorient",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-03",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "toiletteur",
+  "ville": "Vannes",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-04",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "électricien",
+  "ville": "Brest",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-04",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "fromager",
+  "ville": "Bordeaux",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-05",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "barbier",
+  "ville": "Quimper",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-05",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "menuisier",
+  "ville": "Angers",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-06",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "maçon",
+  "ville": "Montpellier",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-06",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "caviste",
+  "ville": "Caen",
+  "ambiance": 1
+ }
+]
