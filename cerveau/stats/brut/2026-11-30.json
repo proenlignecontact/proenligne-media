@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-11-30T07:25:15.754Z",
+    "generatedAt": "2026-11-30T17:05:14.973Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 109,
+                        "latest": 2,
+                        "sum": 111,
                         "percentageChange": 5
                     },
                     {
@@ -58,6 +58,54 @@
             "stats": {
                 "available": false,
                 "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmvsbyqw20001jv87195lx18q",
+            "name": "Alexandre | Google My Business",
+            "platform": "youtube",
+            "profile": "@proenligne-u5m",
+            "disabled": false,
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Estimated Minutes Watched",
+                        "latest": 0,
+                        "sum": 131,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Duration",
+                        "latest": 13,
+                        "sum": 306,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Percentage",
+                        "latest": 75.56,
+                        "sum": 1818.32,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Gained",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Lost",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 7,
+                        "percentageChange": null
+                    }
+                ]
             }
         },
         {
@@ -116,54 +164,6 @@
                         "latest": 0,
                         "sum": 0,
                         "percentageChange": 0
-                    }
-                ]
-            }
-        },
-        {
-            "id": "cmvsbyqw20001jv87195lx18q",
-            "name": "Alexandre | Google My Business",
-            "platform": "youtube",
-            "profile": "@proenligne-u5m",
-            "disabled": false,
-            "stats": {
-                "available": true,
-                "metrics": [
-                    {
-                        "metric": "Estimated Minutes Watched",
-                        "latest": 0,
-                        "sum": 131,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Duration",
-                        "latest": 13,
-                        "sum": 306,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Percentage",
-                        "latest": 75.56,
-                        "sum": 1818.32,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Gained",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Lost",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Likes",
-                        "latest": 0,
-                        "sum": 7,
-                        "percentageChange": null
                     }
                 ]
             }
@@ -13906,8 +13906,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 1,
-                        "sum": 1,
+                        "latest": 3,
+                        "sum": 3,
                         "percentageChange": 0
                     },
                     {
@@ -14590,6 +14590,164 @@
             }
         },
         {
+            "id": "cmx1u89jc016dkb7zfvw68web",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-11-30T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2701277333664988",
+            "content": "Peintre \u00e0 Rennes, sa fiche Google montre ses chantiers, la v\u00f4tre montre votre camion.\n\nLa fiche Google, c'est ce que Google affiche quand on cherche un peintre pr\u00e8s de chez soi, avec les photos, les avis et le t\u00e9l\u00e9phone. On la regarde avant de confier son salon.\n\nAvant, une fiche Google avec un logo et une vieille photo. Apr\u00e8s, une pi\u00e8ce repeinte en photo chaque lundi. La note est la m\u00eame, mais le client voit enfin la qualit\u00e9 des finitions.\n\nCombien de vos chantiers voit-on sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Peintre #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u89kk016fkb7z08hm6c43",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-11-30T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgXDzXbRKu_/",
+            "content": "Peintre \u00e0 Rennes, sa fiche Google montre ses chantiers. Et la v\u00f4tre ?\n\nUne d\u00e9monstration simple. Un client cherche \u00ab peintre \u00bb sur Google Maps. Il voit deux fiches Google, ces encadr\u00e9s avec la note, les photos et le bouton Appeler. Les deux ont la m\u00eame note.\n\nSur la premi\u00e8re, un salon repeint en vert sauge, une cage d'escalier refaite, une fa\u00e7ade avant et apr\u00e8s. Sur la seconde, le logo et une photo du camion.\n\nLe client ne conna\u00eet aucun des deux. Il appelle celui dont il voit le travail.\n\nQuel chantier de cette ann\u00e9e m\u00e9riterait une photo sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Peintre #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 4,
+                        "sum": 4,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 3,
+                        "sum": 3,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u89lm016hkb7zx7br8ml6",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-11-30T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2127330730627752240",
+            "content": "Peintre \u00e0 Rennes, sa fiche Google montre ses chantiers. Et la v\u00f4tre ? \u00c0 note \u00e9gale, le client appelle celui dont il voit les pi\u00e8ces repeintes. Proenligne publie vos chantiers chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Peintre",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmx1u8qox016rkb7z7er6nlp0",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-11-30T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2127425099154227486",
+            "content": "Cordonnier \u00e0 Saint-Brieuc, votre fiche Google donne envie de passer ? Un talon refait en photo d\u00e9cide le client \u00e0 venir. Proenligne publie vos r\u00e9parations chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Cordonnier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmx1u8qno016pkb7zuwxarezs",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-11-30T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgXuwbZyg7a/",
+            "content": "Cordonnier \u00e0 Saint-Brieuc, votre fiche Google donne envie de passer ?\n\nQuand on tape \u00ab cordonnier pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie.\n\nLe client a une paire de bottes \u00e0 ressemeler. Il fait d\u00e9filer. Une fiche Google sans photo, il passe. Celle qui montre l'atelier, un talon refait, un cuir nourri, il s'arr\u00eate et prend l'itin\u00e9raire.\n\nQuelle r\u00e9paration de la semaine aimeriez-vous montrer ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Cordonnier #SaintBrieuc #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 3,
+                        "sum": 3,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
             "id": "cmwrtwq8y012pkb7zgh4dwrld",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -14673,6 +14831,190 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7713646835923273750",
             "content": "Auto-\u00e9cole \u00e0 Toulouse, il est 22 h, la derni\u00e8re le\u00e7on est finie, et votre fiche Google vous attend.\nLes avis des \u00e9l\u00e8ves, les photos, les nouvelles, \u00e7a s'empile sur votre fiche Google, celle que les familles voient sur Google Maps.\n\n#FicheGoogle #AutoEcole #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1u89mr016jkb7z017wod1t",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-11-30T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=RX3j5lUnUEE",
+            "content": "Peintre \u00e0 Rennes, sa fiche Google montre ses chantiers. Et la v\u00f4tre ?\n\nCherchez \u00ab peintre \u00bb dans votre ville. Les encadr\u00e9s avec une note et des photos sont des fiches Google. Quand deux notes se valent, le client regarde les photos de pi\u00e8ces repeintes.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelle pi\u00e8ce repeinte montreriez-vous en premier ?\n\n#FicheGoogle #Peintre #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 4,
+                        "sum": 4,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u89hj016bkb7z22tjuia9",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-11-30T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7713890268235188227",
+            "content": "Peintre \u00e0 Rennes, sa fiche Google montre ses chantiers.\nChez le concurrent, on voit un salon repeint et une fa\u00e7ade refaite. Chez vous, une photo du camion. Le client qui compare a vite choisi.\n\n#FicheGoogle #Peintre #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1mpol00145kb7zob3kzw7h",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-11-30T12:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/p/DgXb2dKis2k/",
+            "content": "Deux \u00e9lectriciens ont la m\u00eame note sur Google. Le client appelle pourtant celui dont la fiche Google montre ses chantiers.\n\nLa fiche Google, c'est la carte de visite que Google montre \u00e0 votre place, avec vos photos, vos avis, vos horaires et votre t\u00e9l\u00e9phone. Quand deux notes se valent, le client regarde le reste.\n\nTrois fa\u00e7ons de faire la diff\u00e9rence.\n1. Publiez une photo de chantier chaque semaine.\n2. Montrez un tableau refait plut\u00f4t que votre camion.\n3. R\u00e9pondez aux avis, m\u00eame aux plus courts.\n\nQuelle photo de chantier mettriez-vous en premier sur votre fiche Google ?\n\n#FicheGoogle #Electricien #Electricite #ReferencementLocal #GoogleBusinessProfile",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u8qq2016tkb7z25b2vo0v",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-11-30T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=4Ni81jrI_LE",
+            "content": "Cordonnier \u00e0 Saint-Brieuc, votre fiche Google donne envie de passer ?\n\nLa fiche Google, c'est ce qui s'affiche quand on cherche \u00ab cordonnier \u00bb sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Une r\u00e9paration en photo montre votre savoir-faire mieux qu'un long texte.\n\nProenligne publie une photo de vos r\u00e9parations le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelle est la r\u00e9paration dont vous \u00eates le plus fier ?\n\n#FicheGoogle #Cordonnier #SaintBrieuc #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u8qk6016nkb7zijvjmc91",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-11-30T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2594708854289106",
+            "content": "Cordonnier \u00e0 Saint-Brieuc, votre fiche Google donne envie de passer la porte ?\n\nSur Google Maps, chaque cordonnerie a sa fiche Google, avec la note, les photos, les horaires et l'itin\u00e9raire. Le client y jette un \u0153il avant de traverser la ville avec ses chaussures.\n\nUn atelier en photo, une paire avant et apr\u00e8s, des horaires \u00e0 jour. Il sait \u00e0 quoi s'attendre, et il vient.\n\nQuelle photo de votre atelier mettriez-vous en premier sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Cordonnier #SaintBrieuc #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u8qil016lkb7zo78gbr85",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-11-30T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7713987078249400342",
+            "content": "Cordonnier \u00e0 Saint-Brieuc, votre fiche Google donne envie de passer ?\nUne paire de bottes ressemel\u00e9e, un sac recousu. Sur Google Maps, ce sont ces photos qui d\u00e9cident le client \u00e0 venir.\n\n#FicheGoogle #Cordonnier #SaintBrieuc\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
