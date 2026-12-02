@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-01T07:25:44.205Z",
+    "generatedAt": "2026-12-02T00:00:13.235Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 112,
+                        "latest": 3,
+                        "sum": 115,
                         "percentageChange": 5
                     },
                     {
@@ -95,8 +95,8 @@
                     },
                     {
                         "metric": "Views",
-                        "latest": 12875,
-                        "sum": 12875,
+                        "latest": 12876,
+                        "sum": 12876,
                         "percentageChange": 0
                     },
                     {
@@ -137,14 +137,14 @@
                     },
                     {
                         "metric": "Average View Duration",
-                        "latest": 13,
-                        "sum": 319,
+                        "latest": 11,
+                        "sum": 330,
                         "percentageChange": null
                     },
                     {
                         "metric": "Average View Percentage",
-                        "latest": 83.94,
-                        "sum": 1902.26,
+                        "latest": 70,
+                        "sum": 1972.26,
                         "percentageChange": null
                     },
                     {
@@ -14559,6 +14559,151 @@
             }
         },
         {
+            "id": "cmx1mqgvp014fkb7z4ko3keyj",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-12-01T11:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/p/DgZ5x53CjyE/",
+            "content": "Avant, la fiche Google du paysagiste Durand n'avait aucune publication. Apr\u00e8s, elle raconte un chantier chaque jeudi.\n\nQuand on tape \u00ab paysagiste pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie, et elle peut aussi porter des publications, comme de petites actualit\u00e9s.\n\nAvant, il y avait une adresse et un t\u00e9l\u00e9phone, rien d'autre. Apr\u00e8s, chaque jeudi, deux phrases et une photo montrent la haie taill\u00e9e ou le massif pr\u00e9par\u00e9 pour l'hiver.\n\nLe client qui compare voit tout de suite quelle entreprise travaille en ce moment.\n\nQuand votre fiche Google a-t-elle eu sa derni\u00e8re publication ?\n\n#FicheGoogle #Paysagiste #Jardin #ReferencementLocal #GoogleBusinessProfile",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1mqgyv014jkb7z4gz1oghw",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-01T18:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7714404459656316950",
+            "content": "Serrurier \u00e0 Quimper, un client bloqu\u00e9 dehors tape votre m\u00e9tier sur Google. Votre fiche Google appara\u00eet o\u00f9 ?\nSur Google Maps, il appelle souvent l'une des premi\u00e8res fiches Google qu'il voit.\n\n#FicheGoogle #Serrurier #Quimper\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1mqh0r014lkb7zp5x1e610",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-12-01T18:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgaoHxZMnny/",
+            "content": "Serrurier \u00e0 Quimper, un client bloqu\u00e9 dehors tape votre m\u00e9tier sur Google. Votre fiche Google appara\u00eet o\u00f9 ?\n\nIl est tard, la cl\u00e9 est rest\u00e9e \u00e0 l'int\u00e9rieur. Il sort son t\u00e9l\u00e9phone et tape \u00ab serrurier \u00bb sur Google Maps. Google lui montre des fiches Google, ces encadr\u00e9s avec la note, les avis et le bouton Appeler.\n\nIl ne fait pas d\u00e9filer longtemps. Il regarde les premi\u00e8res, lit deux avis, et appelle.\n\nVous avez d\u00e9j\u00e0 fait le test ? Votre fiche Google sort \u00e0 quelle place ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Serrurier #Serrurerie #Quimper #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1mqh45014pkb7zxip5xcyx",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-01T18:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1822125166355549",
+            "content": "Serrurier \u00e0 Quimper, un client bloqu\u00e9 dehors tape votre m\u00e9tier sur Google. Votre fiche Google appara\u00eet o\u00f9 ?\n\nEn urgence, personne ne fait d\u00e9filer toute la liste. On ouvre Google Maps, on regarde les premi\u00e8res fiches Google, avec la note, les avis et le t\u00e9l\u00e9phone, et on appelle.\n\nUne fiche Google tenue \u00e0 jour, avec des photos r\u00e9centes et des avis qui ont une r\u00e9ponse, rassure tout de suite.\n\nQuand avez-vous regard\u00e9 votre fiche Google pour la derni\u00e8re fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Serrurier #Serrurerie #Quimper #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
             "id": "cmwrtw5nn0127kb7zxd8k3hds",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -14805,14 +14950,14 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 5,
-                        "sum": 5,
+                        "latest": 6,
+                        "sum": 6,
                         "percentageChange": 0
                     },
                     {
                         "metric": "Reach",
-                        "latest": 1,
-                        "sum": 1,
+                        "latest": 2,
+                        "sum": 2,
                         "percentageChange": 0
                     },
                     {
@@ -14835,6 +14980,165 @@
                     },
                     {
                         "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u99w6016vkb7zls65j6i8",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-01T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7714257540858742786",
+            "content": "Plombier \u00e0 Lyon, combien de soir\u00e9es pour la fiche Google ?\nLe dernier d\u00e9pannage est fini, et il reste les avis \u00e0 lire et les photos \u00e0 publier.\n\n#FicheGoogle #Plombier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1u9a1r0171kb7z2np8oxll",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-01T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2127689342273405433",
+            "content": "Plombier \u00e0 Lyon, combien de soir\u00e9es pour la fiche Google ? Le dernier d\u00e9pannage fini, il reste les avis et les photos. Proenligne s'en occupe en journ\u00e9e. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Plombier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmx1u9qf00177kb7ze4q1qft9",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-01T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1753440349533793",
+            "content": "Pressing \u00e0 Lille, le pressing d'en face r\u00e9pond \u00e0 tous ses avis sur sa fiche Google.\n\nLa fiche Google, c'est la carte de visite que Google montre \u00e0 votre place, avec vos photos, vos avis, vos horaires et l'itin\u00e9raire. Avant de confier un v\u00eatement, beaucoup de clients lisent les avis et les r\u00e9ponses.\n\nUn merci sous un avis positif, une explication calme sous un avis d\u00e9\u00e7u. C'est ce qui donne confiance \u00e0 celui qui h\u00e9site.\n\nR\u00e9pondez-vous \u00e0 tous vos avis, ou seulement aux mauvais ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Pressing #Lille #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u9qi2017bkb7ztwlh78lc",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-01T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2127791259792093656",
+            "content": "Pressing \u00e0 Lille, la fiche Google d'en face rassure plus ? Chaque avis y a une r\u00e9ponse. Le client confie sa veste \u00e0 celui qui r\u00e9pond. Proenligne r\u00e9pond \u00e0 chacun de vos avis. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Pressing",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmx1u9qgq0179kb7zcpwqfh8g",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-12-01T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgaVQI7N_us/",
+            "content": "Pressing \u00e0 Lille, la fiche Google d'en face rassure plus ?\n\nUn client doit faire nettoyer un costume avant un mariage. Il ouvre Google Maps et compare deux pressings. Chacun a sa fiche Google, avec la note, les avis et les horaires.\n\nEn face, chaque avis a une r\u00e9ponse, m\u00eame le moins bon. Chez vous, les avis attendent. Pour un v\u00eatement qui compte, il choisit celui qui a l'air de s'occuper de ses clients.\n\nCombien d'avis de votre fiche Google attendent encore une r\u00e9ponse ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Pressing #Lille #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u9qjj017dkb7z9koiqmgc",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-01T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=aNCBkeNkAL4",
+            "content": "Pressing \u00e0 Lille, la fiche Google d'en face r\u00e9pond \u00e0 ses avis. Et la v\u00f4tre ?\n\nQuand on tape \u00ab pressing pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. Le client y lit vos avis, et surtout vos r\u00e9ponses.\n\nProenligne r\u00e9pond \u00e0 chaque avis, publie une photo le lundi et une publication le jeudi. Les r\u00e9ponses aux avis n\u00e9gatifs sont valid\u00e9es par vous.\n\nQue r\u00e9pondez-vous \u00e0 un client m\u00e9content d'une tache rest\u00e9e ?\n\n#FicheGoogle #Pressing #Lille #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 6,
+                        "sum": 6,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
                         "latest": 0,
                         "sum": 0,
                         "percentageChange": 0
@@ -14944,8 +15248,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 5,
-                        "sum": 5,
+                        "latest": 8,
+                        "sum": 8,
                         "percentageChange": 0
                     },
                     {
@@ -15123,6 +15427,203 @@
             "state": "PUBLISHED",
             "url": "https://www.youtube.com/watch?v=5mTIfOWL3uQ",
             "content": "Ma\u00e7on \u00e0 Bordeaux, votre fiche Google montre-t-elle vos chantiers r\u00e9cents ?\n\nCherchez \u00ab ma\u00e7on \u00bb dans votre ville. Les encadr\u00e9s avec une note et des photos sont des fiches Google. C'est l\u00e0 que le client se fait une id\u00e9e avant d'appeler.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel chantier de cette ann\u00e9e aimeriez-vous montrer sur votre fiche Google ?\n\n#FicheGoogle #Macon #Bordeaux",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u9a400173kb7z4cz2k9qi",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-01T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=wfYQnq1S7RU",
+            "content": "Plombier \u00e0 Lyon, combien de soir\u00e9es pour la fiche Google ?\n\nLa fiche Google, c'est l'encadr\u00e9 qui pr\u00e9sente votre entreprise sur Google et Google Maps, avec vos photos, vos avis et vos horaires. Elle demande un peu de temps chaque semaine, souvent le soir.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis \u00e0 votre place.\n\nQuel soir de la semaine donnez-vous \u00e0 votre fiche Google ?\n\n#FicheGoogle #Plombier #Lyon #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u99xs016xkb7zp5rrz54p",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-01T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1160336723218822",
+            "content": "Plombier \u00e0 Lyon, combien de soir\u00e9es passez-vous sur votre fiche Google ?\n\nVotre fiche Google, c'est ce que le client voit sur Google Maps avant de vous appeler pour une fuite, avec la note, les avis et le t\u00e9l\u00e9phone. Il lit souvent vos r\u00e9ponses aux avis.\n\nAlors apr\u00e8s le dernier d\u00e9pannage, vous r\u00e9pondez, vous publiez une photo, vous v\u00e9rifiez les horaires. Et la soir\u00e9e y passe.\n\n\u00c0 quel moment de la semaine vous occupez-vous de votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Plombier #Lyon #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u99zu016zkb7zw1lztg6x",
+            "platform": "instagram",
+            "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
+            "publishDate": "2026-12-01T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgZm4d4JVbe/",
+            "content": "Plombier \u00e0 Lyon, combien de soir\u00e9es pour la fiche Google ?\n\nLa journ\u00e9e, c'est les fuites, les ballons d'eau chaude, les urgences. Le soir, il reste la fiche Google, ce que Google montre quand on cherche \u00ab plombier \u00bb pr\u00e8s de chez soi, avec vos photos, vos avis et vos horaires.\n\nUn avis \u00e0 remercier, une photo du chantier \u00e0 publier, une info \u00e0 corriger. Rien de long, mais tout tombe apr\u00e8s la journ\u00e9e.\n\nVous vous en occupez plut\u00f4t le soir, le week-end, ou jamais ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Plombier #Lyon #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reach",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Saves",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Shares",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1mqgx4014hkb7zgt2ypxb9",
+            "platform": "linkedin-page",
+            "integrationId": "cmvxyqbk4001vkb7zbrwvu9pt",
+            "publishDate": "2026-12-01T11:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7533496550573064193",
+            "content": "La fiche Google d'une entreprise peut porter des publications, comme de petites actualit\u00e9s.\nBeaucoup de dirigeants l'ignorent, et laissent cette rubrique vide.\n\nLa fiche Google, c'est l'encadr\u00e9 que Google affiche quand on cherche votre m\u00e9tier dans votre ville, avec la note, les photos, les horaires et le t\u00e9l\u00e9phone.\n\nUn exemple fictif. Avant, la fiche Google de Paysages Durand affichait une adresse et un num\u00e9ro, sans aucune publication. Le prospect ne savait pas ce que faisait l'\u00e9quipe.\n\nApr\u00e8s, chaque jeudi, une publication courte pr\u00e9sente le chantier de la semaine, avec une photo. Une haie taill\u00e9e, un massif pr\u00e9par\u00e9 pour l'hiver, une terrasse pos\u00e9e.\n\nPour un client qui compare plusieurs entreprises, la diff\u00e9rence se voit en quelques secondes. L'une donne des nouvelles, l'autre semble \u00e0 l'arr\u00eat.\n\nC'est ce que fait Proenligne chaque semaine, avec une photo le lundi, une publication le jeudi et une r\u00e9ponse \u00e0 chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Paysagiste #TPE",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1u9qdq0175kb7z5v4cfjl3",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-01T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7714361837642631190",
+            "content": "Pressing \u00e0 Lille, la fiche Google d'en face rassure plus ?\nEn face, chaque avis a une r\u00e9ponse polie. Chez vous, des avis rest\u00e9s sans un mot. Le client confie sa veste \u00e0 celui qui r\u00e9pond.\n\n#FicheGoogle #Pressing #Lille\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1mqh2h014nkb7zfao96gyl",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-01T18:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=-P42rSIjxnQ",
+            "content": "Serrurier \u00e0 Quimper, un client bloqu\u00e9 dehors cherche sur Google. Votre fiche Google appara\u00eet o\u00f9 ?\n\nAvant d'appeler un serrurier, le client ouvre sa fiche Google sur Google Maps et lit les avis, les horaires et vos r\u00e9ponses. En urgence, il choisit vite.\n\nProenligne fait vivre votre fiche Google, avec une photo le lundi, une publication le jeudi et une r\u00e9ponse \u00e0 chaque avis.\n\nAvez-vous d\u00e9j\u00e0 cherch\u00e9 votre propre m\u00e9tier sur Google Maps ?\n\n#FicheGoogle #Serrurier #Quimper",
             "stats": {
                 "available": true,
                 "metrics": [
