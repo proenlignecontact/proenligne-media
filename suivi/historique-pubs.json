@@ -3286,5 +3286,38 @@
    "youtube": "cmx1uf0ei01a5kb7znf1ykng8"
   },
   "serie": "supp"
+ },
+ {
+  "date": "2026-12-03",
+  "slug": "electricien-soirees-saint-brieuc-amplif",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "électricien",
+  "ville": "Saint-Brieuc",
+  "valeur": "23 h",
+  "accroches": [
+   "Électricien à Saint-Brieuc, encore sur la *fiche Google* ?"
+  ],
+  "voix": [
+   {
+    "scene": "Probleme",
+    "texte": "Après le chantier, il reste vos avis."
+   },
+   {
+    "scene": "Bascule",
+    "texte": "Pro en ligne s'occupe des photos et des avis."
+   },
+   {
+    "scene": "Bascule",
+    "texte": "Le soir, vous débranchez, vous aussi.",
+    "ancre": 3.0
+   },
+   {
+    "scene": "Offre",
+    "texte": "Testez trente jours offerts, lien en bio."
+   }
+  ],
+  "ambiance": 1,
+  "duree": 16.0
  }
 ]

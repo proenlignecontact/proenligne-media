@@ -1,6 +1,60 @@
 {
  "_lisezmoi": "Posts qui ont décollé (audience ≥ 50 vues ET > 2 × médiane du canal sur 14 jours, cerveau/amplifier.py). Écrit par la tâche quotidienne, lu et vidé par la tâche hebdomadaire après reprise.",
- "a_reprendre": [],
+ "a_reprendre": [
+  {
+   "fiche": "2026-11-24_1900_chauffagiste-appels-nantes",
+   "canal": "youtube",
+   "audience": 60,
+   "mediane_canal": 4,
+   "partages": null,
+   "commentaires": 0,
+   "metier": "chauffagiste",
+   "angle": "peur-de-perdre",
+   "ton": "question",
+   "intention": "utile",
+   "format": "fiche",
+   "creneau": "video",
+   "accroche": "Chauffagiste à Nantes, votre fiche Google est-elle prête pour l'hiver ?",
+   "detecte_le": "2026-12-02"
+  },
+  {
+   "fiche": "2026-11-19_1900_electricien-soirees-saint-brieuc",
+   "canal": "youtube",
+   "audience": 75,
+   "mediane_canal": 4,
+   "partages": null,
+   "commentaires": 0,
+   "metier": "electricien",
+   "angle": "gain-de-temps",
+   "ton": "scene",
+   "intention": "utile",
+   "format": "journee",
+   "creneau": "video",
+   "accroche": "Électricien à Saint-Brieuc, encore devant votre fiche Google à 23 h, après une longue journée de chantier ?",
+   "detecte_le": "2026-12-02",
+   "variante_programmee": {
+    "date": "2026-12-03",
+    "postiz_id": "cmx5tae7w01alkb7zot5pc6nu",
+    "ab": "B"
+   }
+  },
+  {
+   "fiche": "2026-11-18_1900_autoecole-swipe-appels-caen",
+   "canal": "youtube",
+   "audience": 65,
+   "mediane_canal": 4,
+   "partages": null,
+   "commentaires": 0,
+   "metier": "autoecole",
+   "angle": "peur-de-perdre",
+   "ton": "pendant-que",
+   "intention": "utile",
+   "format": "fiche",
+   "creneau": "video",
+   "accroche": "Auto-école à Caen, pendant que vous êtes en leçon, un futur élève passe votre fiche Google sans s'arrêter.",
+   "detecte_le": "2026-12-02"
+  }
+ ],
  "repris": [
   {
    "fiche": "2026-11-02_1900_paysagiste-fiche-endormie-hiver",

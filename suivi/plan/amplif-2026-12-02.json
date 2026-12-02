@@ -1,0 +1,31 @@
+{
+ "creneaux": [
+  {
+   "date": "2026-12-03",
+   "creneau_nominal": "12:45",
+   "heure": "12:45",
+   "utc": "2026-12-03T11:45:00Z",
+   "creneau": "video",
+   "offre": "essai",
+   "intention": "utile",
+   "ab": "B",
+   "metier": "electricien",
+   "angle": "gain-de-temps",
+   "format": "journee",
+   "ton": "scene",
+   "symptome": "avis-sans-reponse",
+   "slug": "electricien-soirees-saint-brieuc-amplif",
+   "accroche": "Électricien à Saint-Brieuc, encore sur la fiche Google ?",
+   "premier_commentaire": "Une réponse à un avis peut tenir en deux phrases. Un merci, le prénom du client et un mot sur le chantier suffisent à rassurer ceux qui lisent votre fiche Google.",
+   "tiktok_title": "Électricien à Saint-Brieuc, encore sur la fiche Google le soir ?",
+   "textes": {
+    "tiktok": "Électricien à Saint-Brieuc, encore sur la fiche Google ?\nLe chantier est fini, et le soir il reste les photos à publier et les avis auxquels répondre sur votre fiche Google.\n\n#FicheGoogle #Electricien #SaintBrieuc\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+   },
+   "media": {
+    "video": "https://media.glidy.uk/5TXyT8WGh3.mp4",
+    "fichier": "medias/2026-12-03/electricien-soirees-saint-brieuc-amplif.mp4"
+   },
+   "notes": "Variante amplifiée de 2026-11-19_1900_electricien-soirees-saint-brieuc (YouTube 75 vs médiane 4). Décalée à 12:45, le 12:30 TikTok étant pris."
+  }
+ ]
+}
