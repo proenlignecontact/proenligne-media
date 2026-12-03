@@ -52,7 +52,12 @@
    "format": "fiche",
    "creneau": "video",
    "accroche": "Auto-école à Caen, pendant que vous êtes en leçon, un futur élève passe votre fiche Google sans s'arrêter.",
-   "detecte_le": "2026-12-02"
+   "detecte_le": "2026-12-02",
+   "variante_programmee": {
+    "date": "2026-12-04",
+    "postiz_id": "cmx78np2d01azkb7z5fcah16k",
+    "ab": "B"
+   }
   }
  ],
  "repris": [

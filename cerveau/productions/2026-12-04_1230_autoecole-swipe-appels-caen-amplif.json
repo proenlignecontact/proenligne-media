@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-04_1230_autoecole-swipe-appels-caen-amplif",
+ "date_paris": "2026-12-04",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Une idée simple. Une photo de vos voitures devant l'auto-école, publiée sur votre fiche Google, rassure les parents qui comparent avant d'inscrire leur enfant.",
+ "jour_semaine": "vendredi",
+ "creneau": "video",
+ "metier": "autoecole",
+ "angle": "peur-de-perdre",
+ "format": "fiche",
+ "ton": "pendant-que",
+ "symptome": "photos-anciennes",
+ "offre": "essai",
+ "accroche": "Auto-école à Caen, un futur élève compare les fiches Google avant d'appeler.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#AutoEcole",
+  "#Caen",
+  "#FicheGoogle"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [
+   "medias/2026-12-04/autoecole-swipe-appels-caen-amplif.mp4"
+  ],
+  "postiz": [
+   "https://media.glidy.uk/2rwOLCovjU.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmx78np2d01azkb7z5fcah16k",
+   "caracteres": 324,
+   "texte": "Auto-école à Caen, un futur élève compare les fiches Google avant d'appeler.\nIl regarde les photos des voitures et les avis. Sans rien de récent sur votre fiche Google, il appelle l'auto-école d'à côté.\n\n#FicheGoogle #AutoEcole #Caen\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "Variante amplifiée (accroche B) de 2026-11-18_1900_autoecole-swipe-appels-caen (YouTube 65 vs médiane 4).",
+ "moteur": "swipe",
+ "angle_video": "Plus d'appels",
+ "ville_video": "Caen",
+ "duree_video": 16.5,
+ "musique": true
+}

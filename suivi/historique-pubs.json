@@ -3319,5 +3319,38 @@
   ],
   "ambiance": 1,
   "duree": 16.0
+ },
+ {
+  "date": "2026-12-04",
+  "slug": "autoecole-swipe-appels-caen-amplif",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "auto-école",
+  "ville": "Caen",
+  "valeur": "",
+  "accroches": [
+   "Auto-école à Caen, un futur élève compare les fiches Google avant d'appeler."
+  ],
+  "voix": [
+   {
+    "scene": "Probleme",
+    "texte": "Sans photo des voitures, on passe."
+   },
+   {
+    "scene": "Bascule",
+    "texte": "Pro en ligne montre vos voitures."
+   },
+   {
+    "scene": "Bascule",
+    "texte": "Cette fois, c'est vous qu'on appelle.",
+    "ancre": 3.0
+   },
+   {
+    "scene": "Offre",
+    "texte": "Le lien est en bio, trente jours offerts."
+   }
+  ],
+  "ambiance": 0,
+  "duree": 16.5
  }
 ]

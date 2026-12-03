@@ -1,0 +1,31 @@
+{
+ "creneaux": [
+  {
+   "date": "2026-12-04",
+   "creneau_nominal": "12:30",
+   "heure": "12:30",
+   "utc": "2026-12-04T11:30:00Z",
+   "creneau": "video",
+   "offre": "essai",
+   "intention": "utile",
+   "ab": "B",
+   "metier": "autoecole",
+   "angle": "peur-de-perdre",
+   "format": "fiche",
+   "ton": "pendant-que",
+   "symptome": "photos-anciennes",
+   "slug": "autoecole-swipe-appels-caen-amplif",
+   "accroche": "Auto-école à Caen, un futur élève compare les fiches Google avant d'appeler.",
+   "premier_commentaire": "Une idée simple. Une photo de vos voitures devant l'auto-école, publiée sur votre fiche Google, rassure les parents qui comparent avant d'inscrire leur enfant.",
+   "tiktok_title": "Auto-école à Caen, un futur élève compare les fiches Google avant d'appeler.",
+   "textes": {
+    "tiktok": "Auto-école à Caen, un futur élève compare les fiches Google avant d'appeler.\nIl regarde les photos des voitures et les avis. Sans rien de récent sur votre fiche Google, il appelle l'auto-école d'à côté.\n\n#FicheGoogle #AutoEcole #Caen\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+   },
+   "media": {
+    "video": "https://media.glidy.uk/2rwOLCovjU.mp4",
+    "fichier": "medias/2026-12-04/autoecole-swipe-appels-caen-amplif.mp4"
+   },
+   "notes": "Variante amplifiée (accroche B) de 2026-11-18_1900_autoecole-swipe-appels-caen (YouTube 65 vs médiane 4)."
+  }
+ ]
+}
