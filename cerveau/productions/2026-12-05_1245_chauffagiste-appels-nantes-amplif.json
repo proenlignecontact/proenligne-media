@@ -1,0 +1,48 @@
+{
+    "id": "2026-12-05_1245_chauffagiste-appels-nantes-amplif",
+    "date_paris": "2026-12-05",
+    "heure_paris": "12:45",
+    "creneau_nominal": "12:45",
+    "intention": "utile",
+    "ab": "B",
+    "premier_commentaire": "Avant les grands froids, vérifiez vos horaires de dépannage et votre numéro sur votre fiche Google. Un numéro juste, c'est un appel qui aboutit.",
+    "jour_semaine": "samedi",
+    "creneau": "video",
+    "metier": "chauffagiste",
+    "angle": "peur-de-perdre",
+    "format": "fiche",
+    "ton": "question",
+    "symptome": "pas-de-nouveaute",
+    "offre": "essai",
+    "accroche": "Chauffagiste à Nantes, votre fiche Google fait appeler ?",
+    "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+    "hashtags": [
+        "#Chauffagiste",
+        "#FicheGoogle",
+        "#Nantes"
+    ],
+    "media": {
+        "type": "video",
+        "fichiers": [
+            "medias/2026-12-05/chauffagiste-appels-nantes-amplif.mp4"
+        ],
+        "postiz": [
+            "https://media.glidy.uk/kgpZVHBXQm.mp4"
+        ]
+    },
+    "publications": [
+        {
+            "canal": "tiktok",
+            "postiz_id": "cmx8o420001bdkb7zo995sk95",
+            "caracteres": 350,
+            "texte": "Chauffagiste à Nantes, votre fiche Google fait appeler ?\nQuand la chaudière lâche, le client regarde votre fiche Google avant de composer le numéro. Des photos récentes et des avis avec réponse, et c'est vous qu'il appelle.\n\n#FicheGoogle #Chauffagiste #Nantes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+        }
+    ],
+    "source": "tache-hebdo",
+    "notes": "Variante amplifiée (nouvelle accroche B) de 2026-11-24_1900_chauffagiste-appels-nantes (YouTube 60 vs médiane 4). Créneau 12:30 TikTok déjà occupé, décalé à 12:45.",
+    "moteur": "cinetique",
+    "angle_video": "Plus d'appels",
+    "ville_video": "Nantes",
+    "duree_video": 17.0,
+    "musique": true
+}

@@ -3352,5 +3352,38 @@
   ],
   "ambiance": 0,
   "duree": 16.5
+ },
+ {
+  "date": "2026-12-05",
+  "slug": "chauffagiste-appels-nantes-amplif",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "chauffagiste",
+  "ville": "Nantes",
+  "valeur": "0",
+  "accroches": [
+   "Chauffagiste à Nantes, votre fiche Google fait *appeler* ?"
+  ],
+  "voix": [
+   {
+    "scene": "Probleme",
+    "texte": "Avant d'appeler, on regarde votre fiche Google."
+   },
+   {
+    "scene": "Bascule",
+    "texte": "Pro en ligne la fait vivre chaque semaine."
+   },
+   {
+    "scene": "Bascule",
+    "texte": "Quand il fait froid, votre fiche Google rassure le client.",
+    "ancre": 3.0
+   },
+   {
+    "scene": "Offre",
+    "texte": "Essayez trente jours offerts, lien en bio."
+   }
+  ],
+  "ambiance": 2,
+  "duree": 17.0
  }
 ]
