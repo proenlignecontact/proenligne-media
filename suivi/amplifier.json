@@ -58,6 +58,22 @@
     "postiz_id": "cmx78np2d01azkb7z5fcah16k",
     "ab": "B"
    }
+  },
+  {
+   "fiche": "2026-12-02_1900_coiffeuse-swipe-soirees-angers",
+   "canal": "youtube",
+   "audience": 53,
+   "mediane_canal": 1,
+   "partages": null,
+   "commentaires": 0,
+   "metier": "coiffeur",
+   "angle": "gain-de-temps",
+   "ton": "pendant-que",
+   "intention": "utile",
+   "format": "journee",
+   "creneau": "video",
+   "accroche": "Coiffeuse à Angers, pendant que le salon ferme, les avis de votre fiche Google attendent une réponse.",
+   "detecte_le": "2026-12-04"
   }
  ],
  "repris": [

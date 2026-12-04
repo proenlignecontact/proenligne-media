@@ -1,384 +1,453 @@
 {
- "recrees": [
-  {
-   "date": "2026-11-07",
-   "ancien_id": "cmvybkzg70095kb7zsunacjbw",
-   "nouvel_id": "cmw6oq08m00mtkb7zpkvporoj",
-   "canal": "instagram",
-   "erreur": "Failed to create media, please try again",
-   "prevu": "2026-11-07T12:30:00Z",
-   "reprogramme": "2026-11-07T19:45:00Z"
-  },
-  {
-   "date": "2026-11-07",
-   "ancien_id": "cmw2ike6200d3kb7z70nnq8b3",
-   "nouvel_id": "cmw6oq0ac00mvkb7zniotzia1",
-   "canal": "instagram",
-   "erreur": "Unknown error, please try again later or contact support",
-   "prevu": "2026-11-07T15:15:00Z",
-   "reprogramme": "2026-11-07T20:00:00Z"
-  },
-  {
-   "date": "2026-11-10",
-   "ancien_id": "cmw2m8os700f1kb7zt6lcli5e",
-   "nouvel_id": "cmwadav6n00ndkb7zpt14j8lt",
-   "canal": "x",
-   "erreur": "state ERROR, champ error vide",
-   "prevu": "2026-11-09T05:00:00Z",
-   "reprogramme": "2026-11-10T09:30:00Z"
-  },
-  {
-   "date": "2026-11-11",
-   "ancien_id": "cmw2m9sll00g5kb7zq68d9c24",
-   "nouvel_id": "cmwbsou0w00nlkb7zal15qb2o",
-   "canal": "tiktok",
-   "erreur": "Failed to upload the video to TikTok",
-   "prevu": "2026-11-10T17:30:00Z",
-   "reprogramme": "2026-11-11T09:30:00Z"
-  },
-  {
-   "date": "2026-11-13",
-   "ancien_id": "cmw2mc1ut00idkb7z9ix6a8ll",
-   "nouvel_id": "cmwenj5gl00o9kb7zopk79uah",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-12T13:35:00Z",
-   "reprogramme": "2026-11-13T09:30:00Z"
-  },
-  {
-   "date": "2026-11-14",
-   "ancien_id": "cmw2md2xh00j7kb7zz3d91l23",
-   "nouvel_id": "cmwg2z9qi00ojkb7zgur72b3k",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-13T12:30:00Z",
-   "reprogramme": "2026-11-14T09:30:00Z"
-  },
-  {
-   "date": "2026-11-14",
-   "ancien_id": "cmw2me1dl00k9kb7zey2gb8et",
-   "nouvel_id": "cmwg2z9os00ohkb7z2ifdutiu",
-   "canal": "x",
-   "erreur": "state ERROR, champ error vide",
-   "prevu": "2026-11-14T05:00:00Z",
-   "reprogramme": "2026-11-14T09:30:00Z"
-  },
-  {
-   "date": "2026-11-15",
-   "ancien_id": "cmw2me1iz00kfkb7z98b4h2gv",
-   "nouvel_id": "cmwhieoo600orkb7z1qlenr6k",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-14T12:15:00Z",
-   "reprogramme": "2026-11-15T09:30:00Z"
-  },
-  {
-   "date": "2026-11-15",
-   "ancien_id": "cmw2mej2s00krkb7zb4qin6sj",
-   "nouvel_id": "cmwhieoqj00otkb7zdh2nv25h",
-   "canal": "tiktok",
-   "erreur": "Failed to upload the video to TikTok",
-   "prevu": "2026-11-14T15:15:00Z",
-   "reprogramme": "2026-11-15T09:30:00Z"
-  },
-  {
-   "date": "2026-11-16",
-   "ancien_id": "cmw2mexuv00l7kb7z3qg1vr36",
-   "nouvel_id": "cmwixu4uq00v5kb7z165fq37z",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-15T12:15:00Z",
-   "reprogramme": "2026-11-16T09:30:00Z"
-  },
-  {
-   "date": "2026-11-17",
-   "ancien_id": "cmwhm8s1q00oxkb7z042anvzl",
-   "nouvel_id": "cmwkd9yfc00vfkb7z8jf5uxnw",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-16T12:00:00Z",
-   "reprogramme": "2026-11-17T09:30:00Z"
-  },
-  {
-   "date": "2026-11-18",
-   "ancien_id": "cmwhm9jge00p7kb7zq4ozrjbd",
-   "nouvel_id": "cmwlsqklf00vnkb7zfahavrbd",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-17T12:15:00Z",
-   "reprogramme": "2026-11-18T09:30:00Z"
-  },
-  {
-   "date": "2026-11-19",
-   "ancien_id": "cmwhma68q00pjkb7zyewnppvj",
-   "nouvel_id": "cmwn85qxx00vxkb7zqrl9ploy",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-18T12:15:00Z",
-   "reprogramme": "2026-11-19T09:30:00Z"
-  },
-  {
-   "date": "2026-11-20",
-   "ancien_id": "cmwhmb39o00pvkb7zygt6nmm6",
-   "nouvel_id": "cmwonll6h00w3kb7zkjtsivor",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-19T12:45:00Z",
-   "reprogramme": "2026-11-20T09:30:00Z"
-  },
-  {
-   "date": "2026-11-21",
-   "ancien_id": "cmwhmbngk00q7kb7zl7pve27t",
-   "nouvel_id": "cmwq31y7z00wdkb7z4og5753y",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-20T12:00:00Z",
-   "reprogramme": "2026-11-21T09:30:00Z"
-  },
-  {
-   "date": "2026-11-22",
-   "ancien_id": "cmwhmcgob00qjkb7zy7szdvrs",
-   "nouvel_id": "cmwrihwk600wlkb7zu40m5kv6",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-21T12:30:00Z",
-   "reprogramme": "2026-11-22T09:30:00Z"
-  },
-  {
-   "date": "2026-11-23",
-   "ancien_id": "cmwhmd2im00qtkb7zg8nyqbss",
-   "nouvel_id": "cmwsxynby012xkb7ziredqkqd",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-22T12:30:00Z",
-   "reprogramme": "2026-11-23T09:30:00Z"
-  },
-  {
-   "date": "2026-11-23",
-   "ancien_id": "cmwhu0pyo00uvkb7zs3dmndtn",
-   "nouvel_id": "cmwsxyne1012zkb7z3ft2zyyl",
-   "canal": "facebook",
-   "erreur": "The Facebook Page or post this was targeting no longer exists, please reconnect the channel and schedule again",
-   "prevu": "2026-11-22T15:30:00Z",
-   "reprogramme": "2026-11-23T09:30:00Z"
-  },
-  {
-   "date": "2026-11-24",
-   "ancien_id": "cmwrmerfg00wpkb7zg8opbywj",
-   "nouvel_id": "cmwude1py0133kb7z8cvkg6yu",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-23T12:45:00Z",
-   "reprogramme": "2026-11-24T09:30:00Z"
-  },
-  {
-   "date": "2026-11-25",
-   "ancien_id": "cmwrmfgnx00wzkb7z0b6tnn1y",
-   "nouvel_id": "cmwvsumqy0137kb7zz7u2m5et",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-24T11:30:00Z",
-   "reprogramme": "2026-11-25T09:30:00Z"
-  },
-  {
-   "date": "2026-11-26",
-   "ancien_id": "cmwrmg2gj00xbkb7zky0tqgv0",
-   "nouvel_id": "cmwx89279013dkb7z5gfysf21",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-25T12:30:00Z",
-   "reprogramme": "2026-11-26T09:30:00Z"
-  },
-  {
-   "date": "2026-11-27",
-   "ancien_id": "cmwrmgw2w00xnkb7zcj7uzg8y",
-   "nouvel_id": "cmwynov3d013jkb7z8wl90udc",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-26T11:45:00Z",
-   "reprogramme": "2026-11-27T09:30:00Z"
-  },
-  {
-   "date": "2026-11-28",
-   "ancien_id": "cmwrmhivl00xzkb7z59l91dgk",
-   "nouvel_id": "cmx035ad5013rkb7zi7crmufl",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-27T12:45:00Z",
-   "reprogramme": "2026-11-28T09:30:00Z"
-  },
-  {
-   "date": "2026-11-29",
-   "ancien_id": "cmwrmi6ib00ybkb7zvvum37cg",
-   "nouvel_id": "cmx1ikll60141kb7z7n773vyg",
-   "canal": "instagram",
-   "erreur": "Instagram blocked your request",
-   "prevu": "2026-11-28T12:45:00Z",
-   "reprogramme": "2026-11-29T09:30:00Z"
-  },
-  {
-   "date": "2026-12-03",
-   "ancien_id": "cmx1mr3z4014rkb7zrbi8rwng",
-   "nouvel_id": "cmx78bje901atkb7zcccdyt2l",
-   "canal": "instagram",
-   "erreur": "state ERROR, champ error vide",
-   "prevu": "2026-12-02T12:00:00Z",
-   "reprogramme": "2026-12-03T09:30:00Z"
-  },
-  {
-   "date": "2026-12-03",
-   "ancien_id": "cmx1uarir017tkb7z4smvt3p8",
-   "nouvel_id": "cmx78bjfx01avkb7zmxdvc9l9",
-   "canal": "instagram",
-   "erreur": "state ERROR, champ error vide",
-   "prevu": "2026-12-02T15:15:00Z",
-   "reprogramme": "2026-12-03T09:30:00Z"
-  },
-  {
-   "date": "2026-12-03",
-   "ancien_id": "cmx1mr42o014vkb7zocbuokr3",
-   "nouvel_id": "cmx78bjhg01axkb7zxhjphpjg",
-   "canal": "instagram",
-   "erreur": "state ERROR, champ error vide",
-   "prevu": "2026-12-02T18:00:00Z",
-   "reprogramme": "2026-12-03T09:30:00Z"
-  }
- ],
- "echecs": [
-  {
-   "date": "2026-11-03",
-   "postiz_id": "cmvybe4a1006pkb7zuua09yzk",
-   "canal": "tiktok",
-   "publie_prevu": "2026-11-02T19:29:00Z",
-   "erreur": "App not approved for public posting, contact support",
-   "note": "Non recréé : réglage content_posting_method UPLOAD et refus TikTok lié à l'application (recréer à l'identique échouerait pareil). À traiter manuellement."
-  },
-  {
-   "date": "2026-11-14",
-   "postiz_id": "cmwenj5gl00o9kb7zopk79uah",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-13T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmw2mc1ut00idkb7z9ix6a8ll, carrousel auto-école), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-15",
-   "postiz_id": "cmwg2z9qi00ojkb7zgur72b3k",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-14T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmw2md2xh00j7kb7zz3d91l23, électricien), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-16",
-   "postiz_id": "cmwhieoo600orkb7z1qlenr6k",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-15T09:30:00Z",
-   "erreur": "Instagram blocked your request (déjà recréé une fois, carrousel garage)"
-  },
-  {
-   "date": "2026-11-17",
-   "postiz_id": "cmwixu4uq00v5kb7z165fq37z",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-16T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmw2mexuv00l7kb7z3qg1vr36, serrurier avant/après), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-18",
-   "postiz_id": "cmwkd9yfc00vfkb7z8jf5uxnw",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-17T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwhm8s1q00oxkb7z042anvzl, carrousel chauffagiste), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-19",
-   "postiz_id": "cmwlsqklf00vnkb7zfahavrbd",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-18T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwhm9jge00p7kb7zq4ozrjbd, carrousel paysagiste avant/après), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-20",
-   "postiz_id": "cmwn85qxx00vxkb7zqrl9ploy",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-19T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwhma68q00pjkb7zyewnppvj, carrousel esthéticienne sondage), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-21",
-   "postiz_id": "cmwonll6h00w3kb7zkjtsivor",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-20T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwhmb39o00pvkb7zygt6nmm6, carrousel maçon chantier en cours), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-22",
-   "postiz_id": "cmwq31y7z00wdkb7z4og5753y",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-21T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwhmbngk00q7kb7zl7pve27t, carrousel coiffeur sondage avis), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-23",
-   "postiz_id": "cmwrihwk600wlkb7zu40m5kv6",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-22T09:30:00Z",
-   "erreur": "Timeout downloading media, please try again",
-   "note": "Déjà recréé (ancien cmwhmcgob00qjkb7zy7szdvrs, carrousel offre « sans vos soirées »), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-24",
-   "postiz_id": "cmwsxynby012xkb7ziredqkqd",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-23T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwhmd2im00qtkb7zg8nyqbss, carrousel garage avant/après), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-25",
-   "postiz_id": "cmwude1py0133kb7z8cvkg6yu",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-24T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwrmerfg00wpkb7zg8opbywj, carrousel coiffeur nouvelle prestation), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-26",
-   "postiz_id": "cmwvsumqy0137kb7zz7u2m5et",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-25T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwrmfgnx00wzkb7z0b6tnn1y, carrousel maçon avant/après), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-27",
-   "postiz_id": "cmwx89279013dkb7z5gfysf21",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-26T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwrmg2gj00xbkb7zky0tqgv0, carrousel boulangerie horaires de fêtes), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-28",
-   "postiz_id": "cmwynov3d013jkb7z8wl90udc",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-27T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwrmgw2w00xnkb7zcj7uzg8y, carrousel serrurier avis négatif), échoue encore : non recréé."
-  },
-  {
-   "date": "2026-11-29",
-   "postiz_id": "cmx035ad5013rkb7zi7crmufl",
-   "canal": "instagram",
-   "publie_prevu": "2026-11-28T09:30:00Z",
-   "erreur": "Instagram blocked your request",
-   "note": "Déjà recréé (ancien cmwrmhivl00xzkb7z59l91dgk, carrousel esthéticienne avant/après réponses aux avis), échoue encore : non recréé."
-  }
- ]
+  "recrees": [
+    {
+      "date": "2026-11-07",
+      "ancien_id": "cmvybkzg70095kb7zsunacjbw",
+      "nouvel_id": "cmw6oq08m00mtkb7zpkvporoj",
+      "canal": "instagram",
+      "erreur": "Failed to create media, please try again",
+      "prevu": "2026-11-07T12:30:00Z",
+      "reprogramme": "2026-11-07T19:45:00Z"
+    },
+    {
+      "date": "2026-11-07",
+      "ancien_id": "cmw2ike6200d3kb7z70nnq8b3",
+      "nouvel_id": "cmw6oq0ac00mvkb7zniotzia1",
+      "canal": "instagram",
+      "erreur": "Unknown error, please try again later or contact support",
+      "prevu": "2026-11-07T15:15:00Z",
+      "reprogramme": "2026-11-07T20:00:00Z"
+    },
+    {
+      "date": "2026-11-10",
+      "ancien_id": "cmw2m8os700f1kb7zt6lcli5e",
+      "nouvel_id": "cmwadav6n00ndkb7zpt14j8lt",
+      "canal": "x",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-11-09T05:00:00Z",
+      "reprogramme": "2026-11-10T09:30:00Z"
+    },
+    {
+      "date": "2026-11-11",
+      "ancien_id": "cmw2m9sll00g5kb7zq68d9c24",
+      "nouvel_id": "cmwbsou0w00nlkb7zal15qb2o",
+      "canal": "tiktok",
+      "erreur": "Failed to upload the video to TikTok",
+      "prevu": "2026-11-10T17:30:00Z",
+      "reprogramme": "2026-11-11T09:30:00Z"
+    },
+    {
+      "date": "2026-11-13",
+      "ancien_id": "cmw2mc1ut00idkb7z9ix6a8ll",
+      "nouvel_id": "cmwenj5gl00o9kb7zopk79uah",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-12T13:35:00Z",
+      "reprogramme": "2026-11-13T09:30:00Z"
+    },
+    {
+      "date": "2026-11-14",
+      "ancien_id": "cmw2md2xh00j7kb7zz3d91l23",
+      "nouvel_id": "cmwg2z9qi00ojkb7zgur72b3k",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-13T12:30:00Z",
+      "reprogramme": "2026-11-14T09:30:00Z"
+    },
+    {
+      "date": "2026-11-14",
+      "ancien_id": "cmw2me1dl00k9kb7zey2gb8et",
+      "nouvel_id": "cmwg2z9os00ohkb7z2ifdutiu",
+      "canal": "x",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-11-14T05:00:00Z",
+      "reprogramme": "2026-11-14T09:30:00Z"
+    },
+    {
+      "date": "2026-11-15",
+      "ancien_id": "cmw2me1iz00kfkb7z98b4h2gv",
+      "nouvel_id": "cmwhieoo600orkb7z1qlenr6k",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-14T12:15:00Z",
+      "reprogramme": "2026-11-15T09:30:00Z"
+    },
+    {
+      "date": "2026-11-15",
+      "ancien_id": "cmw2mej2s00krkb7zb4qin6sj",
+      "nouvel_id": "cmwhieoqj00otkb7zdh2nv25h",
+      "canal": "tiktok",
+      "erreur": "Failed to upload the video to TikTok",
+      "prevu": "2026-11-14T15:15:00Z",
+      "reprogramme": "2026-11-15T09:30:00Z"
+    },
+    {
+      "date": "2026-11-16",
+      "ancien_id": "cmw2mexuv00l7kb7z3qg1vr36",
+      "nouvel_id": "cmwixu4uq00v5kb7z165fq37z",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-15T12:15:00Z",
+      "reprogramme": "2026-11-16T09:30:00Z"
+    },
+    {
+      "date": "2026-11-17",
+      "ancien_id": "cmwhm8s1q00oxkb7z042anvzl",
+      "nouvel_id": "cmwkd9yfc00vfkb7z8jf5uxnw",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-16T12:00:00Z",
+      "reprogramme": "2026-11-17T09:30:00Z"
+    },
+    {
+      "date": "2026-11-18",
+      "ancien_id": "cmwhm9jge00p7kb7zq4ozrjbd",
+      "nouvel_id": "cmwlsqklf00vnkb7zfahavrbd",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-17T12:15:00Z",
+      "reprogramme": "2026-11-18T09:30:00Z"
+    },
+    {
+      "date": "2026-11-19",
+      "ancien_id": "cmwhma68q00pjkb7zyewnppvj",
+      "nouvel_id": "cmwn85qxx00vxkb7zqrl9ploy",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-18T12:15:00Z",
+      "reprogramme": "2026-11-19T09:30:00Z"
+    },
+    {
+      "date": "2026-11-20",
+      "ancien_id": "cmwhmb39o00pvkb7zygt6nmm6",
+      "nouvel_id": "cmwonll6h00w3kb7zkjtsivor",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-19T12:45:00Z",
+      "reprogramme": "2026-11-20T09:30:00Z"
+    },
+    {
+      "date": "2026-11-21",
+      "ancien_id": "cmwhmbngk00q7kb7zl7pve27t",
+      "nouvel_id": "cmwq31y7z00wdkb7z4og5753y",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-20T12:00:00Z",
+      "reprogramme": "2026-11-21T09:30:00Z"
+    },
+    {
+      "date": "2026-11-22",
+      "ancien_id": "cmwhmcgob00qjkb7zy7szdvrs",
+      "nouvel_id": "cmwrihwk600wlkb7zu40m5kv6",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-21T12:30:00Z",
+      "reprogramme": "2026-11-22T09:30:00Z"
+    },
+    {
+      "date": "2026-11-23",
+      "ancien_id": "cmwhmd2im00qtkb7zg8nyqbss",
+      "nouvel_id": "cmwsxynby012xkb7ziredqkqd",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-22T12:30:00Z",
+      "reprogramme": "2026-11-23T09:30:00Z"
+    },
+    {
+      "date": "2026-11-23",
+      "ancien_id": "cmwhu0pyo00uvkb7zs3dmndtn",
+      "nouvel_id": "cmwsxyne1012zkb7z3ft2zyyl",
+      "canal": "facebook",
+      "erreur": "The Facebook Page or post this was targeting no longer exists, please reconnect the channel and schedule again",
+      "prevu": "2026-11-22T15:30:00Z",
+      "reprogramme": "2026-11-23T09:30:00Z"
+    },
+    {
+      "date": "2026-11-24",
+      "ancien_id": "cmwrmerfg00wpkb7zg8opbywj",
+      "nouvel_id": "cmwude1py0133kb7z8cvkg6yu",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-23T12:45:00Z",
+      "reprogramme": "2026-11-24T09:30:00Z"
+    },
+    {
+      "date": "2026-11-25",
+      "ancien_id": "cmwrmfgnx00wzkb7z0b6tnn1y",
+      "nouvel_id": "cmwvsumqy0137kb7zz7u2m5et",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-24T11:30:00Z",
+      "reprogramme": "2026-11-25T09:30:00Z"
+    },
+    {
+      "date": "2026-11-26",
+      "ancien_id": "cmwrmg2gj00xbkb7zky0tqgv0",
+      "nouvel_id": "cmwx89279013dkb7z5gfysf21",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-25T12:30:00Z",
+      "reprogramme": "2026-11-26T09:30:00Z"
+    },
+    {
+      "date": "2026-11-27",
+      "ancien_id": "cmwrmgw2w00xnkb7zcj7uzg8y",
+      "nouvel_id": "cmwynov3d013jkb7z8wl90udc",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-26T11:45:00Z",
+      "reprogramme": "2026-11-27T09:30:00Z"
+    },
+    {
+      "date": "2026-11-28",
+      "ancien_id": "cmwrmhivl00xzkb7z59l91dgk",
+      "nouvel_id": "cmx035ad5013rkb7zi7crmufl",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-27T12:45:00Z",
+      "reprogramme": "2026-11-28T09:30:00Z"
+    },
+    {
+      "date": "2026-11-29",
+      "ancien_id": "cmwrmi6ib00ybkb7zvvum37cg",
+      "nouvel_id": "cmx1ikll60141kb7z7n773vyg",
+      "canal": "instagram",
+      "erreur": "Instagram blocked your request",
+      "prevu": "2026-11-28T12:45:00Z",
+      "reprogramme": "2026-11-29T09:30:00Z"
+    },
+    {
+      "date": "2026-12-03",
+      "ancien_id": "cmx1mr3z4014rkb7zrbi8rwng",
+      "nouvel_id": "cmx78bje901atkb7zcccdyt2l",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-02T12:00:00Z",
+      "reprogramme": "2026-12-03T09:30:00Z"
+    },
+    {
+      "date": "2026-12-03",
+      "ancien_id": "cmx1uarir017tkb7z4smvt3p8",
+      "nouvel_id": "cmx78bjfx01avkb7zmxdvc9l9",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-02T15:15:00Z",
+      "reprogramme": "2026-12-03T09:30:00Z"
+    },
+    {
+      "date": "2026-12-03",
+      "ancien_id": "cmx1mr42o014vkb7zocbuokr3",
+      "nouvel_id": "cmx78bjhg01axkb7zxhjphpjg",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-02T18:00:00Z",
+      "reprogramme": "2026-12-03T09:30:00Z"
+    },
+    {
+      "date": "2026-12-04",
+      "ancien_id": "cmx1mrz2h0153kb7zghaag37w",
+      "nouvel_id": "cmx8nrtnd01b3kb7zf6pejenz",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-03T12:15:00Z",
+      "reprogramme": "2026-12-04T09:30:00Z"
+    },
+    {
+      "date": "2026-12-04",
+      "ancien_id": "cmx1mrz7w0159kb7zu6df3u8m",
+      "nouvel_id": "cmx8nrtow01b5kb7z385afn0c",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-03T18:00:00Z",
+      "reprogramme": "2026-12-04T09:30:00Z"
+    },
+    {
+      "date": "2026-12-04",
+      "ancien_id": "cmx1ubalh0183kb7z9b6dal0m",
+      "nouvel_id": "cmx8nrtqx01b7kb7zcxza16tb",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-03T09:30:00Z",
+      "reprogramme": "2026-12-04T09:30:00Z"
+    },
+    {
+      "date": "2026-12-04",
+      "ancien_id": "cmx1ubtzx018dkb7zm5qpakoh",
+      "nouvel_id": "cmx8nrtsn01b9kb7z7tnjd3ts",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-03T15:00:00Z",
+      "reprogramme": "2026-12-04T09:30:00Z"
+    },
+    {
+      "date": "2026-12-04",
+      "ancien_id": "cmx1ubtws0189kb7z810vg1p7",
+      "nouvel_id": "cmx8nrttx01bbkb7z0s2wyhgj",
+      "canal": "tiktok",
+      "erreur": "TikTok limits pending posts to 5 within any 24-hour period. Please check your TikTok inbox in the TikTok mobile app and try again after 24 hours.",
+      "prevu": "2026-12-03T15:00:00Z",
+      "reprogramme": "2026-12-04T09:30:00Z"
+    }
+  ],
+  "echecs": [
+    {
+      "date": "2026-11-03",
+      "postiz_id": "cmvybe4a1006pkb7zuua09yzk",
+      "canal": "tiktok",
+      "publie_prevu": "2026-11-02T19:29:00Z",
+      "erreur": "App not approved for public posting, contact support",
+      "note": "Non recréé : réglage content_posting_method UPLOAD et refus TikTok lié à l'application (recréer à l'identique échouerait pareil). À traiter manuellement."
+    },
+    {
+      "date": "2026-11-14",
+      "postiz_id": "cmwenj5gl00o9kb7zopk79uah",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-13T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmw2mc1ut00idkb7z9ix6a8ll, carrousel auto-école), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-15",
+      "postiz_id": "cmwg2z9qi00ojkb7zgur72b3k",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-14T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmw2md2xh00j7kb7zz3d91l23, électricien), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-16",
+      "postiz_id": "cmwhieoo600orkb7z1qlenr6k",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-15T09:30:00Z",
+      "erreur": "Instagram blocked your request (déjà recréé une fois, carrousel garage)"
+    },
+    {
+      "date": "2026-11-17",
+      "postiz_id": "cmwixu4uq00v5kb7z165fq37z",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-16T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmw2mexuv00l7kb7z3qg1vr36, serrurier avant/après), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-18",
+      "postiz_id": "cmwkd9yfc00vfkb7z8jf5uxnw",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-17T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwhm8s1q00oxkb7z042anvzl, carrousel chauffagiste), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-19",
+      "postiz_id": "cmwlsqklf00vnkb7zfahavrbd",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-18T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwhm9jge00p7kb7zq4ozrjbd, carrousel paysagiste avant/après), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-20",
+      "postiz_id": "cmwn85qxx00vxkb7zqrl9ploy",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-19T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwhma68q00pjkb7zyewnppvj, carrousel esthéticienne sondage), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-21",
+      "postiz_id": "cmwonll6h00w3kb7zkjtsivor",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-20T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwhmb39o00pvkb7zygt6nmm6, carrousel maçon chantier en cours), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-22",
+      "postiz_id": "cmwq31y7z00wdkb7z4og5753y",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-21T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwhmbngk00q7kb7zl7pve27t, carrousel coiffeur sondage avis), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-23",
+      "postiz_id": "cmwrihwk600wlkb7zu40m5kv6",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-22T09:30:00Z",
+      "erreur": "Timeout downloading media, please try again",
+      "note": "Déjà recréé (ancien cmwhmcgob00qjkb7zy7szdvrs, carrousel offre « sans vos soirées »), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-24",
+      "postiz_id": "cmwsxynby012xkb7ziredqkqd",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-23T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwhmd2im00qtkb7zg8nyqbss, carrousel garage avant/après), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-25",
+      "postiz_id": "cmwude1py0133kb7z8cvkg6yu",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-24T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwrmerfg00wpkb7zg8opbywj, carrousel coiffeur nouvelle prestation), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-26",
+      "postiz_id": "cmwvsumqy0137kb7zz7u2m5et",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-25T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwrmfgnx00wzkb7z0b6tnn1y, carrousel maçon avant/après), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-27",
+      "postiz_id": "cmwx89279013dkb7z5gfysf21",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-26T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwrmg2gj00xbkb7zky0tqgv0, carrousel boulangerie horaires de fêtes), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-28",
+      "postiz_id": "cmwynov3d013jkb7z8wl90udc",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-27T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwrmgw2w00xnkb7zcj7uzg8y, carrousel serrurier avis négatif), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-11-29",
+      "postiz_id": "cmx035ad5013rkb7zi7crmufl",
+      "canal": "instagram",
+      "publie_prevu": "2026-11-28T09:30:00Z",
+      "erreur": "Instagram blocked your request",
+      "note": "Déjà recréé (ancien cmwrmhivl00xzkb7z59l91dgk, carrousel esthéticienne avant/après réponses aux avis), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-04",
+      "postiz_id": "cmx78bjhg01axkb7zxhjphpjg",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-03T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (coiffeuse Angers), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-04",
+      "postiz_id": "cmx78bjfx01avkb7zmxdvc9l9",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-03T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (fleuriste Toulouse (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-04",
+      "postiz_id": "cmx78bje901atkb7zcccdyt2l",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-03T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (plombier sondage), échoue encore : non recréé."
+    }
+  ]
 }
