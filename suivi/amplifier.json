@@ -78,7 +78,12 @@
       "format": "journee",
       "creneau": "video",
       "accroche": "Coiffeuse à Angers, pendant que le salon ferme, les avis de votre fiche Google attendent une réponse.",
-      "detecte_le": "2026-12-04"
+      "detecte_le": "2026-12-04",
+      "variante_programmee": {
+        "date": "2026-12-06",
+        "postiz_id": "cmxa3k0in01bpkb7ztlvgyfsd",
+        "ab": "B"
+      }
     }
   ],
   "repris": [

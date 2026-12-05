@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-06_1230_coiffeuse-swipe-soirees-angers-amplif",
+ "date_paris": "2026-12-06",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Une précision utile. Sur votre fiche Google, une réponse courte et personnelle à chaque avis suffit, avec le prénom du client et un mot sur sa coupe.",
+ "jour_semaine": "dimanche",
+ "creneau": "video",
+ "metier": "coiffeur",
+ "angle": "gain-de-temps",
+ "format": "journee",
+ "ton": "pendant-que",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Angers",
+  "#Coiffeuse",
+  "#FicheGoogle"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [
+   "medias/2026-12-06/coiffeuse-swipe-soirees-angers-amplif.mp4"
+  ],
+  "postiz": [
+   "https://media.glidy.uk/53tmfwbJ4M.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxa3k0in01bpkb7ztlvgyfsd",
+   "caracteres": 333,
+   "texte": "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?\nLe salon fermé, il reste les avis à remercier, la photo du jour, les horaires des fêtes. Proenligne s'en charge, et vous rentrez.\n\n#FicheGoogle #Coiffeuse #Angers\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "Variante amplifiée (accroche B) de 2026-12-02_1900_coiffeuse-swipe-soirees-angers (YouTube 53 vs médiane 1).",
+ "moteur": "swipe",
+ "angle_video": "Du temps libre",
+ "ville_video": "Angers",
+ "duree_video": 17.0,
+ "musique": true
+}

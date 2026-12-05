@@ -1,0 +1,31 @@
+{
+ "creneaux": [
+  {
+   "date": "2026-12-06",
+   "creneau_nominal": "12:30",
+   "heure": "12:30",
+   "utc": "2026-12-06T11:30:00Z",
+   "creneau": "video",
+   "offre": "essai",
+   "intention": "utile",
+   "ab": "B",
+   "metier": "coiffeur",
+   "angle": "gain-de-temps",
+   "format": "journee",
+   "ton": "pendant-que",
+   "symptome": "avis-sans-reponse",
+   "slug": "coiffeuse-swipe-soirees-angers-amplif",
+   "accroche": "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?",
+   "premier_commentaire": "Une précision utile. Sur votre fiche Google, une réponse courte et personnelle à chaque avis suffit, avec le prénom du client et un mot sur sa coupe.",
+   "tiktok_title": "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?",
+   "textes": {
+    "tiktok": "Coiffeuse à Angers, et si votre fiche Google ne vous prenait plus vos soirées ?\nLe salon fermé, il reste les avis à remercier, la photo du jour, les horaires des fêtes. Proenligne s'en charge, et vous rentrez.\n\n#FicheGoogle #Coiffeuse #Angers\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+   },
+   "media": {
+    "video": "https://media.glidy.uk/53tmfwbJ4M.mp4",
+    "fichier": "medias/2026-12-06/coiffeuse-swipe-soirees-angers-amplif.mp4"
+   },
+   "notes": "Variante amplifiée (accroche B) de 2026-12-02_1900_coiffeuse-swipe-soirees-angers (YouTube 53 vs médiane 1)."
+  }
+ ]
+}

@@ -287,6 +287,42 @@
       "erreur": "TikTok limits pending posts to 5 within any 24-hour period. Please check your TikTok inbox in the TikTok mobile app and try again after 24 hours.",
       "prevu": "2026-12-03T15:00:00Z",
       "reprogramme": "2026-12-04T09:30:00Z"
+    },
+    {
+      "date": "2026-12-05",
+      "ancien_id": "cmx1mslig015jkb7znrmsyaeo",
+      "nouvel_id": "cmxa37wak01bhkb7zllclfxep",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-04T18:15:00Z",
+      "reprogramme": "2026-12-05T09:30:00Z"
+    },
+    {
+      "date": "2026-12-05",
+      "ancien_id": "cmx1uccon018nkb7z6u7shdif",
+      "nouvel_id": "cmxa37wcm01bjkb7z82abnj0u",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-04T08:30:00Z",
+      "reprogramme": "2026-12-05T09:30:00Z"
+    },
+    {
+      "date": "2026-12-05",
+      "ancien_id": "cmx1msleu015fkb7zekg1lczb",
+      "nouvel_id": "cmxa37wem01blkb7zb0lkcf69",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-04T12:00:00Z",
+      "reprogramme": "2026-12-05T09:30:00Z"
+    },
+    {
+      "date": "2026-12-05",
+      "ancien_id": "cmx1ucvfv018xkb7z6gbbknvb",
+      "nouvel_id": "cmxa37wgb01bnkb7z0dwpp4fs",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-04T16:00:00Z",
+      "reprogramme": "2026-12-05T09:30:00Z"
     }
   ],
   "echecs": [
@@ -448,6 +484,46 @@
       "publie_prevu": "2026-12-03T09:30:00Z",
       "erreur": "state ERROR, champ error vide",
       "note": "Déjà recréé (plombier sondage), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-05",
+      "postiz_id": "cmx8nrtnd01b3kb7zf6pejenz",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-04T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (auto-école idées), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-05",
+      "postiz_id": "cmx8nrtow01b5kb7z385afn0c",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-04T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (chauffagiste Montpellier), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-05",
+      "postiz_id": "cmx8nrtqx01b7kb7zcxza16tb",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-04T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (carrossier Lorient (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-05",
+      "postiz_id": "cmx8nrtsn01b9kb7z7tnjd3ts",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-04T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (toiletteur Vannes (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-05",
+      "postiz_id": "cmx8nrttx01bbkb7z0s2wyhgj",
+      "canal": "tiktok",
+      "publie_prevu": "2026-12-04T09:30:00Z",
+      "erreur": "TikTok limits pending posts to 5 within any 24-hour period. Please check your TikTok inbox in the TikTok mobile app and try again after 24 hours.",
+      "note": "Déjà recréé (toiletteur Vannes (vidéo supp)), échoue encore : non recréé."
     }
   ]
 }
