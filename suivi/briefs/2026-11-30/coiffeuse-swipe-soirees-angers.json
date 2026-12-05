@@ -35,6 +35,10 @@
   "prise-A": {
    "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/GgfKtvc90l7ypsaOHOiF/LHTjHjemCC2P8zkYFPth/content.mp3?Expires=1795950000&KeyName=assets-cdn-key-1&Signature=efrDcbTgqcctjY8R73MNXFMt2Rs=",
    "duree": 13.36
+  },
+  "prise-B": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/1gjELzMjVNz9BrXJbmSJ/rbtXnG6cw1n29o7JMYP8/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bwarmly%5D%20Coiffe_2026-12-05T07%3A26%3A09.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bwarmly%255D%2520Coiffe_2026-12-05T07%253A26%253A09.mp3&Expires=1796464800&KeyName=assets-cdn-key-1&Signature=nBaxb7V9EvRmdlFsT7WgN-C81y0=",
+   "duree": 13.04
   }
  }
 }
