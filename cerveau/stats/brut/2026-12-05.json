@@ -1,55 +1,7 @@
 {
-    "generatedAt": "2026-12-05T07:25:08.038Z",
+    "generatedAt": "2026-12-05T14:29:28.445Z",
     "days": 60,
     "channels": [
-        {
-            "id": "cmvsbyqw20001jv87195lx18q",
-            "name": "Alexandre | Google My Business",
-            "platform": "youtube",
-            "profile": "@proenligne-u5m",
-            "disabled": false,
-            "stats": {
-                "available": true,
-                "metrics": [
-                    {
-                        "metric": "Estimated Minutes Watched",
-                        "latest": 5,
-                        "sum": 136,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Duration",
-                        "latest": 6,
-                        "sum": 359,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Percentage",
-                        "latest": 36,
-                        "sum": 2148.24,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Gained",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Lost",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Likes",
-                        "latest": 0,
-                        "sum": 7,
-                        "percentageChange": null
-                    }
-                ]
-            }
-        },
         {
             "id": "cmvs9p6ky0001mq8gkj2c0a82",
             "name": "Proenligne",
@@ -73,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 124,
+                        "latest": 1,
+                        "sum": 125,
                         "percentageChange": 5
                     },
                     {
@@ -142,6 +94,54 @@
                         "latest": 0,
                         "sum": 0,
                         "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmvsbyqw20001jv87195lx18q",
+            "name": "Alexandre | Google My Business",
+            "platform": "youtube",
+            "profile": "@proenligne-u5m",
+            "disabled": false,
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Estimated Minutes Watched",
+                        "latest": 5,
+                        "sum": 136,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Duration",
+                        "latest": 6,
+                        "sum": 359,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Percentage",
+                        "latest": 36,
+                        "sum": 2148.24,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Gained",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Lost",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 7,
+                        "percentageChange": null
                     }
                 ]
             }
@@ -12276,6 +12276,102 @@
             }
         },
         {
+            "id": "cmx1uderd0193kb7zl9j03b7i",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-05T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7715745568613648406",
+            "content": "Barbier \u00e0 Quimper, le salon ferm\u00e9, votre fiche Google vous attend encore ?\nLe salon balay\u00e9, il reste la photo du d\u00e9grad\u00e9 du jour, les avis \u00e0 remercier, les horaires des f\u00eates.\n\n#FicheGoogle #Barbier #Quimper\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx1udewz019bkb7ztnd3zntf",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-05T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=WJ9aJ_GoZwo",
+            "content": "Barbier \u00e0 Quimper, le salon ferm\u00e9, votre fiche Google vous attend encore ?\n\nQuand on tape \u00ab barbier pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie. La tenir \u00e0 jour prend du temps, souvent le soir.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis \u00e0 votre place.\n\nQuelle coupe vous demande-t-on le plus en ce moment ?\n\n#FicheGoogle #Barbier #Quimper #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1udesl0195kb7zl0inupj2",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-05T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2148661299096765",
+            "content": "Barbier \u00e0 Quimper, vos soir\u00e9es passent sur votre fiche Google ?\n\nLa fiche Google, c'est ce que voit un client quand il cherche un barbier sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Il y lit souvent vos r\u00e9ponses avant de r\u00e9server.\n\nUne photo de coupe, un merci sous un avis, une publication pour les f\u00eates. Chaque t\u00e2che est courte, mais elles se font souvent apr\u00e8s la fermeture.\n\nCombien de temps passez-vous sur votre fiche Google apr\u00e8s la fermeture ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Barbier #Quimper #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1udevl0199kb7zfdtlsgae",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-05T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2129142666369638473",
+            "content": "Barbier \u00e0 Quimper, le salon ferm\u00e9, votre fiche Google vous attend encore ? Les avis et les photos s'empilent. Proenligne publie vos coupes et r\u00e9pond aux avis. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Barbier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmwrtwq8y012pkb7zgh4dwrld",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -12842,6 +12938,32 @@
                         "percentageChange": 0
                     }
                 ]
+            }
+        },
+        {
+            "id": "cmx1mtb47015pkb7zl9hfhqd7",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-05T11:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7715780558428637206",
+            "content": "Chauffagiste \u00e0 Montpellier, votre concurrent montre ses chantiers sur sa fiche Google. Et vous ?\nLa fiche Google, c'est ce qui s'affiche quand un client cherche \u00ab chauffagiste \u00bb sur Google Maps. \u00c0 note \u00e9gale, il voit d'un c\u00f4t\u00e9 des chaudi\u00e8res pos\u00e9es cette semaine, et de l'autre aucune photo r\u00e9cente.\n\n#FicheGoogle #Chauffagiste #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmx8o420001bdkb7zo995sk95",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-05T11:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7715784119226337302",
+            "content": "Chauffagiste \u00e0 Nantes, votre fiche Google fait appeler ?\nQuand la chaudi\u00e8re l\u00e2che, le client regarde votre fiche Google avant de composer le num\u00e9ro. Des photos r\u00e9centes et des avis avec r\u00e9ponse, et c'est vous qu'il appelle.\n\n#FicheGoogle #Chauffagiste #Nantes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
             }
         }
     ]
