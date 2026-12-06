@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-12_1230_coiffeuse-semaine-toulouse",
+ "date_paris": "2026-12-12",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Regrouper les réponses aux avis sur un seul moment de la semaine libère souvent plusieurs soirées.",
+ "jour_semaine": "samedi",
+ "creneau": "video",
+ "metier": "coiffeur",
+ "angle": "gain-de-temps",
+ "format": "journee",
+ "ton": "scene",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Coiffeuse à Toulouse, votre fiche Google vous prend vos soirées ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Coiffeuse",
+  "#FicheGoogle",
+  "#Toulouse"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/dGgcKSsWi9.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxbmph4r01drkb7zv41bechb",
+   "caracteres": 371,
+   "texte": "Coiffeuse à Toulouse, votre fiche Google vous prend vos soirées ?\nVotre fiche Google, c'est ce qui s'affiche quand on cherche « coiffeuse » sur Google Maps. Répondre aux avis et ajouter des photos, ça se fait souvent le soir, après la fermeture.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Du temps libre",
+ "ville_video": "Toulouse",
+ "duree_video": 16.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

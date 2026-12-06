@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-07_1300_plombier-fiche-google-prete-hiver",
+ "date_paris": "2026-12-07",
+ "heure_paris": "13:00",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une astuce de saison. Une courte publication sur la protection des compteurs contre le gel montre votre métier et rend service aux clients du quartier.",
+ "jour_semaine": "lundi",
+ "creneau": "visuel",
+ "metier": "plombier",
+ "angle": "peur-de-perdre",
+ "format": "conseil",
+ "ton": "question",
+ "symptome": "horaires-faux",
+ "offre": "essai",
+ "accroche": "Plombier, votre fiche Google est-elle prête pour les premières gelées ? Faites ces trois vérifications avant les appels d'urgence.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#Plomberie",
+  "#Plombier",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/9a8TdvZNKc.png",
+   "https://media.glidy.uk/PunTlD34gP.png",
+   "https://media.glidy.uk/5hOE81na6Y.png",
+   "https://media.glidy.uk/nimNDSvkoQ.png",
+   "https://media.glidy.uk/UVnajDRNkS.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmm5qb01c7kb7zkxfc6ise",
+   "caracteres": 624,
+   "texte": "Plombier, votre fiche Google est-elle prête pour les premières gelées ? Faites ces trois vérifications avant les appels d'urgence.\n\nQuand un tuyau gèle, le client tape « plombier » sur Google Maps. Il tombe sur des fiches Google, ces encadrés avec la note, les horaires, les photos et le bouton Appeler. Il choisit vite, souvent en quelques secondes.\n\n1. Vérifiez vos horaires et vos jours d'astreinte.\n2. Ajoutez une photo récente d'un dépannage.\n3. Répondez aux derniers avis reçus.\n\nLaquelle de ces trois vérifications faites-vous en premier ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-11_1300_boulangerie-avant-apres-buches",
+ "date_paris": "2026-12-11",
+ "heure_paris": "13:00",
+ "creneau_nominal": "13:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Une précision pratique. Une publication sur votre fiche Google peut porter un bouton Appeler, pratique pour prendre les commandes de bûches.",
+ "jour_semaine": "vendredi",
+ "creneau": "visuel",
+ "metier": "boulangerie",
+ "angle": "preuve",
+ "format": "avant-apres",
+ "ton": "avant-apres",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Avant, la fiche Google de la boulangerie Petit ne parlait jamais des fêtes. Aujourd'hui, une publication par semaine y annonce les bûches dès le début de décembre.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Boulanger",
+  "#Boulangerie",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/kVk0eXUsQ4.png",
+   "https://media.glidy.uk/WsjFA3e9Po.png",
+   "https://media.glidy.uk/8Uf0ZtTbY0.png",
+   "https://media.glidy.uk/3Z6ABnbTm1.png",
+   "https://media.glidy.uk/leHYOtcXm3.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmotof01dhkb7z7pmzf6zb",
+   "caracteres": 771,
+   "texte": "Avant, la fiche Google de la boulangerie Petit ne parlait jamais des fêtes. Aujourd'hui, une publication par semaine y annonce les bûches dès le début de décembre.\n\nCherchez « boulangerie » dans votre ville. Les encadrés avec une note, des photos et des horaires sont des fiches Google. Ils peuvent aussi afficher des publications, comme une petite vitrine en ligne.\n\nAvant, on n'y voyait que la façade et les horaires. Aujourd'hui, chaque semaine de décembre, une publication montre une photo des bûches, les parfums de l'année et la date limite pour commander.\n\nLe client qui cherche une boulangerie sait déjà où commander son dessert.\n\nVos bûches sont-elles déjà sur votre fiche Google ?\n\n#FicheGoogle #Boulangerie #Boulanger #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

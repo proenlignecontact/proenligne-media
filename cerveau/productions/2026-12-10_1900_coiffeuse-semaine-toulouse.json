@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-10_1900_coiffeuse-semaine-toulouse",
+ "date_paris": "2026-12-10",
+ "heure_paris": "19:00",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": "A",
+ "premier_commentaire": "Une astuce pour vos soirées. Prenez les photos de coupes pendant la journée, juste après le brushing, et publiez-les plus tard d'un seul coup.",
+ "jour_semaine": "jeudi",
+ "creneau": "video",
+ "metier": "coiffeur",
+ "angle": "gain-de-temps",
+ "format": "journee",
+ "ton": "scene",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Coiffeuse",
+  "#Coiffure",
+  "#FicheGoogle",
+  "#ReferencementLocal",
+  "#Toulouse"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/gc06VEjQVv.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxbmo9sr01d9kb7zcl7boo2w",
+   "caracteres": 306,
+   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?\nUn avis, une photo, une publication. Et la soirée file.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmo9u701dbkb7z0jdkynht",
+   "caracteres": 646,
+   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?\n\nLa fiche Google, c'est ce que voit une cliente quand elle tape « coiffeuse » sur Google Maps, avec vos photos, vos avis et vos horaires. Elle mérite d'être tenue à jour, alors vous vous y mettez le soir.\n\nUne réponse à un avis, une photo de balayage, une publication pour les fêtes. Chaque tâche est petite. Mises bout à bout, elles prennent vos soirées.\n\nCombien de soirées par semaine passez-vous sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Coiffeuse #Coiffure #Toulouse #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxbmo9v501ddkb7z1b2ctmbn",
+   "caracteres": 465,
+   "texte": "Coiffeuse à Toulouse, il est 23 h et vous êtes encore sur votre fiche Google ?\n\nVotre fiche Google présente votre salon sur Google et Google Maps, avec vos photos, vos avis et vos horaires. La garder vivante prend du temps, souvent pris sur vos soirées.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis. Vous n'y passez plus vos soirées.\n\nÀ quelle heure fermez-vous vraiment votre journée ?\n\n#FicheGoogle #Coiffeuse #Toulouse"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxbmo9wg01dfkb7zpkzvh4fn",
+   "caracteres": 605,
+   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?\n\nSur Google Maps, chaque salon a sa fiche Google, avec la note, les photos et les avis. Les clientes la regardent avant de réserver, et vous le savez.\n\nAlors le soir, vous répondez aux avis et vous cherchez la bonne photo. Ce n'est jamais long, mais ça finit toujours tard.\n\nVous gardez un soir fixe pour votre fiche Google, ou vous y touchez un peu chaque jour ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Coiffeuse #Coiffure #Toulouse #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Du temps libre",
+ "ville_video": "Toulouse",
+ "duree_video": 17.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

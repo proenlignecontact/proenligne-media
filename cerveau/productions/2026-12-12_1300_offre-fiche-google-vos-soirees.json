@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-12_1300_offre-fiche-google-vos-soirees",
+ "date_paris": "2026-12-12",
+ "heure_paris": "12:45",
+ "creneau_nominal": "13:00",
+ "intention": "offre",
+ "ab": null,
+ "premier_commentaire": "Une astuce en attendant. Une réponse à un avis, même courte, montre au client suivant que vous lisez ce qu'on écrit sur vous. 30 jours offerts, le lien est en bio.",
+ "jour_semaine": "samedi",
+ "creneau": "visuel",
+ "metier": "general",
+ "angle": "gain-de-temps",
+ "format": "conseil",
+ "ton": "constat",
+ "symptome": null,
+ "offre": "essai",
+ "accroche": "Vos soirées valent mieux qu'une fiche Google à tenir à jour. Proenligne s'occupe de la vôtre à votre place.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Artisan",
+  "#Commercant",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/yibKxC1fsQ.png",
+   "https://media.glidy.uk/pFBl1Wp42D.png",
+   "https://media.glidy.uk/acArxCNb3D.png",
+   "https://media.glidy.uk/Imnrpw0sIj.png",
+   "https://media.glidy.uk/MGuKPU9cz8.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmph6501dtkb7ztxrv9g67",
+   "caracteres": 665,
+   "texte": "Vos soirées valent mieux qu'une fiche Google à tenir à jour. Proenligne s'occupe de la vôtre à votre place.\n\nQuand un client cherche votre métier sur Google ou Google Maps, il tombe sur votre fiche Google, avec vos photos, vos avis et vos horaires. Pour qu'elle montre une entreprise active, il faut s'en occuper régulièrement.\n\nAvec Proenligne\n✅ une photo de votre travail paraît chaque lundi\n✅ une publication est faite le jeudi\n✅ chaque avis reçoit une réponse, et vous validez celles aux avis négatifs\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Lien en bio.\n\n#FicheGoogle #Artisan #Commercant #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

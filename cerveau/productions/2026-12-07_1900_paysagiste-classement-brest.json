@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-07_1900_paysagiste-classement-brest",
+ "date_paris": "2026-12-07",
+ "heure_paris": "19:45",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Un test simple. Depuis le téléphone d'un proche, tapez « paysagiste » et votre ville sur Google Maps, puis comptez les fiches Google qui passent avant la vôtre.",
+ "jour_semaine": "lundi",
+ "creneau": "video",
+ "metier": "paysagiste",
+ "angle": "peur-de-perdre",
+ "format": "recherche",
+ "ton": "pendant-que",
+ "symptome": "fiche-oubliee",
+ "offre": "essai",
+ "accroche": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Brest",
+  "#FicheGoogle",
+  "#Jardin",
+  "#Paysagiste",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/tjG7Gd9nbv.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxbmm5s601c9kb7zl8khwox5",
+   "caracteres": 436,
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\nLa fiche Google, c'est l'encadré avec la note, les photos et le bouton Appeler. Le client ne fait pas défiler toute la liste, il appelle souvent l'une des premières fiches Google.\n\n#FicheGoogle #Paysagiste #Brest\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmm5tp01cbkb7z5frd2c29",
+   "caracteres": 593,
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\n\nIl tape « paysagiste Brest » sur son téléphone. Google lui montre une liste de fiches Google, avec la note, les photos de jardins et le bouton Appeler.\n\nVous avez les mains dans la terre, le téléphone dans le camion. Lui regarde les premières fiches Google, lit deux avis, et choisit.\n\nVous avez déjà cherché votre métier et votre ville sur Google Maps, comme un client ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Paysagiste #Jardin #Brest #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxbmm5we01cdkb7z7z8rnihy",
+   "caracteres": 511,
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Voit-il votre fiche Google ?\n\nVotre fiche Google, c'est l'encadré que Google affiche quand on cherche « paysagiste » près de chez soi, avec vos photos de jardins, vos avis et votre numéro.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, pendant que vous travaillez.\n\nÀ quelle place sort votre fiche Google quand on cherche votre métier ?\n\n#FicheGoogle #Paysagiste #Brest"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxbmm5ym01cfkb7z1v6dl7fa",
+   "caracteres": 630,
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\n\nSur Google Maps, chaque paysagiste a sa fiche Google, avec la note, les photos et l'itinéraire. Le client compare en quelques secondes, sans vous connaître.\n\nUne fiche Google avec des jardins récents et des avis qui ont une réponse lui donne envie d'appeler. Une fiche Google oubliée, il la passe.\n\nQuand avez-vous ajouté une photo de jardin sur votre fiche Google pour la dernière fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Paysagiste #Jardin #Brest #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Plus de clients",
+ "ville_video": "Brest",
+ "duree_video": 17.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

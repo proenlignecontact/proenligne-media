@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-09_1900_garagiste-swipe-concurrent-lille",
+ "date_paris": "2026-12-09",
+ "heure_paris": "19:00",
+ "creneau_nominal": "19:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Une photo qui marche bien pour un garage, c'est le pont élévateur avec une voiture en cours de réparation. Prenez-la de face, dans un atelier rangé et bien éclairé.",
+ "jour_semaine": "mercredi",
+ "creneau": "video",
+ "metier": "garage",
+ "angle": "preuve",
+ "format": "fiche",
+ "ton": "replique",
+ "symptome": "concurrent-plus-riche",
+ "offre": "essai",
+ "accroche": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Garage",
+  "#Garagiste",
+  "#Lille",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/oPhylt44U6.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxbmnfoz01cvkb7zf393aege",
+   "caracteres": 315,
+   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\nDeux garages, la même note. Il garde celui qui montre son travail.\n\n#FicheGoogle #Garagiste #Lille\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmnfqh01cxkb7z4rp9448d",
+   "caracteres": 751,
+   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\n\nLa fiche Google, c'est l'encadré que Google Maps affiche quand on cherche un garage, avec la note, les photos et les avis. Voici une démonstration avec deux fiches Google qui ont la même note, dans le même quartier. La première montre une façade photographiée il y a longtemps. La seconde montre l'atelier cette semaine, une voiture sur le pont, et un merci sous chaque avis.\n\nLe client ne connaît aucun des deux garages. Il garde le second et l'appelle.\n\nQuelle photo de votre atelier montreriez-vous en premier sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxbmnfsm01czkb7zhwyl3c9s",
+   "caracteres": 491,
+   "texte": "Garagiste à Lille, même note sur Google, mais quelle fiche Google le client garde-t-il ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos et le bouton Appeler. Quand deux notes se valent, le client regarde le reste, les photos récentes et les réponses aux avis.\n\nProenligne montre votre atelier le lundi, publie une actualité le jeudi, et répond à chaque avis.\n\nQu'est-ce qui vous fait choisir un garage que vous ne connaissez pas ?\n\n#FicheGoogle #Garagiste #Lille"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxbmnfux01d1kb7zu65i5tkr",
+   "caracteres": 593,
+   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\n\nDeux garages sur Google Maps, la même note. Sur la première fiche Google, une vieille façade et des avis sans réponse. Sur la seconde, l'atelier de la semaine et des réponses à chaque avis.\n\nRien ne dit que le premier travaille moins bien. Mais c'est le second que le client appelle.\n\nVotre fiche Google montre-t-elle votre atelier tel qu'il est aujourd'hui ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "swipe",
+ "angle_video": "Face au concurrent",
+ "ville_video": "Lille",
+ "duree_video": 16.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

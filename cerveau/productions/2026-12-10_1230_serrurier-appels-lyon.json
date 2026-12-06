@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-10_1230_serrurier-appels-lyon",
+ "date_paris": "2026-12-10",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Un client bloqué dehors lit souvent vos réponses aux avis avant d'appeler. Quelques mots calmes suffisent à le rassurer.",
+ "jour_semaine": "jeudi",
+ "creneau": "video",
+ "metier": "serrurier",
+ "angle": "peur-de-perdre",
+ "format": "fiche",
+ "ton": "question",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Serrurier à Lyon, vos réponses aux avis donnent-elles confiance sur votre fiche Google ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Lyon",
+  "#Serrurier"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/ziTgqMua0u.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxbmo9o501d3kb7zdc5ceuhy",
+   "caracteres": 375,
+   "texte": "Serrurier à Lyon, vos réponses aux avis donnent-elles confiance sur votre fiche Google ?\nAvant d'appeler, le client ouvre les fiches Google des serruriers sur Google Maps. Il lit les avis et vos réponses, puis il appelle celui qui lui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "cinetique",
+ "angle_video": "Plus d'appels",
+ "ville_video": "Lyon",
+ "duree_video": 18.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-13_1900_plombier-duel-saint-brieuc",
+ "date_paris": "2026-12-13",
+ "heure_paris": "19:15",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une réponse à un avis n'a pas besoin d'être longue. Une phrase comme « Merci pour votre confiance, profitez bien de votre nouveau chauffe-eau » suffit souvent.",
+ "jour_semaine": "dimanche",
+ "creneau": "video",
+ "metier": "plombier",
+ "angle": "peur-de-perdre",
+ "format": "fiche",
+ "ton": "replique",
+ "symptome": "concurrent-plus-riche",
+ "offre": "essai",
+ "accroche": "« Lui, il répond à tous ses avis. » Plombier à Saint-Brieuc, la fiche Google d'en face bouge, et la vôtre ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Plomberie",
+  "#Plombier",
+  "#ReferencementLocal",
+  "#SaintBrieuc"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/qSIdx9Epkz.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxbmq0rg01e5kb7zb3v9cua7",
+   "caracteres": 313,
+   "texte": "« Lui, il répond à tous ses avis. » Plombier à Saint-Brieuc, la fiche Google d'en face bouge, et la vôtre ?\nMême quartier, même métier. Le client appelle celui qui a l'air présent.\n\n#FicheGoogle #Plombier #SaintBrieuc\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmq0t501e7kb7zv264vilj",
+   "caracteres": 548,
+   "texte": "« Lui, il répond à tous ses avis. » Plombier à Saint-Brieuc, la fiche Google d'en face bouge, et la vôtre ?\n\nLe client compare deux plombiers sur Google Maps. Deux fiches Google, deux notes proches. Chez l'un, des photos de la semaine et une réponse sous chaque avis. Chez l'autre, rien de neuf depuis longtemps.\n\nIl ne sait pas lequel travaille le mieux. Il appelle celui qui a l'air présent.\n\nRépondez-vous à tous vos avis, même aux plus courts ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Plombier #Plomberie #SaintBrieuc #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxbmq0ve01e9kb7zafk9qyhp",
+   "caracteres": 476,
+   "texte": "Plombier à Saint-Brieuc, la fiche Google de votre concurrent bouge, et la vôtre ?\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche « plombier » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Il la compare à celle du voisin.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nQu'est-ce qui vous ferait choisir un plombier plutôt qu'un autre sur Google Maps ?\n\n#FicheGoogle #Plombier #SaintBrieuc"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxbmq0ws01ebkb7zj4ku0eaj",
+   "caracteres": 547,
+   "texte": "« Lui, il répond à tous ses avis. » Plombier à Saint-Brieuc, la fiche Google d'en face bouge, et la vôtre ?\n\nSur Google Maps, deux plombiers du même quartier. L'une des fiches Google montre des chantiers récents et répond à chaque avis. L'autre semble endormie.\n\nLe client ne connaît ni l'un ni l'autre. Il appelle celui qui donne des nouvelles.\n\nQuand avez-vous répondu à un avis sur votre fiche Google pour la dernière fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Plombier #Plomberie #SaintBrieuc #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Face au concurrent",
+ "ville_video": "Saint-Brieuc",
+ "duree_video": 16.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

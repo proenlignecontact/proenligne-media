@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-13_1300_serrurier-quiz-publication",
+ "date_paris": "2026-12-13",
+ "heure_paris": "13:15",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Pensez aussi à répondre aux avis, même courts. Un client méfiant lit souvent vos réponses avant de vous appeler.",
+ "jour_semaine": "dimanche",
+ "creneau": "visuel",
+ "metier": "serrurier",
+ "angle": "peur-de-perdre",
+ "format": "question",
+ "ton": "contre-intuitif",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Pour un serrurier, la publication la plus utile sur sa fiche Google ne parle pas d'urgence. Petit quiz du dimanche.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal",
+  "#Serrurerie",
+  "#Serrurier"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/Smjc5YnQ6N.png",
+   "https://media.glidy.uk/wOvVIk1oCt.png",
+   "https://media.glidy.uk/9mMxlf0I3T.png",
+   "https://media.glidy.uk/et6WQ2wIdw.png",
+   "https://media.glidy.uk/NGM0NL06en.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmq0q001e3kb7zqwqp41wu",
+   "caracteres": 554,
+   "texte": "Pour un serrurier, la publication la plus utile sur sa fiche Google ne parle pas d'urgence. Petit quiz du dimanche.\n\nVotre fiche Google, c'est l'encadré qui vous présente sur Google Maps, avec la note, les avis, les photos et des publications. Un client méfiant la lit avant de vous confier sa porte.\n\nA. Une promotion sur les clés.\nB. Une serrure posée cette semaine.\nC. Un rappel de vos horaires.\n\nLaquelle rassure le plus ? Réponse dans le carrousel. Et vous, A, B ou C ?\n\n#FicheGoogle #Serrurier #Serrurerie #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-09_1300_estheticienne-sondage-heure-avis",
+ "date_paris": "2026-12-09",
+ "heure_paris": "12:30",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une astuce qui fait gagner du temps. Gardez trois débuts de réponse dans les notes de votre téléphone, puis ajoutez un mot sur le soin de la cliente.",
+ "jour_semaine": "mercredi",
+ "creneau": "visuel",
+ "metier": "estheticienne",
+ "angle": "gain-de-temps",
+ "format": "question",
+ "ton": "constat",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Les avis de votre fiche Google arrivent pendant les soins. La réponse, elle, attend souvent le soir.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Estheticienne",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#InstitutDeBeaute",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/QsBvNwoKao.png",
+   "https://media.glidy.uk/KLCmMWq6I9.png",
+   "https://media.glidy.uk/6U0Hc7pIsv.png",
+   "https://media.glidy.uk/VLQgIf9XEq.png",
+   "https://media.glidy.uk/agHiE4qlzT.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxbmnfns01ctkb7zkjdd2deb",
+   "caracteres": 585,
+   "texte": "Les avis de votre fiche Google arrivent pendant les soins. La réponse, elle, attend souvent le soir.\n\nQuand une cliente cherche un institut près de chez elle, Google affiche des fiches Google avec les photos, les avis et les horaires. Elle lit les avis, et elle regarde si l'institut répond.\n\nEn journée, vous êtes en cabine. Les avis s'accumulent, et la réponse se fait une fois l'institut fermé, sur le canapé.\n\nEt vous, vous répondez entre deux soins, le soir, ou le dimanche d'un seul coup ?\n\n#FicheGoogle #Estheticienne #InstitutDeBeaute #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}
