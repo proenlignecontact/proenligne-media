@@ -30,5 +30,11 @@
   }
  ],
  "offre_ligne": "Les cartons posés, *le soir est libre.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/8ZYqqGXMZ6HB8lglWWgv/gAOWGd7WdO33RhCOzYGN/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bwarmly%5D%20Demena_2026-12-06T12%3A27%3A55.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bwarmly%255D%2520D%25C3%25A9m%25C3%25A9na_2026-12-06T12%253A27%253A55.mp3&Expires=1796569200&KeyName=assets-cdn-key-1&Signature=OOZJmXpCvx3js9Pup8VYFoVZLbs=",
+   "duree": 14.72
+  }
+ }
 }

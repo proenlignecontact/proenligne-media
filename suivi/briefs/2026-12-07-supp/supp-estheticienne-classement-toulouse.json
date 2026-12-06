@@ -35,5 +35,11 @@
   }
  ],
  "offre_ligne": "Vos soins, *vus avant de réserver.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/lMs09SWOS0JwucrmJKTz/iyPsz9Xgw4crutowiAbv/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bwarmly%5D%20Esthet_2026-12-06T12%3A27%3A57.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bwarmly%255D%2520Esth%25C3%25A9t_2026-12-06T12%253A27%253A57.mp3&Expires=1796569200&KeyName=assets-cdn-key-1&Signature=Wizh7k0dM7Bf-7ZpBQYRNXGqS_0=",
+   "duree": 13.68
+  }
+ }
 }
