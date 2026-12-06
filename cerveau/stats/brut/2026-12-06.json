@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-06T08:36:12.619Z",
+    "generatedAt": "2026-12-06T14:30:45.211Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 127,
+                        "latest": 1,
+                        "sum": 128,
                         "percentageChange": 5
                     },
                     {
@@ -10943,6 +10943,19 @@
             }
         },
         {
+            "id": "cmxbinqie01c1kb7z8hysmjr7",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-06T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716120700683454486",
+            "content": "Menuisier \u00e0 Angers, votre fiche Google montre vos escaliers ?\nUn client qui r\u00eave d'un escalier en ch\u00eane veut voir ce que vous savez faire avant d'appeler.\n\n#FicheGoogle #Menuisier #Angers\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
             "id": "cmwrtuzz0011vkb7zs3k38j2s",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -11699,8 +11712,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 57,
-                        "sum": 57,
+                        "latest": 55,
+                        "sum": 55,
                         "percentageChange": 0
                     },
                     {
@@ -12442,6 +12455,57 @@
             }
         },
         {
+            "id": "cmx1uegsa019vkb7zyhnyjanv",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-06T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=0RwNPHWa6d8",
+            "content": "Ma\u00e7on \u00e0 Montpellier, sa fiche Google montre ses chantiers. Et la v\u00f4tre ?\n\nLa fiche Google, c'est ce que le client voit quand il cherche \u00ab ma\u00e7on \u00bb sur Google ou Google Maps, avec les photos, les avis et le t\u00e9l\u00e9phone. Quand deux notes se valent, ce sont les chantiers r\u00e9cents qui rassurent.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel est le chantier le plus difficile que vous ayez men\u00e9 cette ann\u00e9e ?\n\n#FicheGoogle #Macon #Montpellier #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1uegqk019tkb7z26cckpiy",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-06T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2129501279583863074",
+            "content": "Ma\u00e7on \u00e0 Montpellier, sa fiche Google montre ses chantiers. Et la v\u00f4tre ? \u00c0 note \u00e9gale, le client appelle celui dont il voit la terrasse coul\u00e9e cette semaine. Proenligne montre vos chantiers. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Macon",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmx1udxj6019lkb7zt3i7k0db",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -12490,6 +12554,51 @@
             "stats": {
                 "available": false,
                 "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmx1uegne019pkb7zq19b1l82",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-06T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/3263385133854527",
+            "content": "Ma\u00e7on \u00e0 Montpellier, \u00e0 note \u00e9gale, quelle fiche Google donne confiance ?\n\nAvant de confier un mur ou une terrasse, le client ouvre la fiche Google du ma\u00e7on sur Google Maps et regarde les photos, les avis et vos r\u00e9ponses.\n\nAvant, une fiche Google avec une fa\u00e7ade ancienne. Apr\u00e8s, un chantier en photo chaque lundi, une dalle, un muret, une extension. La note n'a pas chang\u00e9, mais le client voit une entreprise au travail.\n\nVotre dernier chantier est-il visible sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Macon #Montpellier #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmx1uegm5019nkb7zbkjnq9tz",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-06T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716110980580886550",
+            "content": "Ma\u00e7on \u00e0 Montpellier, sa fiche Google montre ses chantiers.\nChez lui, une terrasse coul\u00e9e cette semaine. Chez vous, rien de neuf depuis longtemps. Le client voit tout de suite la diff\u00e9rence.\n\n#FicheGoogle #Macon #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
             }
         },
         {
