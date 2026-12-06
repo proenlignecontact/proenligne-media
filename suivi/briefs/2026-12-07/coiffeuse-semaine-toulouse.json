@@ -32,5 +32,14 @@
  ],
  "offre_ligne": "Le salon fermé, *la tête libre.*",
  "musique": true,
- "audio_src": {}
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/xgmqb8Ggw7UfSEwYBRSb/Pbcn4i7VtOGJkvxwJWBU/content.mp3?Expires=1796554800&KeyName=assets-cdn-key-1&Signature=EbQTozT56Ly5rjxmvST3CgPYeFs=",
+   "duree": 13.52
+  },
+  "prise-B": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/pg3gZTE8eGWidmk2MmIW/mX3FGtOX4R90AOsFXYFg/content.mp3?Expires=1796554800&KeyName=assets-cdn-key-1&Signature=WVdiTQS5Uk3HFFwgMOqSRVYimio=",
+   "duree": 13.44
+  }
+ }
 }

@@ -31,5 +31,14 @@
  ],
  "offre_ligne": "Des avis qui *inspirent confiance.*",
  "musique": true,
- "audio_src": {}
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/zGb4631kxFs71g0kxEqt/qVpfjhCo9yvUfcxz9AUB/content.mp3?Expires=1796554800&KeyName=assets-cdn-key-1&Signature=pC_sTCZYIMbR4_qX7Cty621S9uA=",
+   "duree": 13.76
+  },
+  "prise-B": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/yTifCZJgfdysInFhFJMY/teHYlTQZOWyvSqquxTU2/content.mp3?Expires=1796554800&KeyName=assets-cdn-key-1&Signature=_VMo1fV_a_30KbrDnYFLwy_OLkY=",
+   "duree": 14.32
+  }
+ }
 }

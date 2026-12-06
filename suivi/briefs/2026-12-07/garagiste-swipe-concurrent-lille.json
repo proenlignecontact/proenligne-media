@@ -31,5 +31,10 @@
  ],
  "offre_ligne": "Votre atelier, *enfin visible.*",
  "musique": true,
- "audio_src": {}
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/ehxA0sSJjmwCRSOvxzKT/WeUluMzDXxlvu0XL3u30/content.mp3?Expires=1796554800&KeyName=assets-cdn-key-1&Signature=XAKYq3DMy2Rbv9YaemC0eE3ei1c=",
+   "duree": 14.32
+  }
+ }
 }
