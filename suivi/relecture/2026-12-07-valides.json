@@ -916,6 +916,14 @@
   "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche B": {
    "h": "5c0b31e637d5",
    "quand": "2026-12-06T08:50:30+00:00"
+  },
+  "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|accroche A": {
+   "h": "7b140bc4c652",
+   "quand": "2026-12-06T08:51:31+00:00"
+  },
+  "2026-12-08 19:00|brief:serrurier-appels-lyon|accroche A": {
+   "h": "26b942ca8146",
+   "quand": "2026-12-06T08:51:31+00:00"
   }
  }
 }

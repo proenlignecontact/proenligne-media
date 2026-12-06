@@ -48,7 +48,7 @@ B = [
             {'scene': 'Offre', 'texte': "Trente jours offerts, lien en bio."}],
       offre_ligne="Cet hiver, *on vous garde.*"),
  dict(slug='plombier-duel-saint-brieuc', moteur='plan-sequence', angle='Face au concurrent', metier='plombier', ville='Saint-Brieuc', ambiance=2, entreprise='', lieu='',
-      accroches=["Plombier à Saint-Brieuc, votre rival anime sa *fiche Google* ?", "Plombier à Saint-Brieuc, vos avis *Google* ont une réponse ?"],
+      accroches=["Plombier à Saint-Brieuc, un rival soigne sa *fiche Google* ?", "Plombier à Saint-Brieuc, vos avis *Google* ont une réponse ?"],
       voix=[{'scene': 'Probleme', 'texte': "Chez lui, une réponse sous chaque avis."},
             {'scene': 'Bascule', 'texte': "Pro en ligne réveille votre fiche Google, chaque semaine."},
             {'scene': 'Bascule', 'texte': "Et le client vous choisit, vous.", 'ancre': 3.0},
