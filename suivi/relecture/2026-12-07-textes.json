@@ -1,90 +1,10 @@
 {
  "lundi": "2026-12-07",
- "empreinte": "2b347a3d22628a75",
- "nb": 87,
- "nb_a_relire": 7,
+ "empreinte": "3c4c899c2213f212",
+ "nb": 43,
+ "nb_a_relire": 3,
  "consigne": "Un verdict pour chaque élément a_relire=true (les autres sont du contexte déjà validé : verdict facultatif, mais à refuser s'ils contredisent un élément relu).",
  "elements": [
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "accroche",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?",
-   "cle": "2026-12-07 19:00|plan|accroche",
-   "h": "67bd7c648028",
-   "id": "ebb9f8a",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "premier_commentaire",
-   "texte": "Un test simple. Depuis le téléphone d'un proche, tapez « paysagiste » et votre ville sur Google Maps, puis comptez les fiches Google qui passent avant la vôtre.",
-   "cle": "2026-12-07 19:00|plan|premier_commentaire",
-   "h": "5bd62e567cac",
-   "id": "e3570c4",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "youtube_title",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client voit-il votre fiche Google ?",
-   "cle": "2026-12-07 19:00|plan|youtube_title",
-   "h": "9d2f156f2edd",
-   "id": "e4c55ee",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "tiktok_title",
-   "texte": "Paysagiste à Brest, un client cherche sur Google. Voit-il votre fiche Google ?",
-   "cle": "2026-12-07 19:00|plan|tiktok_title",
-   "h": "00e7080a0cdd",
-   "id": "edccdfa",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "texte tiktok",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\nLa fiche Google, c'est l'encadré avec la note, les photos et le bouton Appeler. Le client ne fait pas défiler toute la liste, il appelle souvent l'une des premières fiches Google.\n\n#FicheGoogle #Paysagiste #Brest\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
-   "cle": "2026-12-07 19:00|plan|texte tiktok",
-   "h": "bd63ce902796",
-   "id": "e975dfe",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "texte instagram",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\n\nIl tape « paysagiste Brest » sur son téléphone. Google lui montre une liste de fiches Google, avec la note, les photos de jardins et le bouton Appeler.\n\nVous avez les mains dans la terre, le téléphone dans le camion. Lui regarde les premières fiches Google, lit deux avis, et choisit.\n\nVous avez déjà cherché votre métier et votre ville sur Google Maps, comme un client ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Paysagiste #Jardin #Brest #ReferencementLocal",
-   "cle": "2026-12-07 19:00|plan|texte instagram",
-   "h": "a660389f267a",
-   "id": "e1229fc",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "texte youtube",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Voit-il votre fiche Google ?\n\nVotre fiche Google, c'est l'encadré que Google affiche quand on cherche « paysagiste » près de chez soi, avec vos photos de jardins, vos avis et votre numéro.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, pendant que vous travaillez.\n\nÀ quelle place sort votre fiche Google quand on cherche votre métier ?\n\n#FicheGoogle #Paysagiste #Brest",
-   "cle": "2026-12-07 19:00|plan|texte youtube",
-   "h": "46e1cf40f7c4",
-   "id": "e8b3b01",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "plan",
-   "champ": "texte facebook",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\n\nSur Google Maps, chaque paysagiste a sa fiche Google, avec la note, les photos et l'itinéraire. Le client compare en quelques secondes, sans vous connaître.\n\nUne fiche Google avec des jardins récents et des avis qui ont une réponse lui donne envie d'appeler. Une fiche Google oubliée, il la passe.\n\nQuand avez-vous ajouté une photo de jardin sur votre fiche Google pour la dernière fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Paysagiste #Jardin #Brest #ReferencementLocal",
-   "cle": "2026-12-07 19:00|plan|texte facebook",
-   "h": "7cf7af9a2f5f",
-   "id": "eb021c2",
-   "a_relire": false
-  },
   {
    "ref": "2026-12-08 19:00",
    "source": "plan",
@@ -166,166 +86,6 @@
    "a_relire": false
   },
   {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "accroche",
-   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?",
-   "cle": "2026-12-09 19:00|plan|accroche",
-   "h": "5615d07c22fe",
-   "id": "e691770",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "premier_commentaire",
-   "texte": "Une photo qui marche bien pour un garage, c'est le pont élévateur avec une voiture en cours de réparation. Prenez-la de face, dans un atelier rangé et bien éclairé.",
-   "cle": "2026-12-09 19:00|plan|premier_commentaire",
-   "h": "717fc3a523de",
-   "id": "ef1b4a0",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "youtube_title",
-   "texte": "Garagiste, même note sur Google, mais quelle fiche Google le client garde-t-il ?",
-   "cle": "2026-12-09 19:00|plan|youtube_title",
-   "h": "49778d8f96e1",
-   "id": "ebaed21",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "tiktok_title",
-   "texte": "Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?",
-   "cle": "2026-12-09 19:00|plan|tiktok_title",
-   "h": "77170b35d1c1",
-   "id": "e8b85d7",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "texte tiktok",
-   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\nDeux garages, la même note. Il garde celui qui montre son travail.\n\n#FicheGoogle #Garagiste #Lille\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
-   "cle": "2026-12-09 19:00|plan|texte tiktok",
-   "h": "4ba1c18eb314",
-   "id": "e546614",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "texte instagram",
-   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\n\nLa fiche Google, c'est l'encadré que Google Maps affiche quand on cherche un garage, avec la note, les photos et les avis. Voici une démonstration avec deux fiches Google qui ont la même note, dans le même quartier. La première montre une façade photographiée il y a longtemps. La seconde montre l'atelier cette semaine, une voiture sur le pont, et un merci sous chaque avis.\n\nLe client ne connaît aucun des deux garages. Il garde le second et l'appelle.\n\nQuelle photo de votre atelier montreriez-vous en premier sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal",
-   "cle": "2026-12-09 19:00|plan|texte instagram",
-   "h": "16f358066322",
-   "id": "e061345",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "texte youtube",
-   "texte": "Garagiste à Lille, même note sur Google, mais quelle fiche Google le client garde-t-il ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos et le bouton Appeler. Quand deux notes se valent, le client regarde le reste, les photos récentes et les réponses aux avis.\n\nProenligne montre votre atelier le lundi, publie une actualité le jeudi, et répond à chaque avis.\n\nQu'est-ce qui vous fait choisir un garage que vous ne connaissez pas ?\n\n#FicheGoogle #Garagiste #Lille",
-   "cle": "2026-12-09 19:00|plan|texte youtube",
-   "h": "926f9f0f598b",
-   "id": "e05a3f9",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "plan",
-   "champ": "texte facebook",
-   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\n\nDeux garages sur Google Maps, la même note. Sur la première fiche Google, une vieille façade et des avis sans réponse. Sur la seconde, l'atelier de la semaine et des réponses à chaque avis.\n\nRien ne dit que le premier travaille moins bien. Mais c'est le second que le client appelle.\n\nVotre fiche Google montre-t-elle votre atelier tel qu'il est aujourd'hui ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal",
-   "cle": "2026-12-09 19:00|plan|texte facebook",
-   "h": "4e14377ef5eb",
-   "id": "e8a634a",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "accroche",
-   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?",
-   "cle": "2026-12-10 19:00|plan|accroche",
-   "h": "492b7f5dacf9",
-   "id": "ef18bad",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "premier_commentaire",
-   "texte": "Une astuce pour vos soirées. Prenez les photos de coupes pendant la journée, juste après le brushing, et publiez-les plus tard d'un seul coup.",
-   "cle": "2026-12-10 19:00|plan|premier_commentaire",
-   "h": "0d5216bec2da",
-   "id": "e1ad964",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "youtube_title",
-   "texte": "Coiffeuse, il est 23 h et vous êtes encore sur votre fiche Google ?",
-   "cle": "2026-12-10 19:00|plan|youtube_title",
-   "h": "fc9b48c19a6f",
-   "id": "e04b78e",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "tiktok_title",
-   "texte": "Coiffeuse à Toulouse, encore sur votre fiche Google à 23 h ?",
-   "cle": "2026-12-10 19:00|plan|tiktok_title",
-   "h": "ca701224ab50",
-   "id": "ee1b70e",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "texte tiktok",
-   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?\nUn avis, une photo, une publication. Et la soirée file.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
-   "cle": "2026-12-10 19:00|plan|texte tiktok",
-   "h": "f071196cbe68",
-   "id": "e021bed",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "texte instagram",
-   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?\n\nLa fiche Google, c'est ce que voit une cliente quand elle tape « coiffeuse » sur Google Maps, avec vos photos, vos avis et vos horaires. Elle mérite d'être tenue à jour, alors vous vous y mettez le soir.\n\nUne réponse à un avis, une photo de balayage, une publication pour les fêtes. Chaque tâche est petite. Mises bout à bout, elles prennent vos soirées.\n\nCombien de soirées par semaine passez-vous sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Coiffeuse #Coiffure #Toulouse #ReferencementLocal",
-   "cle": "2026-12-10 19:00|plan|texte instagram",
-   "h": "3f8a41e4bcc2",
-   "id": "e4b4908",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "texte youtube",
-   "texte": "Coiffeuse à Toulouse, il est 23 h et vous êtes encore sur votre fiche Google ?\n\nVotre fiche Google présente votre salon sur Google et Google Maps, avec vos photos, vos avis et vos horaires. La garder vivante prend du temps, souvent pris sur vos soirées.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis. Vous n'y passez plus vos soirées.\n\nÀ quelle heure fermez-vous vraiment votre journée ?\n\n#FicheGoogle #Coiffeuse #Toulouse",
-   "cle": "2026-12-10 19:00|plan|texte youtube",
-   "h": "3d4824193533",
-   "id": "e652794",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "plan",
-   "champ": "texte facebook",
-   "texte": "Il est 23 h. Coiffeuse à Toulouse, vous êtes encore sur votre fiche Google, alors que le salon est fermé depuis des heures ?\n\nSur Google Maps, chaque salon a sa fiche Google, avec la note, les photos et les avis. Les clientes la regardent avant de réserver, et vous le savez.\n\nAlors le soir, vous répondez aux avis et vous cherchez la bonne photo. Ce n'est jamais long, mais ça finit toujours tard.\n\nVous gardez un soir fixe pour votre fiche Google, ou vous y touchez un peu chaque jour ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Coiffeuse #Coiffure #Toulouse #ReferencementLocal",
-   "cle": "2026-12-10 19:00|plan|texte facebook",
-   "h": "34c7b6426823",
-   "id": "e9179b0",
-   "a_relire": false
-  },
-  {
    "ref": "2026-12-12 19:00",
    "source": "plan",
    "champ": "accroche",
@@ -343,7 +103,7 @@
    "cle": "2026-12-12 19:00|plan|premier_commentaire",
    "h": "fa2a21775b00",
    "id": "ed65993",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -489,9 +249,9 @@
    "ref": "2026-12-12 19:00",
    "source": "brief:chauffagiste-swipe-clients-vannes",
    "champ": "accroche A",
-   "texte": "Chauffagiste à Vannes, le client garde votre fiche Google ?",
+   "texte": "Chauffagiste à Vannes, le client en panne de chauffage garde-t-il votre fiche Google ?",
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|accroche A",
-   "h": "25f8078e7330",
+   "h": "7b140bc4c652",
    "id": "ed7121e",
    "a_relire": true
   },
@@ -546,212 +306,12 @@
    "a_relire": false
   },
   {
-   "ref": "2026-12-10 19:00",
-   "source": "brief:coiffeuse-semaine-toulouse",
-   "champ": "accroche A",
-   "texte": "Coiffeuse à Toulouse, encore sur votre *fiche Google* à 23 h ?",
-   "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|accroche A",
-   "h": "629fc796974b",
-   "id": "ea80110",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "brief:coiffeuse-semaine-toulouse",
-   "champ": "accroche B",
-   "texte": "Coiffeuse à Toulouse, votre *fiche Google* prend vos soirées ?",
-   "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|accroche B",
-   "h": "4903d092d9ff",
-   "id": "eb21a13",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "brief:coiffeuse-semaine-toulouse",
-   "champ": "voix 1 (Probleme, dite)",
-   "texte": "Un avis, une photo, et la soirée file.",
-   "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 1 (Probleme, dite)",
-   "h": "b16b1b63b190",
-   "id": "e3f67f0",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "brief:coiffeuse-semaine-toulouse",
-   "champ": "voix 2 (Bascule, dite)",
-   "texte": "Pro en ligne s'en occupe à votre place.",
-   "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 2 (Bascule, dite)",
-   "h": "04b543926daa",
-   "id": "e695ef9",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "brief:coiffeuse-semaine-toulouse",
-   "champ": "voix 3 (Bascule, dite)",
-   "texte": "Le salon fermé, votre soirée vous appartient.",
-   "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 3 (Bascule, dite)",
-   "h": "6d2d8ecc9495",
-   "id": "ea38815",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-10 19:00",
-   "source": "brief:coiffeuse-semaine-toulouse",
-   "champ": "voix 4 (Offre, dite)",
-   "texte": "Le lien est en bio, trente jours offerts.",
-   "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 4 (Offre, dite)",
-   "h": "b548bb4b5b11",
-   "id": "e127986",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "brief:garagiste-swipe-concurrent-lille",
-   "champ": "accroche A",
-   "texte": "Garagiste à Lille, à note égale, on garde quelle fiche Google ?",
-   "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|accroche A",
-   "h": "fbcfc297d749",
-   "id": "e32dae5",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "brief:garagiste-swipe-concurrent-lille",
-   "champ": "accroche B",
-   "texte": "Garagiste à Lille, votre fiche Google montre votre atelier ?",
-   "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|accroche B",
-   "h": "8e2890a49142",
-   "id": "eee1e97",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "brief:garagiste-swipe-concurrent-lille",
-   "champ": "voix 1 (Probleme, dite)",
-   "texte": "Le garage d'en face montre son atelier.",
-   "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 1 (Probleme, dite)",
-   "h": "48c53dbdf3d8",
-   "id": "e5184a0",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "brief:garagiste-swipe-concurrent-lille",
-   "champ": "voix 2 (Bascule, dite)",
-   "texte": "Pro en ligne montre votre atelier chaque lundi.",
-   "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 2 (Bascule, dite)",
-   "h": "e800c574d828",
-   "id": "ebb3266",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "brief:garagiste-swipe-concurrent-lille",
-   "champ": "voix 3 (Bascule, dite)",
-   "texte": "Et cette fois, c'est vous qu'on garde.",
-   "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 3 (Bascule, dite)",
-   "h": "c3f41c8866ed",
-   "id": "ed99821",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-09 19:00",
-   "source": "brief:garagiste-swipe-concurrent-lille",
-   "champ": "voix 4 (Offre, dite)",
-   "texte": "Trente jours offerts, voyez le lien en bio.",
-   "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 4 (Offre, dite)",
-   "h": "364cc68c829c",
-   "id": "e2bb3d7",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "accroche A",
-   "texte": "On vous voit sur *Google* ?",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche A",
-   "h": "857e0e9d14a5",
-   "id": "e9a6082",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "accroche B",
-   "texte": "Vous voit-on sur *Google* ?",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche B",
-   "h": "5c0b31e637d5",
-   "id": "e89d13b",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "accroche dite A",
-   "texte": "Paysagiste à Brest, votre fiche Google sort à quelle place ?",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche dite A",
-   "h": "4429f8ca319b",
-   "id": "e5f99a9",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "accroche dite B",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client trouve votre fiche Google ?",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche dite B",
-   "h": "e6c59a5d3648",
-   "id": "eb28446",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "voix 1 (Probleme, dite)",
-   "texte": "Le client appelle souvent les premiers de la liste.",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 1 (Probleme, dite)",
-   "h": "237834813916",
-   "id": "e57f284",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "voix 2 (Bascule, dite)",
-   "texte": "Pro en ligne fait vivre votre fiche Google.",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 2 (Bascule, dite)",
-   "h": "7c9ab93fe819",
-   "id": "edc7dae",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "voix 3 (Bascule, dite)",
-   "texte": "Et vos jardins se voient, même quand vous taillez.",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 3 (Bascule, dite)",
-   "h": "6ef1fac45799",
-   "id": "e909bdc",
-   "a_relire": false
-  },
-  {
-   "ref": "2026-12-07 19:00",
-   "source": "brief:paysagiste-classement-brest",
-   "champ": "voix 4 (Offre, dite)",
-   "texte": "Trente jours offerts, le lien est en bio.",
-   "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 4 (Offre, dite)",
-   "h": "286220c51666",
-   "id": "e16667e",
-   "a_relire": false
-  },
-  {
    "ref": "2026-12-13 19:00",
    "source": "brief:plombier-duel-saint-brieuc",
    "champ": "accroche A",
-   "texte": "Plombier à Saint-Brieuc, votre *fiche Google* vit autant ?",
+   "texte": "Plombier à Saint-Brieuc, votre rival anime sa *fiche Google* ?",
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|accroche A",
-   "h": "96fcff5578da",
+   "h": "2bc4af8d4842",
    "id": "e195c88",
    "a_relire": true
   },
@@ -809,9 +369,9 @@
    "ref": "2026-12-08 19:00",
    "source": "brief:serrurier-appels-lyon",
    "champ": "accroche A",
-   "texte": "Serrurier à Lyon, un seul appel via votre *fiche Google* ?",
+   "texte": "Serrurier à Lyon, votre *fiche Google* donne un seul appel ?",
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|accroche A",
-   "h": "4d577ea91125",
+   "h": "26b942ca8146",
    "id": "e0b0634",
    "a_relire": true
   },

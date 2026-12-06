@@ -1,0 +1,9 @@
+{"empreinte": "2b347a3d22628a75", "verdicts": [
+ {"id": "ed65993", "verdict": "ok"},
+ {"id": "ed7121e", "verdict": "refuse", "motif": "Critère 1, « le client garde votre fiche Google » est une ellipse obscure, dite seule à la 1re image on ne sait pas de quel client il s'agit ni parmi quoi il garderait la fiche Google (le contexte de la chaudière en panne et des fiches Google qu'on fait défiler a disparu).", "proposition": "Chauffagiste à Vannes, le client en panne de chauffage garde-t-il votre fiche Google ?"},
+ {"id": "eb21a13", "verdict": "ok"},
+ {"id": "eee1e97", "verdict": "ok"},
+ {"id": "e89d13b", "verdict": "ok"},
+ {"id": "e195c88", "verdict": "refuse", "motif": "Critère 1, « vit autant » est une comparaison sans second terme, affichée à la 1re image avant toute mention du concurrent, et le lecteur ne sait pas « autant que quoi ».", "proposition": "Plombier à Saint-Brieuc, votre rival anime sa *fiche Google* ?"},
+ {"id": "e0b0634", "verdict": "refuse", "motif": "Critère 1, la phrase n'a pas de verbe (« un seul appel via votre fiche Google ») et se lit comme un enchaînement de noms en style télégraphique.", "proposition": "Serrurier à Lyon, votre *fiche Google* donne un seul appel ?"}
+]}
