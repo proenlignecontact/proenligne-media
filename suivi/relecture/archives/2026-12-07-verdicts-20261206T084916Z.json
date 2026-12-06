@@ -1,0 +1,275 @@
+{
+ "empreinte": "459c44f5d4dbaac8",
+ "verdicts": [
+  {
+   "id": "ec4b262",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea06857",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea8e298",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1bc9ad",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebaab95",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4c55ee",
+   "verdict": "ok"
+  },
+  {
+   "id": "edccdfa",
+   "verdict": "ok"
+  },
+  {
+   "id": "e975dfe",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8b3b01",
+   "verdict": "ok"
+  },
+  {
+   "id": "edb5edb",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea698e9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5cb3a8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5b2280",
+   "verdict": "ok"
+  },
+  {
+   "id": "e139973",
+   "verdict": "ok"
+  },
+  {
+   "id": "e657ce9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e040eee",
+   "verdict": "ok"
+  },
+  {
+   "id": "e808618",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec84ae8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e711328",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7a597b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0fc04e",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb36851",
+   "verdict": "ok"
+  },
+  {
+   "id": "e982871",
+   "verdict": "ok"
+  },
+  {
+   "id": "eff8363",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef1b4a0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e061345",
+   "verdict": "ok"
+  },
+  {
+   "id": "e631e02",
+   "verdict": "ok"
+  },
+  {
+   "id": "e652794",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3c809a",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef83b19",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8de2b4",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed78b84",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef69f58",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef512af",
+   "verdict": "ok"
+  },
+  {
+   "id": "e40b2eb",
+   "verdict": "ok"
+  },
+  {
+   "id": "e549d3c",
+   "verdict": "ok"
+  },
+  {
+   "id": "e69d5f4",
+   "verdict": "ok"
+  },
+  {
+   "id": "eda1aa6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e138dce",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed65993",
+   "verdict": "refuse",
+   "motif": "Critère 10, « prise à hauteur d'yeux » se rattache grammaticalement à la chaufferie ou à la chaudière, pas à la photo, la phrase bute à la lecture.",
+   "proposition": "Pour une photo qui rassure en hiver, photographiez à hauteur d'yeux une chaudière que vous venez de poser, avec des raccords bien alignés et une chaufferie rangée."
+  },
+  {
+   "id": "e9a15f9",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee8577e",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed7121e",
+   "verdict": "refuse",
+   "motif": "Critère 1, l'accroche affichée à la 1re image fait environ 80 caractères (limite 60), elle ne se lit pas d'un coup d'œil.",
+   "proposition": "Chauffagiste à Vannes, le client garde votre *fiche Google* ?"
+  },
+  {
+   "id": "ea80110",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb21a13",
+   "verdict": "refuse",
+   "motif": "Critère 4 (règle n°1), « Google vous prend vos soirées » omet la fiche Google et fait dire à la phrase autre chose (c'est la fiche Google à tenir qui prend les soirées, pas Google), ce qui contredit aussi le reste du post.",
+   "proposition": "Coiffeuse, votre *fiche Google* vous prend vos soirées ?"
+  },
+  {
+   "id": "e695ef9",
+   "verdict": "ok"
+  },
+  {
+   "id": "eee1e97",
+   "verdict": "refuse",
+   "motif": "Critère 1, l'accroche affichée à la 1re image fait 88 caractères (limite 60), elle ne se lit pas en une seconde.",
+   "proposition": "Garagiste à Lille, votre *fiche Google* montre votre atelier ?"
+  },
+  {
+   "id": "e5184a0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8611cf",
+   "verdict": "ok"
+  },
+  {
+   "id": "eee158a",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebf1f82",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9a6082",
+   "verdict": "ok"
+  },
+  {
+   "id": "e89d13b",
+   "verdict": "refuse",
+   "motif": "Critère 1, « Vous sortez sur Google ? » ne se comprend pas seul, « sortir » se lit d'abord comme « sortir de chez soi » et l'expression de classement reste floue.",
+   "proposition": "Vous voit-on sur *Google* ?"
+  },
+  {
+   "id": "e5f99a9",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb28446",
+   "verdict": "ok"
+  },
+  {
+   "id": "e57f284",
+   "verdict": "ok"
+  },
+  {
+   "id": "e909bdc",
+   "verdict": "ok"
+  },
+  {
+   "id": "e195c88",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 8, « votre concurrent bouge sur Google » est flou (bouge comment, dans le classement ?) et affirme comme un fait une menace sur le concurrent du lecteur au lieu de poser une question honnête comme le reste du post.",
+   "proposition": "Plombier, la *fiche Google* d'en face bouge. Et la vôtre ?"
+  },
+  {
+   "id": "ea54c79",
+   "verdict": "ok"
+  },
+  {
+   "id": "e109307",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed21476",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0b0634",
+   "verdict": "refuse",
+   "motif": "Critère 1, « un appel via votre fiche Google ? » ne dit pas ce qu'on demande (un seul appel ? un appel possible ?), alors que la valeur affichée est le compteur d'appels reçus.",
+   "proposition": "Serrurier à Lyon, un seul appel via votre *fiche Google* ?"
+  },
+  {
+   "id": "e9de217",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6f2f41",
+   "verdict": "ok"
+  }
+ ]
+}

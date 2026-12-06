@@ -341,6 +341,9 @@ _c['tiktok_title'] = "Coiffeuse à Toulouse, votre fiche Google vous prend vos s
 _c['textes']['tiktok'] = _c['textes']['tiktok'].replace(_old, _c['accroche'])
 T(L, '19:00', 'tiktok_title', "Paysagiste à Brest, un client cherche sur Google. Voit-il votre fiche Google ?")
 T(M, '13:00', 'premier_commentaire', "Une précision utile. Avant de photographier un chantier, demandez l'accord du propriétaire et évitez de montrer son adresse ou son visage.")
+# ───────── Corrections après la relecture, passe 2 ─────────
+P2 = json.load(open(os.path.join(ICI, '_props_2026-12-07_p2.json'), encoding='utf-8'))
+T(S, '19:00', 'premier_commentaire', P2['ed65993'])
 #CORR
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))
