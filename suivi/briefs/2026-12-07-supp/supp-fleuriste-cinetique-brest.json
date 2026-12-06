@@ -1,0 +1,37 @@
+{
+ "slug": "supp-fleuriste-cinetique-brest",
+ "moteur": "cinetique",
+ "angle": "Face au concurrent",
+ "metier": "fleuriste",
+ "ville": "Brest",
+ "ambiance": 0,
+ "valeur": "La vitrine voisine",
+ "accroches": [
+  "Fleuriste à Brest, sa *fiche Google* montre ses couronnes.",
+  "Fleuriste à Brest, vos bouquets de fêtes sont sur *Google ?*"
+ ],
+ "accroches_dites": [
+  "Fleuriste à Brest, en face, la fiche Google montre ses couronnes."
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "En face, les couronnes de Noël sont en photo."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos bouquets chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et pour les fêtes, c'est chez vous qu'on entre.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Essayez trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos couronnes, *en vitrine sur Google.*",
+ "musique": true
+}

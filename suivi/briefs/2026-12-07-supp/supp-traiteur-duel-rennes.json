@@ -1,0 +1,35 @@
+{
+ "slug": "supp-traiteur-duel-rennes",
+ "moteur": "plan-sequence",
+ "angle": "Face au concurrent",
+ "metier": "traiteur",
+ "ville": "Rennes",
+ "ambiance": 2,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Traiteur à Rennes, l'autre *fiche Google* montre ses buffets.",
+  "Traiteur à Rennes, votre *fiche Google* montre vos plateaux ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "À côté, les buffets de fêtes sont en photo."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos plateaux chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et pour le réveillon, on commande chez vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos buffets, *vus avant la commande.*",
+ "musique": true
+}

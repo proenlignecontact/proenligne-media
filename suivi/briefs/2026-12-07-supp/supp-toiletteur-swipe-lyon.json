@@ -1,0 +1,34 @@
+{
+ "slug": "supp-toiletteur-swipe-lyon",
+ "moteur": "swipe",
+ "angle": "Face au concurrent",
+ "metier": "toiletteur",
+ "ville": "Lyon",
+ "ambiance": 2,
+ "entreprise": "",
+ "accroches": [
+  "Toiletteur à Lyon, le client garde la fiche Google voisine ?",
+  "Toiletteur à Lyon, votre fiche Google répond à chaque avis ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "À côté, chaque avis reçoit une réponse aimable."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos toilettages, répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et à note égale, on vous confie son chien.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Chaque avis, *une réponse attentionnée.*",
+ "musique": true
+}

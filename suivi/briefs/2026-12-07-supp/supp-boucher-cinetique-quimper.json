@@ -1,0 +1,37 @@
+{
+ "slug": "supp-boucher-cinetique-quimper",
+ "moteur": "cinetique",
+ "angle": "Face au concurrent",
+ "metier": "boucher",
+ "ville": "Quimper",
+ "ambiance": 0,
+ "valeur": "L'étal d'en face",
+ "accroches": [
+  "Boucher à Quimper, sa *fiche Google* montre ses chapons.",
+  "Boucher à Quimper, votre *fiche Google* montre vos chapons ?"
+ ],
+ "accroches_dites": [
+  "Boucher à Quimper, en face, la fiche Google montre ses chapons."
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Chez lui, les chapons de Noël sont en photo."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie votre étal chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et la commande de Noël, c'est chez vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Votre étal de fêtes, *vu sur Google.*",
+ "musique": true
+}

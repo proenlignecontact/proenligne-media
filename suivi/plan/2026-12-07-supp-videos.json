@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2026-12-07",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "ramoneur",
+  "ville": "Vannes",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-07",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "chocolatier",
+  "ville": "Bordeaux",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-08",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "vitrier",
+  "ville": "Tours",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-08",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "boucher",
+  "ville": "Quimper",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-09",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "carreleur",
+  "ville": "Nantes",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-09",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "traiteur",
+  "ville": "Rennes",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-10",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "charpentier",
+  "ville": "Montpellier",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-10",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "opticien",
+  "ville": "Caen",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-11",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "déménageur",
+  "ville": "Angers",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-11",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "fleuriste",
+  "ville": "Brest",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-12",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "électricien",
+  "ville": "Lille",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-12",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "toiletteur",
+  "ville": "Lyon",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-13",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "menuisier",
+  "ville": "Lorient",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-13",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "esthéticienne",
+  "ville": "Toulouse",
+  "ambiance": 1
+ }
+]
