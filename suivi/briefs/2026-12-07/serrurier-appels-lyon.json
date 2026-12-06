@@ -7,8 +7,8 @@
  "ambiance": 0,
  "valeur": "1",
  "accroches": [
-  "Serrurier à Lyon, un seul appel via *Google* ?",
-  "Serrurier à Lyon, vos réponses rassurent sur *Google* ?"
+  "Serrurier à Lyon, un appel via votre *fiche Google* ?",
+  "Serrurier à Lyon, un seul appel ? Voyez votre *fiche Google*."
  ],
  "voix": [
   {
@@ -21,7 +21,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et le client bloqué dehors, c'est vous qu'il appelle.",
+   "texte": "Et le client bloqué dehors est rassuré avant d'appeler.",
    "ancre": 3.0
   },
   {

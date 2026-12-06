@@ -8,17 +8,17 @@
  "entreprise": "",
  "lieu": "",
  "accroches": [
-  "*Google* vous montre où ?",
-  "Votre *fiche Google*, où ?"
+  "On vous voit sur *Google* ?",
+  "Vous sortez sur *Google* ?"
  ],
  "accroches_dites": [
-  "Paysagiste à Brest, Google vous montre à quelle place ?",
-  "Paysagiste à Brest, pendant la taille, on trouve votre fiche Google ?"
+  "Paysagiste à Brest, votre fiche Google sort à quelle place ?",
+  "Paysagiste à Brest, pendant que vous taillez une haie, un client trouve votre fiche Google ?"
  ],
  "voix": [
   {
    "scene": "Probleme",
-   "texte": "On appelle souvent l'un des premiers."
+   "texte": "Le client appelle souvent les premiers de la liste."
   },
   {
    "scene": "Bascule",
@@ -26,7 +26,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et vos jardins se voient, même pendant la taille.",
+   "texte": "Et vos jardins se voient, même quand vous taillez.",
    "ancre": 3.0
   },
   {

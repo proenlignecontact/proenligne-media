@@ -8,12 +8,12 @@
  "entreprise": "",
  "accroches": [
   "Garagiste à Lille, à note égale, on garde quelle fiche Google ?",
-  "Garagiste à Lille, l'autre fiche Google montre son atelier. Et vous ?"
+  "Garagiste à Lille, le garage d'en face montre son atelier sur sa fiche Google. Et vous ?"
  ],
  "voix": [
   {
    "scene": "Probleme",
-   "texte": "La sienne montre l'atelier, pas la vôtre."
+   "texte": "Le garage d'en face montre son atelier."
   },
   {
    "scene": "Bascule",

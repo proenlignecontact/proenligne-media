@@ -1,17 +1,17 @@
 {
  "lundi": "2026-12-07",
- "empreinte": "05fc7fcf501b07d9",
- "nb": 232,
- "nb_a_relire": 232,
+ "empreinte": "459c44f5d4dbaac8",
+ "nb": 214,
+ "nb_a_relire": 64,
  "consigne": "Un verdict pour chaque élément a_relire=true (les autres sont du contexte déjà validé : verdict facultatif, mais à refuser s'ils contredisent un élément relu).",
  "elements": [
   {
    "ref": "2026-12-07 13:00",
    "source": "plan",
    "champ": "accroche",
-   "texte": "Plombier, votre fiche Google est-elle prête pour les premières gelées ? Trois vérifications avant les appels d'urgence.",
+   "texte": "Plombier, votre fiche Google est-elle prête pour les premières gelées ? Faites ces trois vérifications avant les appels d'urgence.",
    "cle": "2026-12-07 13:00|plan|accroche",
-   "h": "4f20d447d027",
+   "h": "ca695827c66b",
    "id": "ec4b262",
    "a_relire": true
   },
@@ -23,15 +23,15 @@
    "cle": "2026-12-07 13:00|plan|premier_commentaire",
    "h": "045186d7d994",
    "id": "ed5baf7",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
    "source": "plan",
    "champ": "texte instagram",
-   "texte": "Plombier, votre fiche Google est-elle prête pour les premières gelées ? Trois vérifications avant les appels d'urgence.\n\nQuand un tuyau gèle, le client tape « plombier » sur Google Maps. Il tombe sur des fiches Google, ces encadrés avec la note, les horaires, les photos et le bouton Appeler. Il choisit vite, souvent en quelques secondes.\n\n1. Vérifiez vos horaires et vos jours d'astreinte.\n2. Ajoutez une photo récente d'un dépannage.\n3. Répondez aux derniers avis reçus.\n\nLaquelle de ces trois vérifications faites-vous en premier ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile",
+   "texte": "Plombier, votre fiche Google est-elle prête pour les premières gelées ? Faites ces trois vérifications avant les appels d'urgence.\n\nQuand un tuyau gèle, le client tape « plombier » sur Google Maps. Il tombe sur des fiches Google, ces encadrés avec la note, les horaires, les photos et le bouton Appeler. Il choisit vite, souvent en quelques secondes.\n\n1. Vérifiez vos horaires et vos jours d'astreinte.\n2. Ajoutez une photo récente d'un dépannage.\n3. Répondez aux derniers avis reçus.\n\nLaquelle de ces trois vérifications faites-vous en premier ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile",
    "cle": "2026-12-07 13:00|plan|texte instagram",
-   "h": "4eb2e861607c",
+   "h": "3f0b1979971e",
    "id": "ea06857",
    "a_relire": true
   },
@@ -39,9 +39,9 @@
    "ref": "2026-12-07 13:00",
    "source": "plan",
    "champ": "visuel surtitre",
-   "texte": "Plombiers, avant le froid sur votre fiche Google",
+   "texte": "Plombiers, préparez votre fiche Google avant le froid",
    "cle": "2026-12-07 13:00|plan|visuel surtitre",
-   "h": "c65052f12dcb",
+   "h": "e9e6b6533674",
    "id": "ea8e298",
    "a_relire": true
   },
@@ -53,7 +53,7 @@
    "cle": "2026-12-07 13:00|plan|visuel titre",
    "h": "59e68c453ecb",
    "id": "e310c52",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -63,7 +63,7 @@
    "cle": "2026-12-07 13:00|plan|visuel question",
    "h": "4a5330f5acd6",
    "id": "ed7f96f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -73,7 +73,7 @@
    "cle": "2026-12-07 13:00|plan|visuel point 1",
    "h": "7ab2595f83d0",
    "id": "e4674a9",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -83,7 +83,7 @@
    "cle": "2026-12-07 13:00|plan|visuel point 2",
    "h": "47beae86579d",
    "id": "e42c1b4",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -93,15 +93,15 @@
    "cle": "2026-12-07 13:00|plan|visuel point 3",
    "h": "6aea5338f683",
    "id": "e59d1ef",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
    "source": "plan",
    "champ": "visuel slide 2 titre",
-   "texte": "Des horaires justes",
+   "texte": "Affichez des horaires justes",
    "cle": "2026-12-07 13:00|plan|visuel slide 2 titre",
-   "h": "5e75e20e8301",
+   "h": "37058355b9cf",
    "id": "e1bc9ad",
    "a_relire": true
   },
@@ -113,15 +113,15 @@
    "cle": "2026-12-07 13:00|plan|visuel slide 2 texte",
    "h": "bebc18253e54",
    "id": "ec60a0f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
    "source": "plan",
    "champ": "visuel slide 3 titre",
-   "texte": "Une photo de cette saison",
+   "texte": "Montrez une photo de cette saison",
    "cle": "2026-12-07 13:00|plan|visuel slide 3 titre",
-   "h": "e3943fcef872",
+   "h": "aeba6434609e",
    "id": "ebaab95",
    "a_relire": true
   },
@@ -133,7 +133,7 @@
    "cle": "2026-12-07 13:00|plan|visuel slide 3 texte",
    "h": "5471e64184ef",
    "id": "e0e44c2",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -143,7 +143,7 @@
    "cle": "2026-12-07 13:00|plan|visuel slide 4 titre",
    "h": "cbc040b5e548",
    "id": "e857aa3",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -153,7 +153,7 @@
    "cle": "2026-12-07 13:00|plan|visuel slide 4 texte",
    "h": "cb0abd9b7cb2",
    "id": "e267f32",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -163,7 +163,7 @@
    "cle": "2026-12-07 13:00|plan|visuel slide 5 titre",
    "h": "c8ebb01f5e9e",
    "id": "e870578",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 13:00",
@@ -173,7 +173,7 @@
    "cle": "2026-12-07 13:00|plan|visuel slide 5 texte",
    "h": "9c508a8be567",
    "id": "e140202",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 19:00",
@@ -183,7 +183,7 @@
    "cle": "2026-12-07 19:00|plan|accroche",
    "h": "67bd7c648028",
    "id": "ebb9f8a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 19:00",
@@ -193,15 +193,15 @@
    "cle": "2026-12-07 19:00|plan|premier_commentaire",
    "h": "5bd62e567cac",
    "id": "e3570c4",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 19:00",
    "source": "plan",
    "champ": "youtube_title",
-   "texte": "Paysagiste, pendant que vous taillez une haie, un client cherche votre fiche Google",
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client voit-il votre fiche Google ?",
    "cle": "2026-12-07 19:00|plan|youtube_title",
-   "h": "a6feadc09b82",
+   "h": "9d2f156f2edd",
    "id": "e4c55ee",
    "a_relire": true
   },
@@ -209,9 +209,9 @@
    "ref": "2026-12-07 19:00",
    "source": "plan",
    "champ": "tiktok_title",
-   "texte": "Paysagiste à Brest, un client vous cherche sur Google. Il voit votre fiche Google ?",
+   "texte": "Paysagiste à Brest, un client cherche sur Google. Voit-il votre fiche Google ?",
    "cle": "2026-12-07 19:00|plan|tiktok_title",
-   "h": "ba26e7585358",
+   "h": "00e7080a0cdd",
    "id": "edccdfa",
    "a_relire": true
   },
@@ -219,9 +219,9 @@
    "ref": "2026-12-07 19:00",
    "source": "plan",
    "champ": "texte tiktok",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\nIl ne fait pas défiler toute la liste. Il appelle souvent l'une des premières.\n\n#FicheGoogle #Paysagiste #Brest\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\nLa fiche Google, c'est l'encadré avec la note, les photos et le bouton Appeler. Le client ne fait pas défiler toute la liste, il appelle souvent l'une des premières fiches Google.\n\n#FicheGoogle #Paysagiste #Brest\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
    "cle": "2026-12-07 19:00|plan|texte tiktok",
-   "h": "ab7f9ae4c8bf",
+   "h": "bd63ce902796",
    "id": "e975dfe",
    "a_relire": true
   },
@@ -233,15 +233,15 @@
    "cle": "2026-12-07 19:00|plan|texte instagram",
    "h": "a660389f267a",
    "id": "e1229fc",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 19:00",
    "source": "plan",
    "champ": "texte youtube",
-   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche votre fiche Google.\n\nVotre fiche Google, c'est l'encadré que Google affiche quand on cherche « paysagiste » près de chez soi, avec vos photos de jardins, vos avis et votre numéro.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, pendant que vous travaillez.\n\nÀ quelle place sort votre fiche Google quand on cherche votre métier ?\n\n#FicheGoogle #Paysagiste #Brest",
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Voit-il votre fiche Google ?\n\nVotre fiche Google, c'est l'encadré que Google affiche quand on cherche « paysagiste » près de chez soi, avec vos photos de jardins, vos avis et votre numéro.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, pendant que vous travaillez.\n\nÀ quelle place sort votre fiche Google quand on cherche votre métier ?\n\n#FicheGoogle #Paysagiste #Brest",
    "cle": "2026-12-07 19:00|plan|texte youtube",
-   "h": "31bebd30bae6",
+   "h": "46e1cf40f7c4",
    "id": "e8b3b01",
    "a_relire": true
   },
@@ -253,7 +253,7 @@
    "cle": "2026-12-07 19:00|plan|texte facebook",
    "h": "7cf7af9a2f5f",
    "id": "eb021c2",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -263,15 +263,15 @@
    "cle": "2026-12-08 13:00|plan|accroche",
    "h": "ef4dda5e14e5",
    "id": "e64793a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "Une idée de publication facile. Un tableau électrique remis aux normes, photographié porte ouverte, avec une phrase sur ce qui a été changé.",
+   "texte": "Une précision utile. Avant de photographier un chantier, demandez l'accord du propriétaire et évitez de montrer son adresse ou son visage.",
    "cle": "2026-12-08 13:00|plan|premier_commentaire",
-   "h": "ef332546b6b6",
+   "h": "3306475f0e9c",
    "id": "edb5edb",
    "a_relire": true
   },
@@ -279,9 +279,9 @@
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "texte instagram",
-   "texte": "Avant, la fiche Google d'Électricité Martin n'avait rien publié depuis longtemps. Après, elle montre un chantier chaque jeudi.\n\nUn exemple inventé, mais très courant. La fiche Google, c'est l'encadré que Google affiche quand on cherche « électricien » dans sa ville, avec la note, les photos, les horaires et les publications.\n\nAvant, il y avait un numéro et une adresse, rien d'autre. Après, chaque jeudi, une photo et deux phrases racontent un tableau refait ou une borne installée.\n\nLe client qui compare voit une entreprise au travail.\n\nDe quand date la dernière publication de votre fiche Google ?\n\n#FicheGoogle #Electricien #Electricite #ReferencementLocal #GoogleBusinessProfile",
+   "texte": "Avant, la fiche Google d'Électricité Martin n'avait rien publié depuis longtemps. Après, elle montre un chantier chaque jeudi.\n\nUn exemple inventé, mais très courant. La fiche Google, c'est l'encadré que Google affiche quand on cherche « électricien » dans sa ville, avec la note, les photos, les horaires et les publications.\n\nAvant, il y avait un numéro, une adresse et une dernière publication très ancienne. Après, chaque jeudi, une photo et deux phrases racontent un tableau refait ou une borne installée.\n\nLe client qui compare voit une entreprise au travail.\n\nDe quand date la dernière publication de votre fiche Google ?\n\n#FicheGoogle #Electricien #Electricite #ReferencementLocal #GoogleBusinessProfile",
    "cle": "2026-12-08 13:00|plan|texte instagram",
-   "h": "f758cbe9995f",
+   "h": "eea7a030a90b",
    "id": "ea698e9",
    "a_relire": true
   },
@@ -289,9 +289,9 @@
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "texte linkedin",
-   "texte": "Une fiche Google qui ne publie rien donne l'impression d'une entreprise à l'arrêt.\nC'est pourtant le cas de beaucoup d'artisans très occupés.\n\nLa fiche Google, c'est l'encadré que Google montre quand un prospect cherche votre métier dans votre ville. On y trouve la note, les avis, les photos, les horaires et des publications, comme de petites actualités.\n\nUn exemple fictif. Avant, la fiche Google d'Électricité Martin affichait un numéro et une adresse, sans aucune publication récente.\n\nAprès, chaque jeudi, une publication courte présente un chantier de la semaine, avec une photo. Un tableau remis aux normes, une borne de recharge posée, une rénovation terminée.\n\nUn prospect qui compare deux électriciens voit tout de suite lequel travaille en ce moment.\n\nC'est ce que fait Proenligne chaque semaine, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Electricien #Artisanat",
+   "texte": "Une fiche Google qui ne publie rien donne l'impression d'une entreprise à l'arrêt.\nC'est pourtant le cas de beaucoup d'artisans très occupés.\n\nLa fiche Google, c'est l'encadré que Google montre quand un prospect cherche votre métier dans votre ville. On y trouve la note, les avis, les photos, les horaires et des publications, comme de petites actualités.\n\nUn exemple fictif. Avant, la fiche Google d'Électricité Martin affichait un numéro et une adresse, sans aucune publication récente.\n\nAprès, chaque jeudi, une publication courte présente un chantier de la semaine, avec une photo. Ce peut être un tableau remis aux normes, une borne de recharge posée ou une rénovation terminée.\n\nUn prospect qui compare deux électriciens voit tout de suite lequel travaille en ce moment.\n\nC'est ce que fait Proenligne chaque semaine, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Electricien #Artisanat",
    "cle": "2026-12-08 13:00|plan|texte linkedin",
-   "h": "04294e2a5e43",
+   "h": "4901f6505ea9",
    "id": "e5cb3a8",
    "a_relire": true
   },
@@ -303,15 +303,15 @@
    "cle": "2026-12-08 13:00|plan|visuel surtitre",
    "h": "9c06e4117f16",
    "id": "eae66b2",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "visuel titre",
-   "texte": "La même fiche Google, avec un chantier chaque jeudi",
+   "texte": "Cette fiche Google montre un chantier chaque jeudi",
    "cle": "2026-12-08 13:00|plan|visuel titre",
-   "h": "b9188652b8f9",
+   "h": "d481a1cf1c94",
    "id": "e5b2280",
    "a_relire": true
   },
@@ -323,7 +323,7 @@
    "cle": "2026-12-08 13:00|plan|visuel question",
    "h": "af0aef89c8a9",
    "id": "ece1745",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -333,7 +333,7 @@
    "cle": "2026-12-08 13:00|plan|visuel carte enseigne",
    "h": "630ec91d7b14",
    "id": "e46c6ce",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -343,7 +343,7 @@
    "cle": "2026-12-08 13:00|plan|visuel carte metier",
    "h": "eea5579a68c3",
    "id": "eb999e4",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -353,7 +353,7 @@
    "cle": "2026-12-08 13:00|plan|visuel carte avant",
    "h": "70915203a41e",
    "id": "e14625b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -363,15 +363,15 @@
    "cle": "2026-12-08 13:00|plan|visuel carte apres",
    "h": "14bd6b865806",
    "id": "e24804a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "visuel slide 2 titre",
-   "texte": "Avant, une fiche Google figée",
+   "texte": "Avant, la fiche Google restait figée",
    "cle": "2026-12-08 13:00|plan|visuel slide 2 titre",
-   "h": "b8380385e81b",
+   "h": "c01c495f0ead",
    "id": "e139973",
    "a_relire": true
   },
@@ -379,9 +379,9 @@
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "visuel slide 2 texte",
-   "texte": "Un numéro, une adresse, et la dernière publication date d'il y a longtemps.",
+   "texte": "On y voyait un numéro et une adresse, et la dernière publication datait d'il y a longtemps.",
    "cle": "2026-12-08 13:00|plan|visuel slide 2 texte",
-   "h": "8e07174551ac",
+   "h": "5e0c4bba206f",
    "id": "e657ce9",
    "a_relire": true
   },
@@ -389,9 +389,9 @@
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "visuel slide 3 titre",
-   "texte": "Après, un chantier chaque jeudi",
+   "texte": "Après, elle montre un chantier chaque jeudi",
    "cle": "2026-12-08 13:00|plan|visuel slide 3 titre",
-   "h": "773de25e3c02",
+   "h": "e75532d1cc89",
    "id": "e040eee",
    "a_relire": true
   },
@@ -399,9 +399,9 @@
    "ref": "2026-12-08 13:00",
    "source": "plan",
    "champ": "visuel slide 3 texte",
-   "texte": "Un tableau refait, des prises posées, une borne installée. Deux phrases et une photo.",
+   "texte": "Chaque jeudi, deux phrases et une photo montrent un tableau refait, des prises posées ou une borne installée.",
    "cle": "2026-12-08 13:00|plan|visuel slide 3 texte",
-   "h": "21bcf954e3a3",
+   "h": "0a21d96f3ce1",
    "id": "e808618",
    "a_relire": true
   },
@@ -413,7 +413,7 @@
    "cle": "2026-12-08 13:00|plan|visuel slide 4 titre",
    "h": "ba5925aa606e",
    "id": "eb058cb",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -423,7 +423,7 @@
    "cle": "2026-12-08 13:00|plan|visuel slide 4 texte",
    "h": "8532292475cc",
    "id": "e3e55b7",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -433,7 +433,7 @@
    "cle": "2026-12-08 13:00|plan|visuel slide 5 titre",
    "h": "df0dc714a578",
    "id": "efb6761",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 13:00",
@@ -443,7 +443,7 @@
    "cle": "2026-12-08 13:00|plan|visuel slide 5 texte",
    "h": "402ce0ab0a1a",
    "id": "e0b11a1",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
@@ -453,15 +453,15 @@
    "cle": "2026-12-08 19:00|plan|accroche",
    "h": "cd66e052682c",
    "id": "ece18e5",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "En urgence, le client a peur de tomber sur un serrurier malhonnête. Des réponses calmes et polies sous vos avis le rassurent avant même d'appeler.",
+   "texte": "Une précision utile. Dans la description de votre fiche Google, indiquez les quartiers de Lyon où vous intervenez, car le client en urgence veut savoir si vous venez chez lui.",
    "cle": "2026-12-08 19:00|plan|premier_commentaire",
-   "h": "940e38e79d20",
+   "h": "4ccfc73cfbbe",
    "id": "ec84ae8",
    "a_relire": true
   },
@@ -469,9 +469,9 @@
    "ref": "2026-12-08 19:00",
    "source": "plan",
    "champ": "youtube_title",
-   "texte": "Serrurier, un seul appel aujourd'hui ? Le client a lu votre fiche Google",
+   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a peut-être lu votre fiche Google",
    "cle": "2026-12-08 19:00|plan|youtube_title",
-   "h": "5f2d26f518c6",
+   "h": "31cf0f516012",
    "id": "e711328",
    "a_relire": true
   },
@@ -483,15 +483,15 @@
    "cle": "2026-12-08 19:00|plan|tiktok_title",
    "h": "83ed46167060",
    "id": "e11ae31",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
    "source": "plan",
    "champ": "texte tiktok",
-   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a peut-être lu votre fiche Google avant de choisir.\nEn urgence, il cherche un serrurier qui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a peut-être lu votre fiche Google avant de choisir.\nVotre fiche Google, c'est ce que Google montre quand on cherche « serrurier », avec vos avis et vos réponses. En urgence, le client cherche un serrurier qui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
    "cle": "2026-12-08 19:00|plan|texte tiktok",
-   "h": "7005dae7e5b6",
+   "h": "affde7a5b06f",
    "id": "e7a597b",
    "a_relire": true
   },
@@ -503,15 +503,15 @@
    "cle": "2026-12-08 19:00|plan|texte instagram",
    "h": "07eb4f435c6b",
    "id": "ea972b8",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
    "source": "plan",
    "champ": "texte youtube",
-   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a lu votre fiche Google avant de choisir.\n\nAvant d'appeler un serrurier, le client ouvre sa fiche Google sur Google Maps et lit les avis, les horaires et vos réponses. En urgence, la confiance se joue là.\n\nProenligne répond à chaque avis, publie une photo le lundi et une actualité le jeudi.\n\nQue lisez-vous en premier sur la fiche Google d'un artisan que vous ne connaissez pas ?\n\n#FicheGoogle #Serrurier #Lyon",
+   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a peut-être lu votre fiche Google avant de choisir.\n\nAvant d'appeler un serrurier, le client ouvre sa fiche Google sur Google Maps et lit les avis, les horaires et vos réponses. En urgence, la confiance se joue là.\n\nProenligne répond à chaque avis, publie une photo le lundi et une actualité le jeudi.\n\nQue lisez-vous en premier sur la fiche Google d'un artisan que vous ne connaissez pas ?\n\n#FicheGoogle #Serrurier #Lyon",
    "cle": "2026-12-08 19:00|plan|texte youtube",
-   "h": "4a93a601d9e1",
+   "h": "bb8cabe7f2ae",
    "id": "e0fc04e",
    "a_relire": true
   },
@@ -519,9 +519,9 @@
    "ref": "2026-12-08 19:00",
    "source": "plan",
    "champ": "texte facebook",
-   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a peut-être lu votre fiche Google avant de choisir.\n\nLa fiche Google, c'est ce que Google montre à votre place quand on cherche « serrurier », avec vos avis, vos horaires et votre téléphone. En urgence, le client la lit vite, mais il la lit.\n\nDes avis sans réponse le font douter. Des réponses posées lui montrent un professionnel sérieux, et c'est celui-là qu'il appelle.\n\nRépondez-vous à vos avis le jour même, ou plutôt en fin de semaine ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Serrurier #Serrurerie #Lyon #ReferencementLocal",
+   "texte": "Serrurier à Lyon, un seul appel aujourd'hui ? Le client a peut-être lu votre fiche Google avant de choisir.\n\nLa fiche Google, c'est ce que Google montre à votre place quand on cherche « serrurier », avec vos avis, vos horaires et votre téléphone. En urgence, le client la lit vite, mais il la lit.\n\nDes avis sans réponse le font douter. Des réponses posées lui montrent un professionnel sérieux, et c'est souvent celui-là qu'il appelle.\n\nRépondez-vous à vos avis le jour même, ou plutôt en fin de semaine ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Serrurier #Serrurerie #Lyon #ReferencementLocal",
    "cle": "2026-12-08 19:00|plan|texte facebook",
-   "h": "322e7c891010",
+   "h": "e3e87b95d757",
    "id": "eb36851",
    "a_relire": true
   },
@@ -533,7 +533,7 @@
    "cle": "2026-12-09 13:00|plan|accroche",
    "h": "8d0b50e00223",
    "id": "e394e59",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -543,7 +543,7 @@
    "cle": "2026-12-09 13:00|plan|premier_commentaire",
    "h": "c306b59c63bf",
    "id": "efcbf0d",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -553,7 +553,7 @@
    "cle": "2026-12-09 13:00|plan|texte instagram",
    "h": "f848f23ba979",
    "id": "e81aa7f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -563,7 +563,7 @@
    "cle": "2026-12-09 13:00|plan|visuel surtitre",
    "h": "bc64d3e0700f",
    "id": "efb6da3",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -573,7 +573,7 @@
    "cle": "2026-12-09 13:00|plan|visuel titre",
    "h": "4a9cbc5d0df3",
    "id": "e97c4da",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -583,7 +583,7 @@
    "cle": "2026-12-09 13:00|plan|visuel question",
    "h": "48fd04698573",
    "id": "ed22663",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -593,7 +593,7 @@
    "cle": "2026-12-09 13:00|plan|visuel réponse 1",
    "h": "37be786d78b8",
    "id": "ec99f66",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -603,7 +603,7 @@
    "cle": "2026-12-09 13:00|plan|visuel réponse 2",
    "h": "d2909c1d6669",
    "id": "e7fff22",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -613,7 +613,7 @@
    "cle": "2026-12-09 13:00|plan|visuel réponse 3",
    "h": "9a4fd9f6b527",
    "id": "ebe983a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -623,7 +623,7 @@
    "cle": "2026-12-09 13:00|plan|visuel slide 2 titre",
    "h": "7ea6d8abb137",
    "id": "e58271c",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -633,7 +633,7 @@
    "cle": "2026-12-09 13:00|plan|visuel slide 2 texte",
    "h": "bb70925babaa",
    "id": "e40e21f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -643,15 +643,15 @@
    "cle": "2026-12-09 13:00|plan|visuel slide 3 titre",
    "h": "4476872a2a59",
    "id": "e2ac389",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
    "source": "plan",
    "champ": "visuel slide 3 texte",
-   "texte": "Une fois l'institut fermé, il reste les avis de votre fiche Google à lire et à remercier.",
+   "texte": "Une fois l'institut fermé, il reste à lire les avis de votre fiche Google et à remercier les clientes.",
    "cle": "2026-12-09 13:00|plan|visuel slide 3 texte",
-   "h": "f57f1fb13b34",
+   "h": "278483418023",
    "id": "e982871",
    "a_relire": true
   },
@@ -663,15 +663,15 @@
    "cle": "2026-12-09 13:00|plan|visuel slide 4 titre",
    "h": "785493dfc103",
    "id": "e18e49b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
    "source": "plan",
    "champ": "visuel slide 4 texte",
-   "texte": "Un merci et un mot sur le soin. Deux phrases, et la cliente se sent écoutée.",
+   "texte": "Dites merci et ajoutez un mot sur le soin. En deux phrases, la cliente se sent écoutée.",
    "cle": "2026-12-09 13:00|plan|visuel slide 4 texte",
-   "h": "30c21eb0ce92",
+   "h": "126bd197883c",
    "id": "eff8363",
    "a_relire": true
   },
@@ -683,7 +683,7 @@
    "cle": "2026-12-09 13:00|plan|visuel slide 5 titre",
    "h": "2d6aed026724",
    "id": "e60f118",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 13:00",
@@ -693,7 +693,7 @@
    "cle": "2026-12-09 13:00|plan|visuel slide 5 texte",
    "h": "df370293f6ee",
    "id": "ebbb76f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -703,15 +703,15 @@
    "cle": "2026-12-09 19:00|plan|accroche",
    "h": "5615d07c22fe",
    "id": "e691770",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "Une photo qui marche bien pour un garage. Le pont élévateur avec une voiture en cours de réparation, atelier rangé, prise de face et bien éclairée.",
+   "texte": "Une photo qui marche bien pour un garage, c'est le pont élévateur avec une voiture en cours de réparation. Prenez-la de face, dans un atelier rangé et bien éclairé.",
    "cle": "2026-12-09 19:00|plan|premier_commentaire",
-   "h": "3a1dcffd77cc",
+   "h": "717fc3a523de",
    "id": "ef1b4a0",
    "a_relire": true
   },
@@ -723,7 +723,7 @@
    "cle": "2026-12-09 19:00|plan|youtube_title",
    "h": "49778d8f96e1",
    "id": "ebaed21",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -733,7 +733,7 @@
    "cle": "2026-12-09 19:00|plan|tiktok_title",
    "h": "77170b35d1c1",
    "id": "e8b85d7",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -743,15 +743,15 @@
    "cle": "2026-12-09 19:00|plan|texte tiktok",
    "h": "4ba1c18eb314",
    "id": "e546614",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
    "source": "plan",
    "champ": "texte instagram",
-   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\n\nUne démonstration en deux fiches Google. Même note, même quartier. La première montre une façade photographiée il y a longtemps. La seconde montre l'atelier cette semaine, une voiture sur le pont, et un merci sous chaque avis.\n\nLe client ne connaît aucun des deux garages. Il garde le second et l'appelle.\n\nQuelle photo de votre atelier montreriez-vous en premier sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal",
+   "texte": "« Celui-là, au moins, on voit son atelier. » Garagiste à Lille, à note égale, quelle fiche Google le client garde-t-il ?\n\nLa fiche Google, c'est l'encadré que Google Maps affiche quand on cherche un garage, avec la note, les photos et les avis. Voici une démonstration avec deux fiches Google qui ont la même note, dans le même quartier. La première montre une façade photographiée il y a longtemps. La seconde montre l'atelier cette semaine, une voiture sur le pont, et un merci sous chaque avis.\n\nLe client ne connaît aucun des deux garages. Il garde le second et l'appelle.\n\nQuelle photo de votre atelier montreriez-vous en premier sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal",
    "cle": "2026-12-09 19:00|plan|texte instagram",
-   "h": "a2c8ff68b467",
+   "h": "16f358066322",
    "id": "e061345",
    "a_relire": true
   },
@@ -763,7 +763,7 @@
    "cle": "2026-12-09 19:00|plan|texte youtube",
    "h": "926f9f0f598b",
    "id": "e05a3f9",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -773,7 +773,7 @@
    "cle": "2026-12-09 19:00|plan|texte facebook",
    "h": "4e14377ef5eb",
    "id": "e8a634a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 12:30",
@@ -783,7 +783,7 @@
    "cle": "2026-12-10 12:30|plan|accroche",
    "h": "89ae57147120",
    "id": "e64693a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 12:30",
@@ -793,7 +793,7 @@
    "cle": "2026-12-10 12:30|plan|premier_commentaire",
    "h": "8c2d8716e4ca",
    "id": "e177b52",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 12:30",
@@ -803,196 +803,16 @@
    "cle": "2026-12-10 12:30|plan|tiktok_title",
    "h": "28a811ca482b",
    "id": "e7dcee4",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 12:30",
    "source": "plan",
    "champ": "texte tiktok",
-   "texte": "Serrurier à Lyon, vos réponses aux avis donnent-elles confiance sur votre fiche Google ?\nIl lit les avis et vos réponses, puis il appelle celui qui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "texte": "Serrurier à Lyon, vos réponses aux avis donnent-elles confiance sur votre fiche Google ?\nAvant d'appeler, le client ouvre les fiches Google des serruriers sur Google Maps. Il lit les avis et vos réponses, puis il appelle celui qui lui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
    "cle": "2026-12-10 12:30|plan|texte tiktok",
-   "h": "a46384d8232c",
+   "h": "f72db943d77e",
    "id": "e631e02",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "accroche",
-   "texte": "Un avis d'élève déçu sur la fiche Google de votre auto-école peut devenir votre meilleure vitrine. Tout dépend de la réponse.",
-   "cle": "2026-12-10 13:00|plan|accroche",
-   "h": "e79269592cb1",
-   "id": "e8b3bf7",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "premier_commentaire",
-   "texte": "Une précision. Attendez le lendemain pour répondre à un avis négatif. Une réponse écrite à froid est presque toujours plus juste.",
-   "cle": "2026-12-10 13:00|plan|premier_commentaire",
-   "h": "76c6bb75992a",
-   "id": "e1ac68e",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "texte instagram",
-   "texte": "Un avis d'élève déçu sur la fiche Google de votre auto-école peut devenir votre meilleure vitrine. Tout dépend de la réponse.\n\nAvant d'inscrire leur enfant, les parents lisent la fiche Google de l'auto-école sur Google Maps, avec la note, les avis et les réponses. Ils lisent aussi les avis mécontents, et surtout ce que vous y avez répondu.\n\nTrois règles simples.\n1. Remerciez l'élève d'avoir pris le temps d'écrire.\n2. Expliquez sans vous justifier ni accuser.\n3. Proposez d'en parler de vive voix.\n\nAvez-vous déjà répondu à un avis déçu sur votre fiche Google ?\n\n#FicheGoogle #AutoEcole #Permis #ReferencementLocal #GoogleBusinessProfile",
-   "cle": "2026-12-10 13:00|plan|texte instagram",
-   "h": "71957fe9ae54",
-   "id": "e22294f",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "texte linkedin",
-   "texte": "Un avis négatif sur la fiche Google d'une auto-école n'est pas forcément une mauvaise nouvelle.\nLa réponse que vous y laissez compte souvent davantage que l'avis lui-même.\n\nLa fiche Google, c'est ce que Google affiche quand une famille cherche « auto-école » dans sa ville, avec la note, les avis, les horaires et le téléphone. Les parents y lisent les avis, et les réponses de l'école.\n\nUn élève recalé à l'examen laisse parfois un avis amer. Trois règles pour y répondre.\n\nRemercier l'élève d'avoir pris le temps d'écrire.\nExpliquer sans se justifier ni accuser.\nProposer d'en parler de vive voix.\n\nPour un parent qui hésite, une réponse calme montre une équipe qui suit ses élèves, même quand tout ne se passe pas bien.\n\nProenligne répond à chaque avis, et vous soumet toujours les réponses aux avis négatifs avant publication. Essayez Proenligne gratuitement, 30 jours offerts, sans engagement.\n\nComment répondez-vous aujourd'hui à un avis d'élève déçu ?\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #AutoEcole #TPE",
-   "cle": "2026-12-10 13:00|plan|texte linkedin",
-   "h": "10e8810b3e7c",
-   "id": "ee23a28",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel surtitre",
-   "texte": "Auto-écoles, un avis déçu sur votre fiche Google",
-   "cle": "2026-12-10 13:00|plan|visuel surtitre",
-   "h": "0f0949ec8d70",
-   "id": "e502997",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel titre",
-   "texte": "Trois règles pour répondre à un élève déçu",
-   "cle": "2026-12-10 13:00|plan|visuel titre",
-   "h": "a10f30c602e7",
-   "id": "e588d91",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel question",
-   "texte": "Comment répondez-vous à un avis déçu ?",
-   "cle": "2026-12-10 13:00|plan|visuel question",
-   "h": "bc8e758823d5",
-   "id": "e8db88f",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel point 1",
-   "texte": "Remerciez l'élève d'avoir pris le temps d'écrire",
-   "cle": "2026-12-10 13:00|plan|visuel point 1",
-   "h": "ab8183c8ccbf",
-   "id": "e63337b",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel point 2",
-   "texte": "Expliquez sans vous justifier ni accuser",
-   "cle": "2026-12-10 13:00|plan|visuel point 2",
-   "h": "288875f095d2",
-   "id": "ef48642",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel point 3",
-   "texte": "Proposez d'en parler de vive voix",
-   "cle": "2026-12-10 13:00|plan|visuel point 3",
-   "h": "a05d78c42b11",
-   "id": "e67f7b4",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 2 titre",
-   "texte": "Un merci pour commencer",
-   "cle": "2026-12-10 13:00|plan|visuel slide 2 titre",
-   "h": "18cf5c2e3e4c",
-   "id": "e54469f",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 2 texte",
-   "texte": "Même déçu, l'élève a pris le temps d'écrire. Le remercier calme tout de suite le ton.",
-   "cle": "2026-12-10 13:00|plan|visuel slide 2 texte",
-   "h": "c781795ee980",
-   "id": "e8d5dac",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 3 titre",
-   "texte": "Expliquer sans accuser",
-   "cle": "2026-12-10 13:00|plan|visuel slide 3 titre",
-   "h": "8324d9a88f82",
-   "id": "ea45134",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 3 texte",
-   "texte": "Un examen raté arrive à tout le monde. Rappelez ce que vous proposez pour la suite.",
-   "cle": "2026-12-10 13:00|plan|visuel slide 3 texte",
-   "h": "59aac9e452b2",
-   "id": "e91648b",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 4 titre",
-   "texte": "Une porte ouverte",
-   "cle": "2026-12-10 13:00|plan|visuel slide 4 titre",
-   "h": "5308caaca46b",
-   "id": "e1b3965",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 4 texte",
-   "texte": "Proposez un rendez-vous ou un appel. Les parents qui lisent voient une école à l'écoute.",
-   "cle": "2026-12-10 13:00|plan|visuel slide 4 texte",
-   "h": "f2217c5de620",
-   "id": "e0c4839",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 5 titre",
-   "texte": "Et vous ?",
-   "cle": "2026-12-10 13:00|plan|visuel slide 5 titre",
-   "h": "c8ebb01f5e9e",
-   "id": "e4f73f8",
-   "a_relire": true
-  },
-  {
-   "ref": "2026-12-10 13:00",
-   "source": "plan",
-   "champ": "visuel slide 5 texte",
-   "texte": "Avez-vous déjà répondu à un avis déçu sur votre fiche Google ?",
-   "cle": "2026-12-10 13:00|plan|visuel slide 5 texte",
-   "h": "56f5f08b9d1b",
-   "id": "e9cd3d1",
    "a_relire": true
   },
   {
@@ -1003,7 +823,7 @@
    "cle": "2026-12-10 19:00|plan|accroche",
    "h": "492b7f5dacf9",
    "id": "ef18bad",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
@@ -1013,7 +833,7 @@
    "cle": "2026-12-10 19:00|plan|premier_commentaire",
    "h": "0d5216bec2da",
    "id": "e1ad964",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
@@ -1023,7 +843,7 @@
    "cle": "2026-12-10 19:00|plan|youtube_title",
    "h": "fc9b48c19a6f",
    "id": "e04b78e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
@@ -1033,7 +853,7 @@
    "cle": "2026-12-10 19:00|plan|tiktok_title",
    "h": "ca701224ab50",
    "id": "ee1b70e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
@@ -1043,7 +863,7 @@
    "cle": "2026-12-10 19:00|plan|texte tiktok",
    "h": "f071196cbe68",
    "id": "e021bed",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
@@ -1053,15 +873,15 @@
    "cle": "2026-12-10 19:00|plan|texte instagram",
    "h": "3f8a41e4bcc2",
    "id": "e4b4908",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
    "source": "plan",
    "champ": "texte youtube",
-   "texte": "Coiffeuse à Toulouse, il est 23 h et vous êtes encore sur votre fiche Google ?\n\nVotre fiche Google présente votre salon sur Google et Google Maps, avec vos photos, vos avis et vos horaires. La garder vivante prend du temps, souvent pris sur vos soirées.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, en journée et à votre place.\n\nÀ quelle heure fermez-vous vraiment votre journée ?\n\n#FicheGoogle #Coiffeuse #Toulouse",
+   "texte": "Coiffeuse à Toulouse, il est 23 h et vous êtes encore sur votre fiche Google ?\n\nVotre fiche Google présente votre salon sur Google et Google Maps, avec vos photos, vos avis et vos horaires. La garder vivante prend du temps, souvent pris sur vos soirées.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis. Vous n'y passez plus vos soirées.\n\nÀ quelle heure fermez-vous vraiment votre journée ?\n\n#FicheGoogle #Coiffeuse #Toulouse",
    "cle": "2026-12-10 19:00|plan|texte youtube",
-   "h": "459deeebf7cb",
+   "h": "3d4824193533",
    "id": "e652794",
    "a_relire": true
   },
@@ -1073,15 +893,15 @@
    "cle": "2026-12-10 19:00|plan|texte facebook",
    "h": "34c7b6426823",
    "id": "e9179b0",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
    "source": "plan",
    "champ": "accroche",
-   "texte": "Avant, la fiche Google de la boulangerie Petit ne parlait jamais des fêtes. Après, elle annonce les bûches dès le début de décembre.",
+   "texte": "Avant, la fiche Google de la boulangerie Petit ne parlait jamais des fêtes. Aujourd'hui, une publication par semaine y annonce les bûches dès le début de décembre.",
    "cle": "2026-12-11 13:00|plan|accroche",
-   "h": "e67a63b06149",
+   "h": "c45a79f9fe08",
    "id": "e3c809a",
    "a_relire": true
   },
@@ -1093,15 +913,15 @@
    "cle": "2026-12-11 13:00|plan|premier_commentaire",
    "h": "9bf40f03e519",
    "id": "e6e1f69",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
    "source": "plan",
    "champ": "texte instagram",
-   "texte": "Avant, la fiche Google de la boulangerie Petit ne parlait jamais des fêtes. Après, elle annonce les bûches dès le début de décembre.\n\nCherchez « boulangerie » dans votre ville. Les encadrés avec une note, des photos et des horaires sont des fiches Google. Ils peuvent aussi afficher des publications, comme une petite vitrine en ligne.\n\nAvant, il y avait la façade et les horaires. Après, chaque semaine de décembre, une photo des bûches, les parfums de l'année et la date limite pour commander.\n\nLe client qui cherche une boulangerie sait déjà où commander son dessert.\n\nVos bûches sont-elles déjà sur votre fiche Google ?\n\n#FicheGoogle #Boulangerie #Boulanger #ReferencementLocal #GoogleBusinessProfile",
+   "texte": "Avant, la fiche Google de la boulangerie Petit ne parlait jamais des fêtes. Aujourd'hui, une publication par semaine y annonce les bûches dès le début de décembre.\n\nCherchez « boulangerie » dans votre ville. Les encadrés avec une note, des photos et des horaires sont des fiches Google. Ils peuvent aussi afficher des publications, comme une petite vitrine en ligne.\n\nAvant, on n'y voyait que la façade et les horaires. Aujourd'hui, chaque semaine de décembre, une publication montre une photo des bûches, les parfums de l'année et la date limite pour commander.\n\nLe client qui cherche une boulangerie sait déjà où commander son dessert.\n\nVos bûches sont-elles déjà sur votre fiche Google ?\n\n#FicheGoogle #Boulangerie #Boulanger #ReferencementLocal #GoogleBusinessProfile",
    "cle": "2026-12-11 13:00|plan|texte instagram",
-   "h": "4994f296f66d",
+   "h": "f2396a041e36",
    "id": "ef83b19",
    "a_relire": true
   },
@@ -1113,15 +933,15 @@
    "cle": "2026-12-11 13:00|plan|visuel surtitre",
    "h": "acfbf8088ab6",
    "id": "e90edc6",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
    "source": "plan",
    "champ": "visuel titre",
-   "texte": "La même fiche Google, qui annonce les bûches",
+   "texte": "Cette boulangerie annonce ses bûches sur sa fiche Google",
    "cle": "2026-12-11 13:00|plan|visuel titre",
-   "h": "209f39f74b3f",
+   "h": "07ecf9305305",
    "id": "e8de2b4",
    "a_relire": true
   },
@@ -1133,7 +953,7 @@
    "cle": "2026-12-11 13:00|plan|visuel question",
    "h": "9d0d1918d355",
    "id": "e5f6e73",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1143,7 +963,7 @@
    "cle": "2026-12-11 13:00|plan|visuel carte enseigne",
    "h": "91d7eed9b661",
    "id": "e031186",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1153,7 +973,7 @@
    "cle": "2026-12-11 13:00|plan|visuel carte metier",
    "h": "4547fce6702a",
    "id": "efbd33b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1163,7 +983,7 @@
    "cle": "2026-12-11 13:00|plan|visuel carte avant",
    "h": "3a41d1b45a07",
    "id": "e919c11",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1173,7 +993,7 @@
    "cle": "2026-12-11 13:00|plan|visuel carte apres",
    "h": "ce8fe453a003",
    "id": "e3c1cfe",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1183,7 +1003,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 2 titre",
    "h": "cbd70a30f329",
    "id": "ec81f14",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1193,7 +1013,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 2 texte",
    "h": "22544f3e4e25",
    "id": "ec2e32b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1203,7 +1023,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 3 titre",
    "h": "23b6e7252850",
    "id": "eda3e4b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1213,7 +1033,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 3 texte",
    "h": "eacda1344d4a",
    "id": "e7e83c6",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1223,7 +1043,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 4 titre",
    "h": "ba5925aa606e",
    "id": "eece960",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1233,7 +1053,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 4 texte",
    "h": "2e715268147b",
    "id": "e8a517a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1243,7 +1063,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 5 titre",
    "h": "c05f95d5854c",
    "id": "efffeda",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 13:00",
@@ -1253,7 +1073,7 @@
    "cle": "2026-12-11 13:00|plan|visuel slide 5 texte",
    "h": "de3417556274",
    "id": "e5d2f35",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -1263,7 +1083,7 @@
    "cle": "2026-12-11 19:00|plan|accroche",
    "h": "774940224900",
    "id": "ef55cce",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -1273,7 +1093,7 @@
    "cle": "2026-12-11 19:00|plan|premier_commentaire",
    "h": "adbc24b47874",
    "id": "ec2cd9e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -1283,15 +1103,15 @@
    "cle": "2026-12-11 19:00|plan|youtube_title",
    "h": "50aa61c89772",
    "id": "ea49ac1",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
    "source": "plan",
    "champ": "tiktok_title",
-   "texte": "Maçon à Lorient, pendant votre chantier, on passe votre fiche Google ?",
+   "texte": "Maçon à Lorient, un client compare les fiches Google. S'arrête-t-il sur la vôtre ?",
    "cle": "2026-12-11 19:00|plan|tiktok_title",
-   "h": "70ff6ef2c0e4",
+   "h": "b882ae150e0c",
    "id": "ed78b84",
    "a_relire": true
   },
@@ -1303,7 +1123,7 @@
    "cle": "2026-12-11 19:00|plan|texte tiktok",
    "h": "badb61888b7b",
    "id": "ea2654a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -1313,7 +1133,7 @@
    "cle": "2026-12-11 19:00|plan|texte instagram",
    "h": "127fc88aa679",
    "id": "ebdb7c7",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -1323,7 +1143,7 @@
    "cle": "2026-12-11 19:00|plan|texte youtube",
    "h": "e8aed7e401d6",
    "id": "e2cfc85",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -1333,15 +1153,15 @@
    "cle": "2026-12-11 19:00|plan|texte facebook",
    "h": "a7d2ee01a70c",
    "id": "ee9245e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 12:30",
    "source": "plan",
    "champ": "accroche",
-   "texte": "Coiffeuse à Toulouse, le salon est fermé, mais votre fiche Google vous attend encore ?",
+   "texte": "Coiffeuse à Toulouse, votre fiche Google vous prend vos soirées ?",
    "cle": "2026-12-12 12:30|plan|accroche",
-   "h": "dab0f5db9600",
+   "h": "de7f70db78ff",
    "id": "ef69f58",
    "a_relire": true
   },
@@ -1353,15 +1173,15 @@
    "cle": "2026-12-12 12:30|plan|premier_commentaire",
    "h": "dd2e27539e57",
    "id": "e996f6d",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 12:30",
    "source": "plan",
    "champ": "tiktok_title",
-   "texte": "Coiffeuse à Toulouse, le salon est fermé, votre fiche Google vous attend ?",
+   "texte": "Coiffeuse à Toulouse, votre fiche Google vous prend vos soirées ?",
    "cle": "2026-12-12 12:30|plan|tiktok_title",
-   "h": "cf83fa6484ca",
+   "h": "de7f70db78ff",
    "id": "ef512af",
    "a_relire": true
   },
@@ -1369,9 +1189,9 @@
    "ref": "2026-12-12 12:30",
    "source": "plan",
    "champ": "texte tiktok",
-   "texte": "Coiffeuse à Toulouse, le salon est fermé, mais votre fiche Google vous attend encore ?\nLes avis, les photos, les publications. Tout se fait le soir.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "texte": "Coiffeuse à Toulouse, votre fiche Google vous prend vos soirées ?\nVotre fiche Google, c'est ce qui s'affiche quand on cherche « coiffeuse » sur Google Maps. Répondre aux avis et ajouter des photos, ça se fait souvent le soir, après la fermeture.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
    "cle": "2026-12-12 12:30|plan|texte tiktok",
-   "h": "07be5e642ef4",
+   "h": "654b8a77229c",
    "id": "e40b2eb",
    "a_relire": true
   },
@@ -1383,15 +1203,15 @@
    "cle": "2026-12-12 13:00|plan|accroche",
    "h": "dedbb2072833",
    "id": "e6d9a67",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "Vous gardez toujours la main. Les réponses aux avis négatifs vous sont soumises avant d'être publiées. 30 jours offerts, le lien est en bio.",
+   "texte": "Une astuce en attendant. Une réponse à un avis, même courte, montre au client suivant que vous lisez ce qu'on écrit sur vous. 30 jours offerts, le lien est en bio.",
    "cle": "2026-12-12 13:00|plan|premier_commentaire",
-   "h": "51528f7c9bff",
+   "h": "2bb4aed092f5",
    "id": "e549d3c",
    "a_relire": true
   },
@@ -1403,7 +1223,7 @@
    "cle": "2026-12-12 13:00|plan|texte instagram",
    "h": "d3a900af2542",
    "id": "e3a1b54",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1413,7 +1233,7 @@
    "cle": "2026-12-12 13:00|plan|visuel surtitre",
    "h": "3173ad631a4c",
    "id": "ee21f1f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1423,7 +1243,7 @@
    "cle": "2026-12-12 13:00|plan|visuel titre",
    "h": "cae59aeb8e33",
    "id": "e8f8834",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1433,7 +1253,7 @@
    "cle": "2026-12-12 13:00|plan|visuel point 1",
    "h": "fabb909019ee",
    "id": "ecaf3ba",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1443,7 +1263,7 @@
    "cle": "2026-12-12 13:00|plan|visuel point 2",
    "h": "56993b21cd76",
    "id": "e17b688",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1453,15 +1273,15 @@
    "cle": "2026-12-12 13:00|plan|visuel point 3",
    "h": "5939c40f4c99",
    "id": "e50cdb0",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
    "source": "plan",
    "champ": "visuel slide 2 titre",
-   "texte": "Une photo chaque lundi",
+   "texte": "Une photo paraît chaque lundi",
    "cle": "2026-12-12 13:00|plan|visuel slide 2 titre",
-   "h": "751c0ee55138",
+   "h": "1e347665c750",
    "id": "e69d5f4",
    "a_relire": true
   },
@@ -1473,15 +1293,15 @@
    "cle": "2026-12-12 13:00|plan|visuel slide 2 texte",
    "h": "a3e8e4d03470",
    "id": "e7f7694",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
    "source": "plan",
    "champ": "visuel slide 3 titre",
-   "texte": "Une actualité le jeudi",
+   "texte": "Une publication paraît le jeudi",
    "cle": "2026-12-12 13:00|plan|visuel slide 3 titre",
-   "h": "c6b9535d7fc9",
+   "h": "5f832db77f04",
    "id": "eda1aa6",
    "a_relire": true
   },
@@ -1493,15 +1313,15 @@
    "cle": "2026-12-12 13:00|plan|visuel slide 3 texte",
    "h": "dc58b5a9d4e9",
    "id": "e28f8d6",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
    "source": "plan",
    "champ": "visuel slide 4 titre",
-   "texte": "Une réponse à chaque avis",
+   "texte": "Chaque avis reçoit une réponse",
    "cle": "2026-12-12 13:00|plan|visuel slide 4 titre",
-   "h": "6a4194689d11",
+   "h": "d912cfaad58f",
    "id": "e138dce",
    "a_relire": true
   },
@@ -1513,7 +1333,7 @@
    "cle": "2026-12-12 13:00|plan|visuel slide 4 texte",
    "h": "d3acf7d1be1d",
    "id": "eeb4e88",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1523,7 +1343,7 @@
    "cle": "2026-12-12 13:00|plan|visuel slide 5 titre",
    "h": "ceca8e3b5c77",
    "id": "e640f88",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 13:00",
@@ -1533,7 +1353,7 @@
    "cle": "2026-12-12 13:00|plan|visuel slide 5 texte",
    "h": "882ee2bfae1c",
    "id": "e7c28b6",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1543,15 +1363,15 @@
    "cle": "2026-12-12 19:00|plan|accroche",
    "h": "170f754e361f",
    "id": "ef6f30f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "Une photo qui rassure en hiver. Une chaudière posée proprement, raccords alignés et chaufferie rangée, prise à hauteur d'yeux.",
+   "texte": "Pour une photo qui rassure en hiver, photographiez une chaudière que vous venez de poser, avec des raccords bien alignés et une chaufferie rangée, prise à hauteur d'yeux.",
    "cle": "2026-12-12 19:00|plan|premier_commentaire",
-   "h": "0b1521df04c8",
+   "h": "115d6f12633f",
    "id": "ed65993",
    "a_relire": true
   },
@@ -1563,7 +1383,7 @@
    "cle": "2026-12-12 19:00|plan|youtube_title",
    "h": "027341ba9da5",
    "id": "e3889b5",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1573,7 +1393,7 @@
    "cle": "2026-12-12 19:00|plan|tiktok_title",
    "h": "4fd7b02f3ac3",
    "id": "ed286ee",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1583,7 +1403,7 @@
    "cle": "2026-12-12 19:00|plan|texte tiktok",
    "h": "f9c8b9f095e2",
    "id": "ebae807",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1593,7 +1413,7 @@
    "cle": "2026-12-12 19:00|plan|texte instagram",
    "h": "f0c7c25696c1",
    "id": "e2fd6aa",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1603,7 +1423,7 @@
    "cle": "2026-12-12 19:00|plan|texte youtube",
    "h": "060995496e4c",
    "id": "e0f6591",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1613,7 +1433,7 @@
    "cle": "2026-12-12 19:00|plan|texte facebook",
    "h": "5aa1cb431886",
    "id": "ea4f914",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1623,15 +1443,15 @@
    "cle": "2026-12-13 13:00|plan|accroche",
    "h": "09248f64562f",
    "id": "e5dad46",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "Une idée concrète. Une photo de serrure multipoints posée sur une porte d'entrée, avec deux phrases sur ce qu'elle change pour la sécurité du logement.",
+   "texte": "Pensez aussi à répondre aux avis, même courts. Un client méfiant lit souvent vos réponses avant de vous appeler.",
    "cle": "2026-12-13 13:00|plan|premier_commentaire",
-   "h": "835ea5770abf",
+   "h": "f57415f2341e",
    "id": "e9a15f9",
    "a_relire": true
   },
@@ -1643,7 +1463,7 @@
    "cle": "2026-12-13 13:00|plan|texte instagram",
    "h": "51a1501e50ec",
    "id": "e2865fc",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1653,7 +1473,7 @@
    "cle": "2026-12-13 13:00|plan|visuel surtitre",
    "h": "db60f42ae991",
    "id": "eac2332",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1663,7 +1483,7 @@
    "cle": "2026-12-13 13:00|plan|visuel titre",
    "h": "c21d45f87088",
    "id": "ec41b94",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1673,7 +1493,7 @@
    "cle": "2026-12-13 13:00|plan|visuel question",
    "h": "11fab9d59c36",
    "id": "e595cfa",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1683,7 +1503,7 @@
    "cle": "2026-12-13 13:00|plan|visuel réponse 1",
    "h": "3bd365673296",
    "id": "ed68f7a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1693,7 +1513,7 @@
    "cle": "2026-12-13 13:00|plan|visuel réponse 2",
    "h": "5cc8dcb97214",
    "id": "eb6674e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1703,7 +1523,7 @@
    "cle": "2026-12-13 13:00|plan|visuel réponse 3",
    "h": "5fbc5869f488",
    "id": "eb20be8",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1713,7 +1533,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 2 titre",
    "h": "98a01eb3a158",
    "id": "ec14d87",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1723,7 +1543,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 2 texte",
    "h": "7ee3b5cdda87",
    "id": "e6909a4",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1733,7 +1553,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 3 titre",
    "h": "174113b71962",
    "id": "e846500",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1743,7 +1563,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 3 texte",
    "h": "e0ffa53fe301",
    "id": "e9b23a1",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1753,7 +1573,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 4 titre",
    "h": "f57f46143af3",
    "id": "e5561b1",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1763,7 +1583,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 4 texte",
    "h": "5fdef7a084f9",
    "id": "e9a724a",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1773,7 +1593,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 5 titre",
    "h": "e7f057e10add",
    "id": "efd1e9b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 13:00",
@@ -1783,7 +1603,7 @@
    "cle": "2026-12-13 13:00|plan|visuel slide 5 texte",
    "h": "ec5f404fcb6f",
    "id": "ee70adf",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
@@ -1793,15 +1613,15 @@
    "cle": "2026-12-13 19:00|plan|accroche",
    "h": "ef05205bce2c",
    "id": "ee41563",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
    "source": "plan",
    "champ": "premier_commentaire",
-   "texte": "Une réponse à un avis n'a pas besoin d'être longue. « Merci pour votre confiance, bonne fin d'hiver avec votre nouveau chauffe-eau. » suffit.",
+   "texte": "Une réponse à un avis n'a pas besoin d'être longue. Une phrase comme « Merci pour votre confiance, profitez bien de votre nouveau chauffe-eau » suffit souvent.",
    "cle": "2026-12-13 19:00|plan|premier_commentaire",
-   "h": "5cb5a9da5fc8",
+   "h": "9365cde444fd",
    "id": "ee8577e",
    "a_relire": true
   },
@@ -1813,7 +1633,7 @@
    "cle": "2026-12-13 19:00|plan|youtube_title",
    "h": "cf837e96a3d8",
    "id": "eea6fe8",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
@@ -1823,7 +1643,7 @@
    "cle": "2026-12-13 19:00|plan|tiktok_title",
    "h": "dd6550a74108",
    "id": "e2d8166",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
@@ -1833,7 +1653,7 @@
    "cle": "2026-12-13 19:00|plan|texte tiktok",
    "h": "223b29303964",
    "id": "ebb1e1b",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
@@ -1843,7 +1663,7 @@
    "cle": "2026-12-13 19:00|plan|texte instagram",
    "h": "865629fea62c",
    "id": "e543c53",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
@@ -1853,7 +1673,7 @@
    "cle": "2026-12-13 19:00|plan|texte youtube",
    "h": "5cee4b3bd983",
    "id": "ebb21c2",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
@@ -1863,15 +1683,15 @@
    "cle": "2026-12-13 19:00|plan|texte facebook",
    "h": "85b003d73e14",
    "id": "eea2290",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
    "source": "brief:chauffagiste-swipe-clients-vannes",
    "champ": "accroche A",
-   "texte": "Chauffagiste à Vannes, une chaudière lâche. On garde votre fiche Google ?",
+   "texte": "Chauffagiste à Vannes, une chaudière lâche. Le client garde votre fiche Google ?",
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|accroche A",
-   "h": "b86eef772e63",
+   "h": "4fd7b02f3ac3",
    "id": "ed7121e",
    "a_relire": true
   },
@@ -1883,7 +1703,7 @@
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|accroche B",
    "h": "a7ada12e6e5d",
    "id": "ed37ec9",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1893,7 +1713,7 @@
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|voix 1 (Probleme, dite)",
    "h": "3b66b4c48418",
    "id": "ef780b3",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1903,7 +1723,7 @@
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|voix 2 (Bascule, dite)",
    "h": "5d1af7cb86a0",
    "id": "ea5adc6",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1913,7 +1733,7 @@
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|voix 3 (Bascule, dite)",
    "h": "0fc14df8e5c6",
    "id": "e83d52e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-12 19:00",
@@ -1923,15 +1743,15 @@
    "cle": "2026-12-12 19:00|brief:chauffagiste-swipe-clients-vannes|voix 4 (Offre, dite)",
    "h": "1a7ab56bb426",
    "id": "e3b7270",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
    "source": "brief:coiffeuse-semaine-toulouse",
    "champ": "accroche A",
-   "texte": "Coiffeuse à Toulouse, encore sur *Google* à 23 h ?",
+   "texte": "Coiffeuse à Toulouse, encore sur votre *fiche Google* à 23 h ?",
    "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|accroche A",
-   "h": "00486f47f8c0",
+   "h": "629fc796974b",
    "id": "ea80110",
    "a_relire": true
   },
@@ -1939,9 +1759,9 @@
    "ref": "2026-12-10 19:00",
    "source": "brief:coiffeuse-semaine-toulouse",
    "champ": "accroche B",
-   "texte": "Coiffeuse à Toulouse, votre *fiche Google* vous attend ?",
+   "texte": "Coiffeuse à Toulouse, *Google* vous prend vos soirées ?",
    "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|accroche B",
-   "h": "68bbc7a85005",
+   "h": "d1cd3e16776a",
    "id": "eb21a13",
    "a_relire": true
   },
@@ -1953,15 +1773,15 @@
    "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 1 (Probleme, dite)",
    "h": "b16b1b63b190",
    "id": "e3f67f0",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
    "source": "brief:coiffeuse-semaine-toulouse",
    "champ": "voix 2 (Bascule, dite)",
-   "texte": "Pro en ligne s'en occupe en journée.",
+   "texte": "Pro en ligne s'en occupe à votre place.",
    "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 2 (Bascule, dite)",
-   "h": "e4f7f8418def",
+   "h": "04b543926daa",
    "id": "e695ef9",
    "a_relire": true
   },
@@ -1973,7 +1793,7 @@
    "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 3 (Bascule, dite)",
    "h": "6d2d8ecc9495",
    "id": "ea38815",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-10 19:00",
@@ -1983,7 +1803,7 @@
    "cle": "2026-12-10 19:00|brief:coiffeuse-semaine-toulouse|voix 4 (Offre, dite)",
    "h": "b548bb4b5b11",
    "id": "e127986",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -1993,15 +1813,15 @@
    "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|accroche A",
    "h": "fbcfc297d749",
    "id": "e32dae5",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
    "source": "brief:garagiste-swipe-concurrent-lille",
    "champ": "accroche B",
-   "texte": "Garagiste à Lille, l'autre fiche Google montre son atelier. Et vous ?",
+   "texte": "Garagiste à Lille, le garage d'en face montre son atelier sur sa fiche Google. Et vous ?",
    "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|accroche B",
-   "h": "fd5b3f10dc98",
+   "h": "3ca94bbf523f",
    "id": "eee1e97",
    "a_relire": true
   },
@@ -2009,9 +1829,9 @@
    "ref": "2026-12-09 19:00",
    "source": "brief:garagiste-swipe-concurrent-lille",
    "champ": "voix 1 (Probleme, dite)",
-   "texte": "La sienne montre l'atelier, pas la vôtre.",
+   "texte": "Le garage d'en face montre son atelier.",
    "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 1 (Probleme, dite)",
-   "h": "a103c436bbcb",
+   "h": "48c53dbdf3d8",
    "id": "e5184a0",
    "a_relire": true
   },
@@ -2023,7 +1843,7 @@
    "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 2 (Bascule, dite)",
    "h": "e800c574d828",
    "id": "ebb3266",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -2033,7 +1853,7 @@
    "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 3 (Bascule, dite)",
    "h": "c3f41c8866ed",
    "id": "ed99821",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-09 19:00",
@@ -2043,15 +1863,15 @@
    "cle": "2026-12-09 19:00|brief:garagiste-swipe-concurrent-lille|voix 4 (Offre, dite)",
    "h": "364cc68c829c",
    "id": "e2bb3d7",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
    "source": "brief:macon-appels-lorient",
    "champ": "accroche A",
-   "texte": "Maçon à Lorient, on passe votre *fiche Google* ?",
+   "texte": "Maçon à Lorient, votre *fiche Google* fait-elle appeler ?",
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|accroche A",
-   "h": "7309067c0e80",
+   "h": "ae5c60ab8d20",
    "id": "e8611cf",
    "a_relire": true
   },
@@ -2063,15 +1883,15 @@
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|accroche B",
    "h": "b9485668d1f3",
    "id": "e436225",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
    "source": "brief:macon-appels-lorient",
    "champ": "valeur",
-   "texte": "0",
+   "texte": "2",
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|valeur",
-   "h": "5feceb66ffc8",
+   "h": "d4735e3a265e",
    "id": "eee158a",
    "a_relire": true
   },
@@ -2079,9 +1899,9 @@
    "ref": "2026-12-11 19:00",
    "source": "brief:macon-appels-lorient",
    "champ": "voix 1 (Probleme, dite)",
-   "texte": "Pendant votre chantier, on compare les fiches Google.",
+   "texte": "Pendant votre chantier, un client compare les fiches Google.",
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|voix 1 (Probleme, dite)",
-   "h": "b541f5d413c1",
+   "h": "c4c465c2dac8",
    "id": "ebf1f82",
    "a_relire": true
   },
@@ -2093,7 +1913,7 @@
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|voix 2 (Bascule, dite)",
    "h": "f594d5e3b40c",
    "id": "eba32e9",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -2103,7 +1923,7 @@
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|voix 3 (Bascule, dite)",
    "h": "928dd1548d1a",
    "id": "ebaa30f",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-11 19:00",
@@ -2113,15 +1933,15 @@
    "cle": "2026-12-11 19:00|brief:macon-appels-lorient|voix 4 (Offre, dite)",
    "h": "b43649624a8d",
    "id": "e6d67a8",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 19:00",
    "source": "brief:paysagiste-classement-brest",
    "champ": "accroche A",
-   "texte": "*Google* vous montre où ?",
+   "texte": "On vous voit sur *Google* ?",
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche A",
-   "h": "79fc3790f104",
+   "h": "857e0e9d14a5",
    "id": "e9a6082",
    "a_relire": true
   },
@@ -2129,9 +1949,9 @@
    "ref": "2026-12-07 19:00",
    "source": "brief:paysagiste-classement-brest",
    "champ": "accroche B",
-   "texte": "Votre *fiche Google*, où ?",
+   "texte": "Vous sortez sur *Google* ?",
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche B",
-   "h": "e8d71261921c",
+   "h": "ce39400667de",
    "id": "e89d13b",
    "a_relire": true
   },
@@ -2139,9 +1959,9 @@
    "ref": "2026-12-07 19:00",
    "source": "brief:paysagiste-classement-brest",
    "champ": "accroche dite A",
-   "texte": "Paysagiste à Brest, Google vous montre à quelle place ?",
+   "texte": "Paysagiste à Brest, votre fiche Google sort à quelle place ?",
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche dite A",
-   "h": "46e561f3f96d",
+   "h": "4429f8ca319b",
    "id": "e5f99a9",
    "a_relire": true
   },
@@ -2149,9 +1969,9 @@
    "ref": "2026-12-07 19:00",
    "source": "brief:paysagiste-classement-brest",
    "champ": "accroche dite B",
-   "texte": "Paysagiste à Brest, pendant la taille, on trouve votre fiche Google ?",
+   "texte": "Paysagiste à Brest, pendant que vous taillez une haie, un client trouve votre fiche Google ?",
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|accroche dite B",
-   "h": "e308c2e68df6",
+   "h": "e6c59a5d3648",
    "id": "eb28446",
    "a_relire": true
   },
@@ -2159,9 +1979,9 @@
    "ref": "2026-12-07 19:00",
    "source": "brief:paysagiste-classement-brest",
    "champ": "voix 1 (Probleme, dite)",
-   "texte": "On appelle souvent l'un des premiers.",
+   "texte": "Le client appelle souvent les premiers de la liste.",
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 1 (Probleme, dite)",
-   "h": "902fdda467af",
+   "h": "237834813916",
    "id": "e57f284",
    "a_relire": true
   },
@@ -2173,15 +1993,15 @@
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 2 (Bascule, dite)",
    "h": "7c9ab93fe819",
    "id": "edc7dae",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-07 19:00",
    "source": "brief:paysagiste-classement-brest",
    "champ": "voix 3 (Bascule, dite)",
-   "texte": "Et vos jardins se voient, même pendant la taille.",
+   "texte": "Et vos jardins se voient, même quand vous taillez.",
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 3 (Bascule, dite)",
-   "h": "9839b25f25fa",
+   "h": "6ef1fac45799",
    "id": "e909bdc",
    "a_relire": true
   },
@@ -2193,15 +2013,15 @@
    "cle": "2026-12-07 19:00|brief:paysagiste-classement-brest|voix 4 (Offre, dite)",
    "h": "286220c51666",
    "id": "e16667e",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
    "source": "brief:plombier-duel-saint-brieuc",
    "champ": "accroche A",
-   "texte": "Plombier à Saint-Brieuc, sa *fiche Google* bouge, et vous ?",
+   "texte": "Plombier à Saint-Brieuc, votre concurrent bouge sur *Google*.",
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|accroche A",
-   "h": "ad3a0b3b8b3f",
+   "h": "2fcf65b619d8",
    "id": "e195c88",
    "a_relire": true
   },
@@ -2209,9 +2029,9 @@
    "ref": "2026-12-13 19:00",
    "source": "brief:plombier-duel-saint-brieuc",
    "champ": "accroche B",
-   "texte": "Plombier à Saint-Brieuc, lui répond sur *Google*.",
+   "texte": "Plombier à Saint-Brieuc, vos avis *Google* ont une réponse ?",
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|accroche B",
-   "h": "22cf02213b56",
+   "h": "0948f22ee676",
    "id": "ea54c79",
    "a_relire": true
   },
@@ -2223,15 +2043,15 @@
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|voix 1 (Probleme, dite)",
    "h": "468d90f398a9",
    "id": "eaa3de6",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
    "source": "brief:plombier-duel-saint-brieuc",
    "champ": "voix 2 (Bascule, dite)",
-   "texte": "Pro en ligne réveille la vôtre, chaque semaine.",
+   "texte": "Pro en ligne réveille votre fiche Google, chaque semaine.",
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|voix 2 (Bascule, dite)",
-   "h": "31ea74935013",
+   "h": "dc4cc78c301a",
    "id": "e109307",
    "a_relire": true
   },
@@ -2243,15 +2063,15 @@
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|voix 3 (Bascule, dite)",
    "h": "f0f72f3c1939",
    "id": "e7d37d2",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-13 19:00",
    "source": "brief:plombier-duel-saint-brieuc",
    "champ": "voix 4 (Offre, dite)",
-   "texte": "Essayez gratuitement, trente jours, lien en bio.",
+   "texte": "Essayez gratuitement, trente jours offerts, lien en bio.",
    "cle": "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|voix 4 (Offre, dite)",
-   "h": "0930aac098df",
+   "h": "cc6df6cef389",
    "id": "ed21476",
    "a_relire": true
   },
@@ -2259,9 +2079,9 @@
    "ref": "2026-12-08 19:00",
    "source": "brief:serrurier-appels-lyon",
    "champ": "accroche A",
-   "texte": "Serrurier à Lyon, un seul appel via *Google* ?",
+   "texte": "Serrurier à Lyon, un appel via votre *fiche Google* ?",
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|accroche A",
-   "h": "37ace5fb405e",
+   "h": "5b4b1d76cebf",
    "id": "e0b0634",
    "a_relire": true
   },
@@ -2269,9 +2089,9 @@
    "ref": "2026-12-08 19:00",
    "source": "brief:serrurier-appels-lyon",
    "champ": "accroche B",
-   "texte": "Serrurier à Lyon, vos réponses rassurent sur *Google* ?",
+   "texte": "Serrurier à Lyon, un seul appel ? Voyez votre *fiche Google*.",
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|accroche B",
-   "h": "3d130135d877",
+   "h": "e9e0ab4bcb1f",
    "id": "e9de217",
    "a_relire": true
   },
@@ -2283,7 +2103,7 @@
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|valeur",
    "h": "6b86b273ff34",
    "id": "ebb9004",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
@@ -2293,7 +2113,7 @@
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|voix 1 (Probleme, dite)",
    "h": "cc09487fc16b",
    "id": "e2ca971",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
@@ -2303,15 +2123,15 @@
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|voix 2 (Bascule, dite)",
    "h": "a1b912447f33",
    "id": "e11d770",
-   "a_relire": true
+   "a_relire": false
   },
   {
    "ref": "2026-12-08 19:00",
    "source": "brief:serrurier-appels-lyon",
    "champ": "voix 3 (Bascule, dite)",
-   "texte": "Et le client bloqué dehors, c'est vous qu'il appelle.",
+   "texte": "Et le client bloqué dehors est rassuré avant d'appeler.",
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|voix 3 (Bascule, dite)",
-   "h": "a175520e6642",
+   "h": "58d31d77bdf4",
    "id": "e6f2f41",
    "a_relire": true
   },
@@ -2323,7 +2143,7 @@
    "cle": "2026-12-08 19:00|brief:serrurier-appels-lyon|voix 4 (Offre, dite)",
    "h": "04d98266ffe9",
    "id": "ee09cdb",
-   "a_relire": true
+   "a_relire": false
   }
  ]
 }

@@ -8,8 +8,8 @@
  "entreprise": "",
  "lieu": "",
  "accroches": [
-  "Coiffeuse à Toulouse, encore sur *Google* à 23 h ?",
-  "Coiffeuse à Toulouse, votre *fiche Google* vous attend ?"
+  "Coiffeuse à Toulouse, encore sur votre *fiche Google* à 23 h ?",
+  "Coiffeuse à Toulouse, *Google* vous prend vos soirées ?"
  ],
  "voix": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Pro en ligne s'en occupe en journée."
+   "texte": "Pro en ligne s'en occupe à votre place."
   },
   {
    "scene": "Bascule",

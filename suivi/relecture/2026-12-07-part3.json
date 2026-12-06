@@ -1,0 +1,291 @@
+{
+ "empreinte": "05fc7fcf501b07d9",
+ "verdicts": [
+  {
+   "id": "ef69f58",
+   "verdict": "ok"
+  },
+  {
+   "id": "e996f6d",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef512af",
+   "verdict": "ok"
+  },
+  {
+   "id": "e40b2eb",
+   "verdict": "refuse",
+   "motif": "Critère 1 (et 4) : « Les avis, les photos, les publications. » est une énumération sans verbe qui ne dit rien seule, et la légende n'explique pas ce qu'est la fiche Google.",
+   "proposition": "Coiffeuse à Toulouse, le salon est fermé, mais votre fiche Google vous attend encore ?\nVotre fiche Google, c'est ce qui s'affiche quand on cherche « coiffeuse » sur Google Maps. Répondre aux avis et ajouter des photos, ça se fait souvent le soir, après la fermeture.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "e6d9a67",
+   "verdict": "ok"
+  },
+  {
+   "id": "e549d3c",
+   "verdict": "refuse",
+   "motif": "Critère 12 : le premier commentaire redit le texte (le 3e ✅ et la slide 4 disent déjà que vous validez les réponses aux avis négatifs) au lieu d'apporter une information en plus.",
+   "proposition": "Une astuce en attendant. Une réponse à un avis, même courte, montre au client suivant que vous lisez ce qu'on écrit sur vous. 30 jours offerts, le lien est en bio."
+  },
+  {
+   "id": "e3a1b54",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee21f1f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e8f8834",
+   "verdict": "ok"
+  },
+  {
+   "id": "ecaf3ba",
+   "verdict": "ok"
+  },
+  {
+   "id": "e17b688",
+   "verdict": "ok"
+  },
+  {
+   "id": "e50cdb0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e69d5f4",
+   "verdict": "refuse",
+   "motif": "Critère 1 : titre de visuel sans verbe (groupe nominal), alors qu'un titre de visuel doit avoir un sujet et un verbe.",
+   "proposition": "Une photo paraît chaque lundi"
+  },
+  {
+   "id": "e7f7694",
+   "verdict": "ok"
+  },
+  {
+   "id": "eda1aa6",
+   "verdict": "refuse",
+   "motif": "Critère 1 : titre de visuel sans verbe ; il dit en plus « actualité » quand tout le reste du post dit « publication ».",
+   "proposition": "Une publication paraît le jeudi"
+  },
+  {
+   "id": "e28f8d6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e138dce",
+   "verdict": "refuse",
+   "motif": "Critère 1 : titre de visuel sans verbe (groupe nominal).",
+   "proposition": "Chaque avis reçoit une réponse"
+  },
+  {
+   "id": "eeb4e88",
+   "verdict": "ok"
+  },
+  {
+   "id": "e640f88",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7c28b6",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef6f30f",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed65993",
+   "verdict": "refuse",
+   "motif": "Critère 1 : style télégraphique, deux groupes nominaux sans verbe principal (« Une photo qui rassure en hiver. Une chaudière posée proprement, raccords alignés… »).",
+   "proposition": "Pour une photo qui rassure en hiver, photographiez une chaudière que vous venez de poser, avec des raccords bien alignés et une chaufferie rangée, prise à hauteur d'yeux."
+  },
+  {
+   "id": "e3889b5",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed286ee",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebae807",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2fd6aa",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0f6591",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea4f914",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5dad46",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9a15f9",
+   "verdict": "refuse",
+   "motif": "Critère 2 (et 1) : le premier commentaire donne la bonne réponse (la serrure posée, réponse B) alors que le texte dit « réponse dans le carrousel » ; de plus il est télégraphique, sans verbe.",
+   "proposition": "Pensez aussi à répondre aux avis, même courts. Un client méfiant lit souvent vos réponses avant de vous appeler."
+  },
+  {
+   "id": "e2865fc",
+   "verdict": "ok"
+  },
+  {
+   "id": "eac2332",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec41b94",
+   "verdict": "ok"
+  },
+  {
+   "id": "e595cfa",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed68f7a",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb6674e",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb20be8",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec14d87",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6909a4",
+   "verdict": "ok"
+  },
+  {
+   "id": "e846500",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9b23a1",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5561b1",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9a724a",
+   "verdict": "ok"
+  },
+  {
+   "id": "efd1e9b",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee70adf",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee41563",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee8577e",
+   "verdict": "refuse",
+   "motif": "Critère 10 : ponctuation fautive, la citation insérée dans la phrase garde son point final (« …chauffe-eau. » suffit) ; et « bonne fin d'hiver » sonne faux à la mi-décembre.",
+   "proposition": "Une réponse à un avis n'a pas besoin d'être longue. Une phrase comme « Merci pour votre confiance, profitez bien de votre nouveau chauffe-eau » suffit souvent."
+  },
+  {
+   "id": "eea6fe8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2d8166",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebb1e1b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e543c53",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebb21c2",
+   "verdict": "ok"
+  },
+  {
+   "id": "eea2290",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed7121e",
+   "verdict": "refuse",
+   "motif": "Critère 1 : à la 1re image, « On garde votre fiche Google ? » est ambigu (qui est « on » ? on peut comprendre qu'on va supprimer la fiche Google) ; c'est le client qui choisit.",
+   "proposition": "Chauffagiste à Vannes, une chaudière lâche. Le client garde votre *fiche Google* ?"
+  },
+  {
+   "id": "ed37ec9",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef780b3",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea5adc6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e83d52e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3b7270",
+   "verdict": "ok"
+  },
+  {
+   "id": "e195c88",
+   "verdict": "refuse",
+   "motif": "Critère 1 : à la 1re image, « sa fiche Google » ne renvoie à personne (la fiche Google de qui ?) ; le lecteur ne comprend pas qu'il s'agit du concurrent.",
+   "proposition": "Plombier à Saint-Brieuc, la *fiche Google* d'en face bouge, et la vôtre ?"
+  },
+  {
+   "id": "ea54c79",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 4 : « lui répond sur Google » est obscur seul (qui est « lui », il répond à quoi ?) et l'accroche ne nomme pas la fiche Google.",
+   "proposition": "Plombier à Saint-Brieuc, votre concurrent répond à ses avis sur sa *fiche Google*. Et vous ?"
+  },
+  {
+   "id": "eaa3de6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e109307",
+   "verdict": "refuse",
+   "motif": "Critères 1 et 4 : à l'oreille, « la vôtre » n'a pas d'antécédent clair (la ligne d'avant parle de réponses et d'avis) ; la voix doit dire « fiche Google » en entier.",
+   "proposition": "Pro en ligne réveille votre fiche Google, chaque semaine."
+  },
+  {
+   "id": "e7d37d2",
+   "verdict": "ok"
+  },
+  {
+   "id": "ed21476",
+   "verdict": "refuse",
+   "motif": "Critère 1 : à l'oral, « trente jours » seul est télégraphique et ne dit pas qu'ils sont offerts ; on bute sur l'enchaînement.",
+   "proposition": "Essayez gratuitement, trente jours offerts, le lien est en bio."
+  }
+ ]
+}

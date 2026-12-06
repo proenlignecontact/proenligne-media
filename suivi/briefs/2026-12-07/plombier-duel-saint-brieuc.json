@@ -8,8 +8,8 @@
  "entreprise": "",
  "lieu": "",
  "accroches": [
-  "Plombier à Saint-Brieuc, sa *fiche Google* bouge, et vous ?",
-  "Plombier à Saint-Brieuc, lui répond sur *Google*."
+  "Plombier à Saint-Brieuc, votre concurrent bouge sur *Google*.",
+  "Plombier à Saint-Brieuc, vos avis *Google* ont une réponse ?"
  ],
  "voix": [
   {
@@ -18,7 +18,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Pro en ligne réveille la vôtre, chaque semaine."
+   "texte": "Pro en ligne réveille votre fiche Google, chaque semaine."
   },
   {
    "scene": "Bascule",
@@ -27,7 +27,7 @@
   },
   {
    "scene": "Offre",
-   "texte": "Essayez gratuitement, trente jours, lien en bio."
+   "texte": "Essayez gratuitement, trente jours offerts, lien en bio."
   }
  ],
  "offre_ligne": "Votre *fiche Google* répond présent.",
