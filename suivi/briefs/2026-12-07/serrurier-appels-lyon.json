@@ -1,0 +1,35 @@
+{
+ "slug": "serrurier-appels-lyon",
+ "moteur": "cinetique",
+ "angle": "Plus d'appels",
+ "metier": "serrurier",
+ "ville": "Lyon",
+ "ambiance": 0,
+ "valeur": "1",
+ "accroches": [
+  "Serrurier à Lyon, un seul appel via *Google* ?",
+  "Serrurier à Lyon, vos réponses rassurent sur *Google* ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "En urgence, on lit d'abord les avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne répond à chacun, calmement."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le client bloqué dehors, c'est vous qu'il appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Lien en bio, trente jours offerts pour essayer."
+  }
+ ],
+ "offre_ligne": "Des avis qui *inspirent confiance.*",
+ "musique": true,
+ "audio_src": {}
+}

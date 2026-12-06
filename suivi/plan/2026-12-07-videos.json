@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-12-07",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "paysagiste",
+  "ville": "Brest",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-08",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "serrurier",
+  "ville": "Lyon",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-09",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "garage",
+  "ville": "Lille",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-10",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "coiffeur",
+  "ville": "Toulouse",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-11",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "macon",
+  "ville": "Lorient",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-12",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "chauffagiste",
+  "ville": "Vannes",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-13",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "plombier",
+  "ville": "Saint-Brieuc",
+  "ambiance": 2
+ }
+]

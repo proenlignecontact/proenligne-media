@@ -1,0 +1,35 @@
+{
+ "slug": "macon-appels-lorient",
+ "moteur": "cinetique",
+ "angle": "Plus d'appels",
+ "metier": "maçon",
+ "ville": "Lorient",
+ "ambiance": 0,
+ "valeur": "0",
+ "accroches": [
+  "Maçon à Lorient, on passe votre *fiche Google* ?",
+  "Maçon à Lorient, votre *fiche Google* montre vos murs ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Pendant votre chantier, on compare les fiches Google."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos chantiers chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le client s'arrête sur vos murs.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Pour essayer, trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos chantiers, *bien en vue.*",
+ "musique": true,
+ "audio_src": {}
+}

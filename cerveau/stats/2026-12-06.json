@@ -1,5 +1,5 @@
 {
- "releve_le": "2026-12-06T07:25:01.009Z",
+ "releve_le": "2026-12-06T08:36:12.619Z",
  "source": "2026-12-06.json",
  "posts": [
   {
@@ -3749,14 +3749,6 @@
    "Page followers": 0
   },
   "x": {},
-  "youtube": {
-   "Estimated Minutes Watched": 136,
-   "Average View Duration": 359,
-   "Average View Percentage": 2148.24,
-   "Subscribers Gained": 1,
-   "Subscribers Lost": 1,
-   "Likes": 7
-  },
   "tiktok": {
    "Followers": 2,
    "Following": 15,
@@ -3766,6 +3758,14 @@
    "Recent Likes": 54,
    "Recent Comments": 0,
    "Recent Shares": 0
+  },
+  "youtube": {
+   "Estimated Minutes Watched": 136,
+   "Average View Duration": 359,
+   "Average View Percentage": 2148.24,
+   "Subscribers Gained": 1,
+   "Subscribers Lost": 1,
+   "Likes": 7
   },
   "instagram": {},
   "linkedin": {

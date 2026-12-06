@@ -1,0 +1,36 @@
+{
+ "slug": "coiffeuse-semaine-toulouse",
+ "moteur": "plan-sequence",
+ "angle": "Du temps libre",
+ "metier": "coiffeuse",
+ "ville": "Toulouse",
+ "ambiance": 2,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Coiffeuse à Toulouse, encore sur *Google* à 23 h ?",
+  "Coiffeuse à Toulouse, votre *fiche Google* vous attend ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Un avis, une photo, et la soirée file."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne s'en occupe en journée."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Le salon fermé, votre soirée vous appartient.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Le lien est en bio, trente jours offerts."
+  }
+ ],
+ "offre_ligne": "Le salon fermé, *la tête libre.*",
+ "musique": true,
+ "audio_src": {}
+}

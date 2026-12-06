@@ -1,0 +1,40 @@
+{
+ "slug": "paysagiste-classement-brest",
+ "moteur": "plan-sequence",
+ "angle": "Plus de clients",
+ "metier": "paysagiste",
+ "ville": "Brest",
+ "ambiance": 2,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "*Google* vous montre où ?",
+  "Votre *fiche Google*, où ?"
+ ],
+ "accroches_dites": [
+  "Paysagiste à Brest, Google vous montre à quelle place ?",
+  "Paysagiste à Brest, pendant la taille, on trouve votre fiche Google ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "On appelle souvent l'un des premiers."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne fait vivre votre fiche Google."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et vos jardins se voient, même pendant la taille.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Vos jardins *se montrent.*",
+ "musique": true,
+ "audio_src": {}
+}

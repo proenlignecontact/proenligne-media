@@ -1,0 +1,36 @@
+{
+ "slug": "plombier-duel-saint-brieuc",
+ "moteur": "plan-sequence",
+ "angle": "Face au concurrent",
+ "metier": "plombier",
+ "ville": "Saint-Brieuc",
+ "ambiance": 2,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Plombier à Saint-Brieuc, sa *fiche Google* bouge, et vous ?",
+  "Plombier à Saint-Brieuc, lui répond sur *Google*."
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Chez lui, une réponse sous chaque avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne réveille la vôtre, chaque semaine."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le client vous choisit, vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Essayez gratuitement, trente jours, lien en bio."
+  }
+ ],
+ "offre_ligne": "Votre *fiche Google* répond présent.",
+ "musique": true,
+ "audio_src": {}
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "garagiste-swipe-concurrent-lille",
+ "moteur": "swipe",
+ "angle": "Face au concurrent",
+ "metier": "garagiste",
+ "ville": "Lille",
+ "ambiance": 1,
+ "entreprise": "",
+ "accroches": [
+  "Garagiste à Lille, à note égale, on garde quelle fiche Google ?",
+  "Garagiste à Lille, l'autre fiche Google montre son atelier. Et vous ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "La sienne montre l'atelier, pas la vôtre."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne montre votre atelier chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et cette fois, c'est vous qu'on garde.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, voyez le lien en bio."
+  }
+ ],
+ "offre_ligne": "Votre atelier, *enfin visible.*",
+ "musique": true,
+ "audio_src": {}
+}
