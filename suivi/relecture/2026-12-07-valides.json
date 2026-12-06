@@ -924,6 +924,10 @@
   "2026-12-08 19:00|brief:serrurier-appels-lyon|accroche A": {
    "h": "26b942ca8146",
    "quand": "2026-12-06T08:51:31+00:00"
+  },
+  "2026-12-13 19:00|brief:plombier-duel-saint-brieuc|accroche A": {
+   "h": "eff260d2da2e",
+   "quand": "2026-12-06T08:51:57+00:00"
   }
  }
 }
