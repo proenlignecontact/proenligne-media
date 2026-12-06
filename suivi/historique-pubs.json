@@ -3605,5 +3605,439 @@
   ],
   "ambiance": 2,
   "duree": 16.5
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "supp-ramoneur-swipe-vannes",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "ramoneur",
+  "ville": "Vannes",
+  "valeur": "",
+  "accroches": [
+   "Ramoneur à Vannes, au premier froid, on passe votre fiche Google sans appeler ?",
+   "Ramoneur à Vannes, votre fiche Google montre vos conduits ramonés ?"
+  ],
+  "voix": [
+   "Sans photo récente, on appelle le suivant.",
+   "Pro en ligne publie vos ramonages chaque lundi.",
+   "Et au premier feu, c'est vous qu'on appelle.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbu7w5e01edkb7zfigmmg3b",
+   "facebook": "cmxbu7w7e01efkb7z5d9on0kh",
+   "instagram": "cmxbu7w8m01ehkb7zo46jpidp",
+   "x": "cmxbu7wah01ejkb7zmy44gbtq",
+   "youtube": "cmxbu7wcb01elkb7z81v3h9wf"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-07",
+  "slug": "supp-chocolatier-semaine-bordeaux",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "chocolatier",
+  "ville": "Bordeaux",
+  "valeur": "",
+  "accroches": [
+   "Chocolatier à Bordeaux, la *fiche Google* mange vos soirées ?",
+   "Chocolatier à Bordeaux, qui publie sur votre *fiche Google ?*"
+  ],
+  "voix": [
+   "Les ballotins emballés, restent les photos et les avis.",
+   "Pro en ligne publie vos chocolats et répond aux avis.",
+   "Et en décembre, vos soirées restent à vous.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbu8fpl01enkb7zqplukt9x",
+   "facebook": "cmxbu8frk01epkb7zjioqfp7z",
+   "instagram": "cmxbu8ft801erkb7zsh3l74fv",
+   "x": "cmxbu8fuv01etkb7zmmcomimf",
+   "youtube": "cmxbu8fw501evkb7z075zcx3q"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "supp-vitrier-swipe-tours",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "vitrier",
+  "ville": "Tours",
+  "valeur": "",
+  "accroches": [
+   "Vitrier à Tours, votre fiche Google donne envie de vous appeler ?",
+   "Vitrier à Tours, on voit vos vitrages posés sur votre fiche Google ?"
+  ],
+  "voix": [
+   "Sans photo de chantier, on garde le voisin.",
+   "Pro en ligne publie vos vitrages chaque lundi.",
+   "Et votre fiche Google réveillée, on la garde.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbu8wq101exkb7zkqo435b8",
+   "facebook": "cmxbu8wrb01ezkb7zhi4d57oo",
+   "instagram": "cmxbu8wt801f1kb7zazfd2gja",
+   "x": "cmxbu8wv001f3kb7z8m10a8qe",
+   "youtube": "cmxbu8wwv01f5kb7zuozqndxm"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-08",
+  "slug": "supp-boucher-cinetique-quimper",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "boucher",
+  "ville": "Quimper",
+  "valeur": "L'étal d'en face",
+  "accroches": [
+   "Boucher à Quimper, sa *fiche Google* montre ses chapons.",
+   "Boucher à Quimper, votre *fiche Google* montre vos chapons ?"
+  ],
+  "voix": [
+   "Chez lui, les chapons de Noël sont en photo.",
+   "Pro en ligne publie votre étal chaque lundi.",
+   "Et la commande de Noël, c'est chez vous.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbu9dov01f7kb7z6bouyxrk",
+   "facebook": "cmxbu9dq201f9kb7z15ziibtk",
+   "instagram": "cmxbu9dri01fbkb7zoxmmmp8k",
+   "x": "cmxbu9dtb01fdkb7zdylvzq5r",
+   "youtube": "cmxbu9dv901ffkb7znd2ukwnk"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "supp-carreleur-cinetique-nantes",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "carreleur",
+  "ville": "Nantes",
+  "valeur": "22h40",
+  "accroches": [
+   "Carreleur à Nantes, vous ouvrez la *fiche Google* si tard ?",
+   "Carreleur à Nantes, la *fiche Google* prend vos soirées ?"
+  ],
+  "voix": [
+   "Les joints faits, restent les photos à trier.",
+   "Pro en ligne publie vos sols et répond aux avis.",
+   "Et le soir, vous rangez enfin la truelle.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbu9vxl01fhkb7z8p61akcz",
+   "facebook": "cmxbu9vyr01fjkb7zgcbnzpli",
+   "instagram": "cmxbu9w0q01flkb7zcj8mikth",
+   "x": "cmxbu9w2o01fnkb7zxzosbnwc",
+   "youtube": "cmxbu9w4h01fpkb7z4ypdwhwd"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "supp-traiteur-duel-rennes",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "traiteur",
+  "ville": "Rennes",
+  "valeur": "",
+  "accroches": [
+   "Traiteur à Rennes, l'autre *fiche Google* montre ses buffets.",
+   "Traiteur à Rennes, votre *fiche Google* montre vos plateaux ?"
+  ],
+  "voix": [
+   "À côté, les buffets de fêtes sont en photo.",
+   "Pro en ligne publie vos plateaux chaque lundi.",
+   "Et pour le réveillon, on commande chez vous.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbuaejo01frkb7z5gcxndhh",
+   "facebook": "cmxbuaekv01ftkb7z811xs4iq",
+   "instagram": "cmxbuaen301fvkb7zijzf9cu9",
+   "x": "cmxbuaeou01fxkb7zrbr2zbfy",
+   "youtube": "cmxbuaeqf01fzkb7zxvoio21u"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "supp-charpentier-swipe-montpellier",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "charpentier",
+  "ville": "Montpellier",
+  "valeur": "",
+  "accroches": [
+   "Charpentier à Montpellier, on passe votre fiche Google sans appeler ?",
+   "Charpentier à Montpellier, votre fiche Google montre vos charpentes ?"
+  ],
+  "voix": [
+   "Une fiche Google sans chantier, on la fait défiler.",
+   "Pro en ligne publie vos charpentes chaque lundi.",
+   "Et c'est vous que le client appelle.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbuaw6r01g1kb7zlzoh9ciu",
+   "facebook": "cmxbuaw7p01g3kb7zo8c64wxs",
+   "instagram": "cmxbuawao01g5kb7zct8al0xq",
+   "x": "cmxbuawc701g7kb7zb7kxcj87",
+   "youtube": "cmxbuawdf01g9kb7zjy42ru1y"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "supp-opticien-classement-caen",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "opticien",
+  "ville": "Caen",
+  "valeur": "",
+  "accroches": [
+   "Vous êtes là, sur *Google ?*",
+   "Et vous, sur *Google ?*"
+  ],
+  "voix": [
+   "Pour des lunettes, on va souvent chez les premiers.",
+   "Pro en ligne fait vivre votre fiche Google.",
+   "Et vos montures en photo donnent envie d'entrer.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 15.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbube6001gbkb7z1nbsm1l6",
+   "facebook": "cmxbube7f01gdkb7zfpixqr8o",
+   "instagram": "cmxbube9e01gfkb7zm9ekreka",
+   "x": "cmxbubeaw01ghkb7zghfhivme",
+   "youtube": "cmxbubeck01gjkb7z2o3wkbnj"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "supp-demenageur-swipe-angers",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "déménageur",
+  "ville": "Angers",
+  "valeur": "",
+  "accroches": [
+   "Déménageur à Angers, votre fiche Google vous attend après la journée ?",
+   "Déménageur à Angers, qui répond le soir aux avis de votre fiche Google ?"
+  ],
+  "voix": [
+   "Le camion vidé, les avis s'empilent encore.",
+   "Pro en ligne publie vos déménagements, répond aux avis.",
+   "Et ce soir, vous posez enfin les cartons.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 17.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbubx0z01glkb7zsnb8s8rx",
+   "facebook": "cmxbubx2701gnkb7z5jk12scc",
+   "instagram": "cmxbubx3x01gpkb7z0dpkjxe9",
+   "x": "cmxbubx5u01grkb7zdbku4u85",
+   "youtube": "cmxbubx7g01gtkb7zwd8m6sia"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "supp-fleuriste-cinetique-brest",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "fleuriste",
+  "ville": "Brest",
+  "valeur": "La vitrine voisine",
+  "accroches": [
+   "Fleuriste à Brest, sa *fiche Google* montre ses couronnes.",
+   "Fleuriste à Brest, vos bouquets de fêtes sont sur *Google ?*"
+  ],
+  "voix": [
+   "En face, les couronnes de Noël sont en photo.",
+   "Pro en ligne publie vos bouquets chaque lundi.",
+   "Et pour les fêtes, c'est chez vous qu'on entre.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbucf8n01gvkb7zh8kkmrgu",
+   "facebook": "cmxbucf9m01gxkb7zmm703au7",
+   "instagram": "cmxbucfaz01gzkb7zs3dvs6dk",
+   "x": "cmxbucfcf01h1kb7zp53v7dxh",
+   "youtube": "cmxbucfen01h3kb7z5byyal6r"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "supp-electricien-cinetique-lille",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "électricien",
+  "ville": "Lille",
+  "valeur": "23h05",
+  "accroches": [
+   "Électricien à Lille, la *fiche Google* vous garde si tard ?",
+   "Électricien à Lille, vos soirées filent sur *Google ?*"
+  ],
+  "voix": [
+   "Le tableau posé, restent les photos et les avis.",
+   "Pro en ligne publie vos chantiers, répond aux avis.",
+   "Et le soir, vous coupez enfin le courant.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbucy3b01h5kb7zt3lmz60y",
+   "facebook": "cmxbucy4l01h7kb7zrcxgu1oe",
+   "instagram": "cmxbucy6701h9kb7zng71z6vz",
+   "x": "cmxbucy7o01hbkb7zwvqsy2dk",
+   "youtube": "cmxbucy9q01hdkb7zwesqtz1d"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "supp-toiletteur-swipe-lyon",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "toiletteur",
+  "ville": "Lyon",
+  "valeur": "",
+  "accroches": [
+   "Toiletteur à Lyon, le client garde la fiche Google voisine ?",
+   "Toiletteur à Lyon, votre fiche Google répond à chaque avis ?"
+  ],
+  "voix": [
+   "À côté, chaque avis reçoit une réponse aimable.",
+   "Pro en ligne publie vos toilettages, répond aux avis.",
+   "Et à note égale, on vous confie son chien.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbudh7n01hfkb7zxm3bmfnq",
+   "facebook": "cmxbudh9g01hhkb7zxgmm85jq",
+   "instagram": "cmxbudhb301hjkb7z4ekgi3dx",
+   "x": "cmxbudhcw01hlkb7znqprl9ze",
+   "youtube": "cmxbudhf201hnkb7z38wbzxbo"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "supp-menuisier-swipe-lorient",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "menuisier",
+  "ville": "Lorient",
+  "valeur": "",
+  "accroches": [
+   "Menuisier à Lorient, on fait défiler votre fiche Google sans appeler ?",
+   "Menuisier à Lorient, votre fiche Google montre vos fenêtres posées ?"
+  ],
+  "voix": [
+   "Sans photo de pose, le client passe au suivant.",
+   "Pro en ligne publie vos fenêtres et vos portes.",
+   "Et avant l'hiver, c'est vous qu'on appelle.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbudzqp01hpkb7zx06xj5q4",
+   "facebook": "cmxbudzry01hrkb7zn72wwe0k",
+   "instagram": "cmxbudzte01htkb7zl5mmr8fp",
+   "x": "cmxbudzul01hvkb7z4g4b4c8g",
+   "youtube": "cmxbudzw401hxkb7zp8wgo6pk"
+  },
+  "serie": "supp"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "supp-estheticienne-classement-toulouse",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "esthéticienne",
+  "ville": "Toulouse",
+  "valeur": "",
+  "accroches": [
+   "Où êtes-vous sur *Google ?*",
+   "Vous y êtes, sur *Google ?*"
+  ],
+  "voix": [
+   "Avant de réserver, on regarde les premières fiches Google.",
+   "Pro en ligne publie vos soins chaque lundi.",
+   "Et vos soins en photo rassurent avant de réserver.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true,
+  "canaux": {
+   "tiktok": "cmxbuej9601hzkb7zwstl6070",
+   "facebook": "cmxbuejag01i1kb7zha7bfllr",
+   "instagram": "cmxbuejbq01i3kb7z8towxuxq",
+   "x": "cmxbuejda01i5kb7zw9v1py79",
+   "youtube": "cmxbuejes01i7kb7z9cx5pd92"
+  },
+  "serie": "supp"
  }
 ]
