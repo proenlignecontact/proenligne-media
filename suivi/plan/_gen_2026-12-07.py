@@ -344,6 +344,9 @@ T(M, '13:00', 'premier_commentaire', "Une précision utile. Avant de photographi
 # ───────── Corrections après la relecture, passe 2 ─────────
 P2 = json.load(open(os.path.join(ICI, '_props_2026-12-07_p2.json'), encoding='utf-8'))
 T(S, '19:00', 'premier_commentaire', P2['ed65993'])
+# Longueurs et mot mis en avant imposés par outils/visuel.py (relus à nouveau)
+T(M, '13:00', 'visuel.slides.1.titre', "Après, elle publie chaque jeudi")
+T(V, '13:00', 'visuel.mot', "annonce ses bûches")
 #CORR
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))

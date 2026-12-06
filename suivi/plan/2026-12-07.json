@@ -125,7 +125,7 @@
      {
       "type": "point",
       "numero": "2",
-      "titre": "Après, elle montre un chantier chaque jeudi",
+      "titre": "Après, elle publie chaque jeudi",
       "texte": "Chaque jeudi, deux phrases et une photo montrent un tableau refait, des prises posées ou une borne installée."
      },
      {
@@ -389,7 +389,7 @@
     "gabarit": "avant-apres",
     "surtitre": "Démonstration sur la fiche Google d'une boulangerie",
     "titre": "Cette boulangerie annonce ses bûches sur sa fiche Google",
-    "mot": "annonce les bûches",
+    "mot": "annonce ses bûches",
     "carte": {
      "enseigne": "Boulangerie Petit",
      "metier": "Boulangerie",
