@@ -368,6 +368,51 @@
       "erreur": "state ERROR, champ error vide",
       "prevu": "2026-12-05T18:45:00Z",
       "reprogramme": "2026-12-06T09:30:00Z"
+    },
+    {
+      "date": "2026-12-07",
+      "ancien_id": "cmx1uegoz019rkb7z8zzqc5mx",
+      "nouvel_id": "cmxcy3s1901ibkb7zpn8na49s",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-06T09:00:00Z",
+      "reprogramme": "2026-12-07T09:30:00Z"
+    },
+    {
+      "date": "2026-12-07",
+      "ancien_id": "cmx1mtx7w0161kb7zo5au9cjs",
+      "nouvel_id": "cmxcy3s3d01idkb7z6hf26vd5",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-06T12:15:00Z",
+      "reprogramme": "2026-12-07T09:30:00Z"
+    },
+    {
+      "date": "2026-12-07",
+      "ancien_id": "cmx1uf0bm01a1kb7zq6f8bxde",
+      "nouvel_id": "cmxcy3s5301ifkb7znnrenbdn",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-06T15:30:00Z",
+      "reprogramme": "2026-12-07T09:30:00Z"
+    },
+    {
+      "date": "2026-12-07",
+      "ancien_id": "cmx1mtxat0165kb7zh3dfxfzs",
+      "nouvel_id": "cmxcy3s6j01ihkb7zexw2rlhh",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-06T18:00:00Z",
+      "reprogramme": "2026-12-07T09:30:00Z"
+    },
+    {
+      "date": "2026-12-07",
+      "ancien_id": "cmxa3k0in01bpkb7ztlvgyfsd",
+      "nouvel_id": "cmxcy3s7s01ijkb7zkx0a43tj",
+      "canal": "tiktok",
+      "erreur": "TikTok limits pending posts to 5 within any 24-hour period. Please check your TikTok inbox in the TikTok mobile app and try again after 24 hours.",
+      "prevu": "2026-12-06T11:30:00Z",
+      "reprogramme": "2026-12-07T09:30:00Z"
     }
   ],
   "echecs": [
@@ -601,6 +646,38 @@
       "publie_prevu": "2026-12-05T09:30:00Z",
       "erreur": "state ERROR, champ error vide",
       "note": "Déjà recréé (fromager Bordeaux (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-07",
+      "postiz_id": "cmxbinqce01bvkb7ztuh5y651",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-06T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (offre trois gestes), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-07",
+      "postiz_id": "cmxbinqe601bxkb7zi9nw3fof",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-06T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (barbier Quimper (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-07",
+      "postiz_id": "cmxbinqgk01bzkb7z1d7ao4tm",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-06T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (menuisier Angers (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-07",
+      "postiz_id": "cmxbinqjw01c3kb7zgl86xq25",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-06T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (garagiste Tours), échoue encore : non recréé."
     }
   ]
 }
