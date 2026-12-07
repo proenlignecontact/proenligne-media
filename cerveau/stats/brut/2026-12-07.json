@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-07T07:26:14.817Z",
+    "generatedAt": "2026-12-07T17:12:37.118Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 130,
+                        "latest": 2,
+                        "sum": 132,
                         "percentageChange": 5
                     },
                     {
@@ -3351,8 +3351,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 30,
-                        "sum": 30,
+                        "latest": 31,
+                        "sum": 31,
                         "percentageChange": 0
                     },
                     {
@@ -11147,6 +11147,19 @@
             }
         },
         {
+            "id": "cmxbu7w5e01edkb7zfigmmg3b",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-07T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716487878628395011",
+            "content": "Ramoneur \u00e0 Vannes, au premier froid, on passe votre fiche Google sans appeler ?\nLe client cherche vite. Il appelle celui dont il voit des ramonages r\u00e9cents.\n\n#FicheGoogle #Ramoneur #Vannes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
             "id": "cmx1mpomp0147kb7zlyfvdm3w",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -11282,6 +11295,19 @@
             }
         },
         {
+            "id": "cmxbu7wah01ejkb7zmy44gbtq",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-07T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2129867443052958093",
+            "content": "Ramoneur \u00e0 Vannes, au premier froid, on passe votre fiche Google sans appeler ? Le client appelle celui dont il voit des ramonages r\u00e9cents. Proenligne publie vos chantiers chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Ramoneur",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmx1mqh45014pkb7zxip5xcyx",
             "platform": "facebook",
             "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
@@ -11404,6 +11430,19 @@
             }
         },
         {
+            "id": "cmxbu8fpl01enkb7zqplukt9x",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-07T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716582694066407446",
+            "content": "Chocolatier \u00e0 Bordeaux, la fiche Google mange vos soir\u00e9es ?\nLes ballotins sont emball\u00e9s, et il reste les photos \u00e0 publier et les avis \u00e0 lire. En d\u00e9cembre, la soir\u00e9e y passe.\n\n#FicheGoogle #Chocolatier #Bordeaux\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
             "id": "cmx1mrz9a015bkb7zju24p02v",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -11468,6 +11507,19 @@
             }
         },
         {
+            "id": "cmxbu8fuv01etkb7zmmcomimf",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-07T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2129961815522066700",
+            "content": "Chocolatier \u00e0 Bordeaux, la fiche Google mange vos soir\u00e9es ? En d\u00e9cembre, les photos et les avis s'ajoutent apr\u00e8s la fermeture. Proenligne publie vos chocolats et r\u00e9pond aux avis. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Chocolatier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmx1mslgl015hkb7zuh3y8hck",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -11525,8 +11577,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 55,
-                        "sum": 55,
+                        "latest": 56,
+                        "sum": 56,
                         "percentageChange": 0
                     },
                     {
@@ -13418,6 +13470,159 @@
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxcy3s7s01ijkb7zkx0a43tj",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-07T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716491702097332246",
+            "content": "Coiffeuse \u00e0 Angers, et si votre fiche Google ne vous prenait plus vos soir\u00e9es ?\nLe salon ferm\u00e9, il reste les avis \u00e0 remercier, la photo du jour, les horaires des f\u00eates. Proenligne s'en charge, et vous rentrez.\n\n#FicheGoogle #Coiffeuse #Angers\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbu7wcb01elkb7z81v3h9wf",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-07T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=tmDgKuOaEv4",
+            "content": "Ramoneur \u00e0 Vannes, au premier froid, on passe votre fiche Google sans vous appeler ?\n\nAvant d'appeler un ramoneur, le client ouvre sa fiche Google sur Google Maps et regarde les photos, les avis et le t\u00e9l\u00e9phone. Il choisit en quelques secondes.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\n\u00c0 quel moment de l'ann\u00e9e vos clients pensent-ils au ramonage ?\n\n#FicheGoogle #Ramoneur #Vannes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu7w7e01efkb7z5d9on0kh",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-07T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1857351631951504",
+            "content": "Ramoneur \u00e0 Vannes, au premier feu de l'hiver, le client fait d\u00e9filer les fiches Google.\n\nVotre fiche Google, c'est l'encadr\u00e9 que Google affiche quand on cherche \u00ab ramoneur \u00bb pr\u00e8s de chez soi, avec vos photos, vos avis et votre t\u00e9l\u00e9phone. Avant d'appeler, le client y jette un \u0153il.\n\nUn conduit ramon\u00e9, un certificat remis, un po\u00eale v\u00e9rifi\u00e9. Une photo r\u00e9cente lui montre une entreprise qui travaille cette saison, et il d\u00e9croche.\n\nVotre dernier ramonage est-il en photo sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Ramoneur #Vannes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu8fw501evkb7z075zcx3q",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-07T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=LOc2Kyi4_X4",
+            "content": "Chocolatier \u00e0 Bordeaux, votre fiche Google vous attend encore ce soir ?\n\nVotre fiche Google, c'est ce que voient vos clients quand ils cherchent un chocolatier sur Google Maps, avec vos photos, vos avis et vos horaires. En d\u00e9cembre, elle compte autant que la vitrine.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis. Vos soir\u00e9es de d\u00e9cembre restent \u00e0 vous.\n\nQuelle cr\u00e9ation de No\u00ebl montreriez-vous en premier ?\n\n#FicheGoogle #Chocolatier #Bordeaux #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu8frk01epkb7zjioqfp7z",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-07T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1198228952865228",
+            "content": "Chocolatier \u00e0 Bordeaux, en d\u00e9cembre, la fiche Google prend vos soir\u00e9es.\n\nQuand on tape \u00ab chocolatier pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie, et en p\u00e9riode de f\u00eates, on la regarde avant de passer commander.\n\nLa garder vivante demande des photos et des r\u00e9ponses aux avis. Souvent, \u00e7a se fait le soir, une fois l'atelier rang\u00e9.\n\nQui s'occupe de votre fiche Google pendant les f\u00eates ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Chocolatier #Bordeaux #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
             }
         }
     ]
