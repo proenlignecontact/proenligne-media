@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-08T07:25:15.093Z",
+    "generatedAt": "2026-12-08T16:52:08.588Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 133,
+                        "latest": 2,
+                        "sum": 135,
                         "percentageChange": 5
                     },
                     {
@@ -6704,6 +6704,19 @@
             }
         },
         {
+            "id": "cmxbu9dtb01fdkb7zdylvzq5r",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-08T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2130327973551112478",
+            "content": "Boucher \u00e0 Quimper, en face, la fiche Google montre ses chapons. Et la v\u00f4tre ? Pour No\u00ebl, le client commande chez celui qui montre son \u00e9tal. Proenligne publie vos photos chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Boucher",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmwhmbni400q9kb7z7ikdjg5p",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -11603,6 +11616,38 @@
             }
         },
         {
+            "id": "cmxbu8wrb01ezkb7zhi4d57oo",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-08T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/29315183961495179",
+            "content": "Vitrier \u00e0 Tours, quand le client compare les fiches Google, il regarde d'abord les photos.\n\nSur Google Maps, chaque vitrier a sa fiche Google, avec la note, les photos et le bouton Appeler. C'est elle qu'on regarde avant de vous appeler.\n\nUn vitrage isolant remplac\u00e9, une vitrine de commerce pos\u00e9e, une porte vitr\u00e9e ajust\u00e9e. Ces photos montrent votre travail mieux qu'une longue description.\n\nDe quand date la derni\u00e8re photo de chantier sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Vitrier #Tours #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
             "id": "cmx1ikll60141kb7z7n773vyg",
             "platform": "instagram",
             "integrationId": "cmvs9xsx80003mq8gnh6baz7n",
@@ -11694,6 +11739,19 @@
             "state": "PUBLISHED",
             "url": "https://twitter.com/Proenligne/status/2127330730627752240",
             "content": "Peintre \u00e0 Rennes, sa fiche Google montre ses chantiers. Et la v\u00f4tre ? \u00c0 note \u00e9gale, le client appelle celui dont il voit les pi\u00e8ces repeintes. Proenligne publie vos chantiers chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Peintre",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbu8wv001f3kb7z8m10a8qe",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-08T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2130226052320346475",
+            "content": "Vitrier \u00e0 Tours, votre fiche Google donne envie de vous appeler ? Sans photo de chantier, le client garde le voisin. Proenligne publie vos vitrages chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Vitrier",
             "stats": {
                 "available": false,
                 "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
@@ -13703,6 +13761,166 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716634853584193558",
             "content": "Paysagiste \u00e0 Brest, pendant que vous taillez une haie, un client cherche un paysagiste sur Google. Il voit votre fiche Google ?\nLa fiche Google, c'est l'encadr\u00e9 avec la note, les photos et le bouton Appeler. Le client ne fait pas d\u00e9filer toute la liste, il appelle souvent l'une des premi\u00e8res fiches Google.\n\n#FicheGoogle #Paysagiste #Brest\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbu8wwv01f5kb7zuozqndxm",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-08T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=niD0SH21jlI",
+            "content": "Vitrier \u00e0 Tours, votre fiche Google donne-t-elle envie de vous appeler ?\n\nCherchez \u00ab vitrier \u00bb dans votre ville. Les encadr\u00e9s avec une note et des photos sont des fiches Google. Le client garde celle qui montre des chantiers r\u00e9cents.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel type de vitrage posez-vous le plus en ce moment ?\n\n#FicheGoogle #Vitrier #Tours #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu8wq101exkb7zkqo435b8",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-08T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716854970636781590",
+            "content": "Vitrier \u00e0 Tours, votre fiche Google donne envie de vous appeler ?\nLe client fait d\u00e9filer les fiches Google. Sans photo de chantier, il garde le voisin.\n\n#FicheGoogle #Vitrier #Tours\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmmuo701cjkb7zb82o5a0b",
+            "platform": "linkedin-page",
+            "integrationId": "cmvxyqbk4001vkb7zbrwvu9pt",
+            "publishDate": "2026-12-08T12:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536048363260022784",
+            "content": "Une fiche Google qui ne publie rien donne l'impression d'une entreprise \u00e0 l'arr\u00eat.\nC'est pourtant le cas de beaucoup d'artisans tr\u00e8s occup\u00e9s.\n\nLa fiche Google, c'est l'encadr\u00e9 que Google montre quand un prospect cherche votre m\u00e9tier dans votre ville. On y trouve la note, les avis, les photos, les horaires et des publications, comme de petites actualit\u00e9s.\n\nUn exemple fictif. Avant, la fiche Google d'\u00c9lectricit\u00e9 Martin affichait un num\u00e9ro et une adresse, sans aucune publication r\u00e9cente.\n\nApr\u00e8s, chaque jeudi, une publication courte pr\u00e9sente un chantier de la semaine, avec une photo. Ce peut \u00eatre un tableau remis aux normes, une borne de recharge pos\u00e9e ou une r\u00e9novation termin\u00e9e.\n\nUn prospect qui compare deux \u00e9lectriciens voit tout de suite lequel travaille en ce moment.\n\nC'est ce que fait Proenligne chaque semaine, avec une photo le lundi, une publication le jeudi et une r\u00e9ponse \u00e0 chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Electricien #Artisanat",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu9dv901ffkb7znd2ukwnk",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-08T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=zLF8sVWFRfQ",
+            "content": "Boucher \u00e0 Quimper, en face, la fiche Google montre d\u00e9j\u00e0 ses chapons de No\u00ebl.\n\nLa fiche Google, c'est ce qui s'affiche quand on cherche \u00ab boucherie \u00bb sur Google ou Google Maps, avec les photos, les avis et les horaires. Pour les f\u00eates, le client compare avant de commander.\n\nProenligne publie une photo de votre \u00e9tal le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\n\u00c0 partir de quand prenez-vous les commandes de No\u00ebl ?\n\n#FicheGoogle #Boucher #Quimper #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu9dq201f9kb7z15ziibtk",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-08T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1153838590783006",
+            "content": "Boucher \u00e0 Quimper, en face, la fiche Google montre ses chapons. Et la v\u00f4tre ?\n\nVotre fiche Google, c'est la vitrine que Google montre \u00e0 votre place, avec vos photos, vos avis, vos horaires et votre t\u00e9l\u00e9phone. En d\u00e9cembre, beaucoup de clients la consultent avant de commander.\n\nUn \u00e9tal garni, une volaille fermi\u00e8re, une terrine maison. Une photo par semaine suffit \u00e0 montrer une boucherie qui vit.\n\nQuel produit de f\u00eates mettriez-vous en photo cette semaine ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Boucher #Quimper #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu9dov01f7kb7z6bouyxrk",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-08T15:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716959525303257090",
+            "content": "Boucher \u00e0 Quimper, en face, la fiche Google montre ses chapons.\nEt la v\u00f4tre ? Pour les f\u00eates, le client regarde les photos avant de passer commander.\n\n#FicheGoogle #Boucher #Quimper\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
