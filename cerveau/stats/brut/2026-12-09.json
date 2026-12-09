@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-09T07:24:53.417Z",
+    "generatedAt": "2026-12-09T19:06:10.056Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 136,
+                        "latest": 3,
+                        "sum": 139,
                         "percentageChange": 5
                     },
                     {
@@ -2629,39 +2629,8 @@
             "url": "https://www.facebook.com/122101312257531668/posts/122102299497531668",
             "content": "Pendant que vous \u00eates sur un chantier, votre fiche Google affiche peut-\u00eatre encore vos horaires de vacances.\n\nVotre fiche Google, c'est ce que Google montre quand quelqu'un cherche \u00ab \u00e9lectricien \u00bb pr\u00e8s de chez lui, avec votre note, vos photos, vos horaires et votre num\u00e9ro.\n\nUn client en panne regarde souvent d'abord si vous \u00eates ouvert. S'il lit \u00ab Ferm\u00e9 \u00bb, il ne prend pas le risque d'appeler. Il passe \u00e0 l'\u00e9lectricien suivant.\n\nSi vous avez modifi\u00e9 vos horaires habituels pour les vacances, ils restent affich\u00e9s tant que vous ne les remettez pas. Apr\u00e8s la Toussaint, c'est le bon moment pour v\u00e9rifier.\nOuvrez votre fiche Google depuis votre t\u00e9l\u00e9phone.\nV\u00e9rifiez la ligne des horaires, jour par jour.\nAjoutez d\u00e8s maintenant les jours f\u00e9ri\u00e9s de fin d'ann\u00e9e en horaires exceptionnels.\n\nVos horaires affich\u00e9s sont-ils justes aujourd'hui ?\n\n#FicheGoogle #Electricien #ReferencementLocal #GoogleBusinessProfile",
             "stats": {
-                "available": true,
-                "metrics": [
-                    {
-                        "metric": "Impressions",
-                        "latest": 0,
-                        "sum": 0,
-                        "percentageChange": 0
-                    },
-                    {
-                        "metric": "Reactions",
-                        "latest": 0,
-                        "sum": 0,
-                        "percentageChange": 0
-                    },
-                    {
-                        "metric": "Clicks",
-                        "latest": 0,
-                        "sum": 0,
-                        "percentageChange": 0
-                    },
-                    {
-                        "metric": "Clicks by Type",
-                        "latest": 0,
-                        "sum": 0,
-                        "percentageChange": 0
-                    },
-                    {
-                        "metric": "Impressions",
-                        "latest": 0,
-                        "sum": 0,
-                        "percentageChange": 0
-                    }
-                ]
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
             }
         },
         {
@@ -13326,6 +13295,19 @@
             }
         },
         {
+            "id": "cmxbuaejo01frkb7z5gcxndhh",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-09T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717322893637486614",
+            "content": "Traiteur \u00e0 Rennes, l'autre fiche Google montre ses buffets.\nChez le concurrent, on voit les plateaux de f\u00eates. Chez vous, le logo. Le client qui pr\u00e9pare son r\u00e9veillon a vite choisi.\n\n#FicheGoogle #Traiteur #Rennes\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
             "id": "cmx1msljt015lkb7zj40zqtu5",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -13358,6 +13340,38 @@
                         "metric": "Favorites",
                         "latest": 0,
                         "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbuaekv01ftkb7z811xs4iq",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-09T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1152519970700771",
+            "content": "Traiteur \u00e0 Rennes, l'autre fiche Google montre ses buffets, la v\u00f4tre montre votre logo.\n\nLa fiche Google, c'est ce que Google affiche quand on cherche un traiteur pr\u00e8s de chez soi, avec les photos, les avis et le t\u00e9l\u00e9phone. Pour un r\u00e9veillon, on la regarde avant de commander.\n\nAvant, une fiche Google avec un logo et une vieille photo. Apr\u00e8s, un plateau de f\u00eates en photo chaque lundi. La note est la m\u00eame, mais le client voit enfin ce qu'il va servir.\n\nVos plats de f\u00eates sont-ils en photo sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Traiteur #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
                         "percentageChange": 0
                     }
                 ]
@@ -13432,6 +13446,19 @@
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbuaeou01fxkb7zrbr2zbfy",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-09T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2130682818019623255",
+            "content": "Traiteur \u00e0 Rennes, l'autre fiche Google montre ses buffets. Et la v\u00f4tre ? \u00c0 note \u00e9gale, le client commande chez celui dont il voit les plats. Proenligne publie vos plateaux chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Traiteur",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
             }
         },
         {
@@ -14004,6 +14031,223 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7716986559857526786",
             "content": "Serrurier \u00e0 Lyon, un seul appel aujourd'hui ? Le client a peut-\u00eatre lu votre fiche Google avant de choisir.\nVotre fiche Google, c'est ce que Google montre quand on cherche \u00ab serrurier \u00bb, avec vos avis et vos r\u00e9ponses. En urgence, le client cherche un serrurier qui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbu9w2o01fnkb7zxzosbnwc",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-09T08:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2130584665400479859",
+            "content": "Carreleur \u00e0 Nantes, vous ouvrez la fiche Google si tard ? Photos \u00e0 trier, avis \u00e0 lire, la soir\u00e9e file. Proenligne publie vos sols et r\u00e9pond aux avis. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Carreleur",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbu9w4h01fpkb7z4ypdwhwd",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-09T08:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=U0tD5hzc1IA",
+            "content": "Carreleur \u00e0 Nantes, vous ouvrez encore votre fiche Google si tard le soir ?\n\nVotre fiche Google pr\u00e9sente votre entreprise sur Google et Google Maps, avec vos photos, vos avis et vos horaires. La garder vivante prend du temps, souvent pris sur vos soir\u00e9es.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis. Le soir, vous rangez la truelle.\n\nQuel chantier de carrelage vous rend le plus fier cette ann\u00e9e ?\n\n#FicheGoogle #Carreleur #Nantes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu9vyr01fjkb7zgcbnzpli",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-09T08:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1826134742851081",
+            "content": "Carreleur \u00e0 Nantes, la fiche Google vous prend vos soir\u00e9es ?\n\nAvant de confier sa salle de bains, le client ouvre votre fiche Google sur Google Maps. Il regarde les photos de sols et de fa\u00efence, et il lit les avis.\n\nPour qu'elle reste vivante, il faut des photos r\u00e9centes et des r\u00e9ponses aux avis. Et c'est souvent le soir, apr\u00e8s le chantier, qu'on s'y met.\n\nVous gardez un soir fixe pour votre fiche Google, ou vous y touchez un peu chaque jour ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Carreleur #Nantes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbu9vxl01fhkb7z8p61akcz",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-09T08:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717222307429484566",
+            "content": "Carreleur \u00e0 Nantes, vous ouvrez la fiche Google si tard ?\nLes joints sont faits, et il reste les photos \u00e0 trier et les avis \u00e0 lire. La soir\u00e9e file.\n\n#FicheGoogle #Carreleur #Nantes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbuaeqf01fzkb7zxvoio21u",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-09T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=rzZ_21aiftk",
+            "content": "Traiteur \u00e0 Rennes, l'autre fiche Google montre ses buffets. Et la v\u00f4tre ?\n\nSur Google Maps, chaque traiteur a sa fiche Google, avec la note, les photos et le bouton Appeler. Quand deux notes se valent, le client regarde les photos des plats.\n\nProenligne publie une photo de vos plateaux le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel plat vous commande-t-on le plus pour les f\u00eates ?\n\n#FicheGoogle #Traiteur #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmnfsm01czkb7zhwyl3c9s",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-09T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=aLbRJtZH0cg",
+            "content": "Garagiste \u00e0 Lille, m\u00eame note sur Google, mais quelle fiche Google le client garde-t-il ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos et le bouton Appeler. Quand deux notes se valent, le client regarde le reste, les photos r\u00e9centes et les r\u00e9ponses aux avis.\n\nProenligne montre votre atelier le lundi, publie une actualit\u00e9 le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQu'est-ce qui vous fait choisir un garage que vous ne connaissez pas ?\n\n#FicheGoogle #Garagiste #Lille",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmnfux01d1kb7zu65i5tkr",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-09T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1233518869174956",
+            "content": "\u00ab Celui-l\u00e0, au moins, on voit son atelier. \u00bb Garagiste \u00e0 Lille, \u00e0 note \u00e9gale, quelle fiche Google le client garde-t-il ?\n\nDeux garages sur Google Maps, la m\u00eame note. Sur la premi\u00e8re fiche Google, une vieille fa\u00e7ade et des avis sans r\u00e9ponse. Sur la seconde, l'atelier de la semaine et des r\u00e9ponses \u00e0 chaque avis.\n\nRien ne dit que le premier travaille moins bien. Mais c'est le second que le client appelle.\n\nVotre fiche Google montre-t-elle votre atelier tel qu'il est aujourd'hui ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Garagiste #Garage #Lille #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmnfoz01cvkb7zf393aege",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-09T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717365493413267478",
+            "content": "\u00ab Celui-l\u00e0, au moins, on voit son atelier. \u00bb Garagiste \u00e0 Lille, \u00e0 note \u00e9gale, quelle fiche Google le client garde-t-il ?\nDeux garages, la m\u00eame note. Il garde celui qui montre son travail.\n\n#FicheGoogle #Garagiste #Lille\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
