@@ -449,6 +449,42 @@
       "erreur": "state ERROR, champ error vide",
       "prevu": "2026-12-07T18:45:00Z",
       "reprogramme": "2026-12-08T09:30:00Z"
+    },
+    {
+      "date": "2026-12-09",
+      "ancien_id": "cmxbu8wt801f1kb7zazfd2gja",
+      "nouvel_id": "cmxft0om801j9kb7znw22urel",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-08T09:00:00Z",
+      "reprogramme": "2026-12-09T09:30:00Z"
+    },
+    {
+      "date": "2026-12-09",
+      "ancien_id": "cmxbu9dri01fbkb7zoxmmmp8k",
+      "nouvel_id": "cmxft0ont01jbkb7z5a8cvqj9",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-08T15:45:00Z",
+      "reprogramme": "2026-12-09T09:30:00Z"
+    },
+    {
+      "date": "2026-12-09",
+      "ancien_id": "cmxbmmurl01cnkb7z696bc41w",
+      "nouvel_id": "cmxft0opo01jdkb7zua5a069l",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-08T17:30:00Z",
+      "reprogramme": "2026-12-09T09:30:00Z"
+    },
+    {
+      "date": "2026-12-09",
+      "ancien_id": "cmxbmmumw01chkb7zwiduzrkk",
+      "nouvel_id": "cmxft0or001jfkb7zz17ybfao",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-08T12:45:00Z",
+      "reprogramme": "2026-12-09T09:30:00Z"
     }
   ],
   "echecs": [
@@ -746,6 +782,38 @@
       "publie_prevu": "2026-12-07T09:30:00Z",
       "erreur": "state ERROR, champ error vide",
       "note": "Déjà recréé (esthéticienne Rennes), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-09",
+      "postiz_id": "cmxedjnma01ivkb7zvnu5peso",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-08T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (ramoneur Vannes (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-09",
+      "postiz_id": "cmxedjnoj01ixkb7zppsmlbfc",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-08T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (plombier gelées (carrousel)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-09",
+      "postiz_id": "cmxedjnqy01izkb7z2qpt7i05",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-08T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (chocolatier Bordeaux (vidéo supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-09",
+      "postiz_id": "cmxedjnuf01j1kb7zn7xdnppd",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-08T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (paysagiste Brest (vidéo 19:00)), échoue encore : non recréé."
     }
   ]
 }
