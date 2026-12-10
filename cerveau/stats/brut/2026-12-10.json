@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-10T07:24:45.646Z",
+    "generatedAt": "2026-12-10T20:59:55.674Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 139,
+                        "latest": 3,
+                        "sum": 142,
                         "percentageChange": 5
                     },
                     {
@@ -897,8 +897,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 110,
-                        "sum": 110,
+                        "latest": 111,
+                        "sum": 111,
                         "percentageChange": 0
                     },
                     {
@@ -11687,6 +11687,44 @@
             }
         },
         {
+            "id": "cmxbubeck01gjkb7z2o3wkbnj",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-10T15:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=wnI6HDLDh2I",
+            "content": "Opticien \u00e0 Caen, on voit votre boutique sur votre fiche Google ?\n\nAvant de choisir un opticien, beaucoup de clients ouvrent les fiches Google sur Google Maps, avec les photos, les avis et l'itin\u00e9raire. Des montures en photo donnent envie d'entrer.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelles montures vos clients demandent-ils le plus en ce moment ?\n\n#FicheGoogle #Opticien #Caen #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
             "id": "cmx1u89jc016dkb7zfvw68web",
             "platform": "facebook",
             "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
@@ -13493,6 +13531,19 @@
             }
         },
         {
+            "id": "cmxbuaw6r01g1kb7zlzoh9ciu",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-10T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717605110544648214",
+            "content": "Charpentier \u00e0 Montpellier, on passe votre fiche Google sans appeler ?\nUne fiche Google sans chantier, le client la fait d\u00e9filer. Celle qui montre une charpente pos\u00e9e, il l'appelle.\n\n#FicheGoogle #Charpentier #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
             "id": "cmx1uf09a019xkb7zmu9dq59h",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -14279,6 +14330,269 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717365493413267478",
             "content": "\u00ab Celui-l\u00e0, au moins, on voit son atelier. \u00bb Garagiste \u00e0 Lille, \u00e0 note \u00e9gale, quelle fiche Google le client garde-t-il ?\nDeux garages, la m\u00eame note. Il garde celui qui montre son travail.\n\n#FicheGoogle #Garagiste #Lille\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbuawdf01g9kb7zjy42ru1y",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-10T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=B-pGJpirPkc",
+            "content": "Charpentier \u00e0 Montpellier, on passe votre fiche Google sans vous appeler ?\n\nQuand on cherche \u00ab charpentier \u00bb sur Google, ce sont des fiches Google qui s'affichent, avec photos, avis et t\u00e9l\u00e9phone. Le client appelle celui dont il voit le travail.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel chantier vous a demand\u00e9 le plus de travail cette ann\u00e9e ?\n\n#FicheGoogle #Charpentier #Montpellier #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 2,
+                        "sum": 2,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbuaw7p01g3kb7zo8c64wxs",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-10T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2262753124651879",
+            "content": "Charpentier \u00e0 Montpellier, une fiche Google sans chantier, le client la fait d\u00e9filer.\n\nLa fiche Google, c'est la carte de visite que Google montre \u00e0 votre place, avec vos photos, vos avis, vos horaires et votre t\u00e9l\u00e9phone. Pour un gros projet, le client la regarde longtemps.\n\nUne ossature bois, une pergola, une charpente traditionnelle. Chaque photo de chantier lui montre votre savoir-faire avant m\u00eame de vous parler.\n\nCombien de vos charpentes voit-on sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Charpentier #Montpellier #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbuawc701g7kb7zb7kxcj87",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-10T09:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2130958380835443002",
+            "content": "Charpentier \u00e0 Montpellier, on passe votre fiche Google sans appeler ? Sans chantier en photo, le client fait d\u00e9filer. Proenligne publie vos charpentes chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Charpentier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmo9o501d3kb7zdc5ceuhy",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-10T11:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717636003258992662",
+            "content": "Serrurier \u00e0 Lyon, vos r\u00e9ponses aux avis donnent-elles confiance sur votre fiche Google ?\nAvant d'appeler, le client ouvre les fiches Google des serruriers sur Google Maps. Il lit les avis et vos r\u00e9ponses, puis il appelle celui qui lui inspire confiance.\n\n#FicheGoogle #Serrurier #Lyon\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmo9r101d7kb7z3u8oosgv",
+            "platform": "linkedin-page",
+            "integrationId": "cmvxyqbk4001vkb7zbrwvu9pt",
+            "publishDate": "2026-12-10T11:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536758039786430466",
+            "content": "Un avis n\u00e9gatif sur la fiche Google d'une auto-\u00e9cole n'est pas forc\u00e9ment une mauvaise nouvelle.\nLa r\u00e9ponse que vous y laissez compte souvent davantage que l'avis lui-m\u00eame.\n\nLa fiche Google, c'est ce que Google affiche quand une famille cherche \u00ab auto-\u00e9cole \u00bb dans sa ville, avec la note, les avis, les horaires et le t\u00e9l\u00e9phone. Les parents y lisent les avis, et les r\u00e9ponses de l'\u00e9cole.\n\nUn \u00e9l\u00e8ve recal\u00e9 \u00e0 l'examen laisse parfois un avis amer. Trois r\u00e8gles pour y r\u00e9pondre.\n\nRemercier l'\u00e9l\u00e8ve d'avoir pris le temps d'\u00e9crire.\nExpliquer sans se justifier ni accuser.\nProposer d'en parler de vive voix.\n\nPour un parent qui h\u00e9site, une r\u00e9ponse calme montre une \u00e9quipe qui suit ses \u00e9l\u00e8ves, m\u00eame quand tout ne se passe pas bien.\n\nProenligne r\u00e9pond \u00e0 chaque avis, et vous soumet toujours les r\u00e9ponses aux avis n\u00e9gatifs avant publication. Essayez Proenligne gratuitement, 30 jours offerts, sans engagement.\n\nComment r\u00e9pondez-vous aujourd'hui \u00e0 un avis d'\u00e9l\u00e8ve d\u00e9\u00e7u ?\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #AutoEcole #TPE",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbube7f01gdkb7zfpixqr8o",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-10T15:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/3581097068736815",
+            "content": "Opticien \u00e0 Caen, quand un client cherche des lunettes, il regarde d'abord les fiches Google.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche \u00ab opticien \u00bb sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Elle lui donne l'itin\u00e9raire jusqu'\u00e0 votre porte.\n\nDes montures en photo, la vitrine de la saison, des r\u00e9ponses aux avis. Il voit une boutique vivante, et il entre.\n\nQuelle photo de votre boutique le client voit-il en premier ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Opticien #Caen #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbubeaw01ghkb7zghfhivme",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-10T15:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2131041434446831737",
+            "content": "Opticien \u00e0 Caen, on vous voit sur Google ? Tapez \u00ab opticien Caen \u00bb. Vos montures en photo sur votre fiche Google donnent envie d'entrer. Proenligne la fait vivre chaque semaine. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Opticien",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbube6001gbkb7z1nbsm1l6",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-10T15:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717690053639718934",
+            "content": "Opticien \u00e0 Caen, on vous voit sur Google ?\nTapez \u00ab opticien Caen \u00bb. Le client passe souvent chez les premiers. Vos montures en photo lui donnent envie d'entrer.\n\n#FicheGoogle #Opticien #Caen\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmo9v501ddkb7z1b2ctmbn",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-10T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=y4B5_e3pp-c",
+            "content": "Coiffeuse \u00e0 Toulouse, il est 23 h et vous \u00eates encore sur votre fiche Google ?\n\nVotre fiche Google pr\u00e9sente votre salon sur Google et Google Maps, avec vos photos, vos avis et vos horaires. La garder vivante prend du temps, souvent pris sur vos soir\u00e9es.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis. Vous n'y passez plus vos soir\u00e9es.\n\n\u00c0 quelle heure fermez-vous vraiment votre journ\u00e9e ?\n\n#FicheGoogle #Coiffeuse #Toulouse",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmo9wg01dfkb7zpkzvh4fn",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-10T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1732748578424168",
+            "content": "Il est 23 h. Coiffeuse \u00e0 Toulouse, vous \u00eates encore sur votre fiche Google, alors que le salon est ferm\u00e9 depuis des heures ?\n\nSur Google Maps, chaque salon a sa fiche Google, avec la note, les photos et les avis. Les clientes la regardent avant de r\u00e9server, et vous le savez.\n\nAlors le soir, vous r\u00e9pondez aux avis et vous cherchez la bonne photo. Ce n'est jamais long, mais \u00e7a finit toujours tard.\n\nVous gardez un soir fixe pour votre fiche Google, ou vous y touchez un peu chaque jour ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Coiffeuse #Coiffure #Toulouse #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmo9sr01d9kb7zcl7boo2w",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-10T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717736436505577494",
+            "content": "Il est 23 h. Coiffeuse \u00e0 Toulouse, vous \u00eates encore sur votre fiche Google, alors que le salon est ferm\u00e9 depuis des heures ?\nUn avis, une photo, une publication. Et la soir\u00e9e file.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
