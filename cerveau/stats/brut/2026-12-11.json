@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-11T07:25:15.456Z",
+    "generatedAt": "2026-12-11T22:06:07.883Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 142,
+                        "latest": 3,
+                        "sum": 145,
                         "percentageChange": 5
                     },
                     {
@@ -3460,8 +3460,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 33,
-                        "sum": 33,
+                        "latest": 34,
+                        "sum": 34,
                         "percentageChange": 0
                     },
                     {
@@ -9315,6 +9315,38 @@
             }
         },
         {
+            "id": "cmxbmotuo01dpkb7zx3f0zmy9",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-11T17:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2179581842667766",
+            "content": "Ma\u00e7on \u00e0 Lorient, pendant que vous montez un mur, un client compare les fiches Google. Il passe la v\u00f4tre ?\n\nVotre fiche Google, c'est la vitrine que Google affiche \u00e0 votre place, avec vos photos, vos avis et votre t\u00e9l\u00e9phone. Le client la parcourt pendant que vous travaillez.\n\nDes chantiers r\u00e9cents lui montrent une entreprise active. De vieilles photos le font h\u00e9siter, et il appelle ailleurs.\n\nCombien de chantiers de cette ann\u00e9e voit-on sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Macon #Maconnerie #Lorient #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
             "id": "cmwrtt8f9010vkb7zjwh2f9bj",
             "platform": "facebook",
             "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
@@ -13544,6 +13576,153 @@
             }
         },
         {
+            "id": "cmxbubx7g01gtkb7zwd8m6sia",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-11T08:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=gU0WZSg5skU",
+            "content": "D\u00e9m\u00e9nageur \u00e0 Angers, votre fiche Google vous attend encore apr\u00e8s la journ\u00e9e ?\n\nVotre fiche Google pr\u00e9sente votre entreprise sur Google et Google Maps, avec vos avis, vos photos et votre t\u00e9l\u00e9phone. Le client la lit avant de vous confier ses meubles.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis. Le soir, vous posez les cartons.\n\nQuel d\u00e9m\u00e9nagement vous a le plus marqu\u00e9 cette ann\u00e9e ?\n\n#FicheGoogle #Demenageur #Angers #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbubx5u01grkb7zdbku4u85",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-11T08:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2131305667998700028",
+            "content": "D\u00e9m\u00e9nageur \u00e0 Angers, votre fiche Google vous attend apr\u00e8s la journ\u00e9e ? Le camion vid\u00e9, les avis s'empilent encore. Proenligne publie vos photos et r\u00e9pond aux avis. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Demenageur",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbucf9m01gxkb7zmm703au7",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-11T16:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2190249604905827",
+            "content": "Fleuriste \u00e0 Brest, en face, la fiche Google montre ses couronnes. Et la v\u00f4tre ?\n\nLa fiche Google, c'est l'encadr\u00e9 que Google affiche quand on cherche un fleuriste pr\u00e8s de chez soi, avec les photos, les avis et l'itin\u00e9raire. En d\u00e9cembre, on la regarde avant de sortir.\n\nUne couronne de porte, un centre de table, un bouquet d'hiver. Une photo par semaine montre une boutique pleine d'id\u00e9es pour les f\u00eates.\n\nVos cr\u00e9ations de No\u00ebl sont-elles d\u00e9j\u00e0 sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Fleuriste #Brest #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbucf8n01gvkb7zh8kkmrgu",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-11T16:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718076595193514006",
+            "content": "Fleuriste \u00e0 Brest, en face, la fiche Google montre ses couronnes.\nEt la v\u00f4tre ? Pour les f\u00eates, le client regarde les photos avant de choisir o\u00f9 entrer.\n\n#FicheGoogle #Fleuriste #Brest\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbucfen01h3kb7z5byyal6r",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-11T16:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=70V62e8r6dU",
+            "content": "Fleuriste \u00e0 Brest, en face, la fiche Google montre d\u00e9j\u00e0 ses couronnes de No\u00ebl.\n\nSur Google Maps, chaque fleuriste a sa fiche Google, avec la note, les photos et l'itin\u00e9raire. Pour les f\u00eates, le client entre chez celui dont il voit les cr\u00e9ations.\n\nProenligne publie une photo de vos bouquets le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQu'est-ce que vos clients vous demandent le plus pour No\u00ebl ?\n\n#FicheGoogle #Fleuriste #Brest #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbucfcf01h1kb7zp53v7dxh",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-11T16:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2131418914043162695",
+            "content": "Fleuriste \u00e0 Brest, en face, la fiche Google montre ses couronnes. Et la v\u00f4tre ? Pour les f\u00eates, on entre chez celui dont on voit les cr\u00e9ations. Proenligne publie vos bouquets chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Fleuriste",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmx1uf09a019xkb7zmu9dq59h",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -13569,8 +13748,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 0,
-                        "sum": 0,
+                        "latest": 1,
+                        "sum": 1,
                         "percentageChange": 0
                     },
                     {
@@ -14348,8 +14527,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 2,
-                        "sum": 2,
+                        "latest": 4,
+                        "sum": 4,
                         "percentageChange": 0
                     },
                     {
@@ -14593,6 +14772,102 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717736436505577494",
             "content": "Il est 23 h. Coiffeuse \u00e0 Toulouse, vous \u00eates encore sur votre fiche Google, alors que le salon est ferm\u00e9 depuis des heures ?\nUn avis, une photo, une publication. Et la soir\u00e9e file.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbubx0z01glkb7zsnb8s8rx",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-11T08:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7717957544265975830",
+            "content": "D\u00e9m\u00e9nageur \u00e0 Angers, votre fiche Google vous attend apr\u00e8s la journ\u00e9e ?\nLe camion est vid\u00e9, et les avis s'empilent encore. Ce soir, vous aimeriez poser les cartons.\n\n#FicheGoogle #Demenageur #Angers\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbubx2701gnkb7z5jk12scc",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-11T08:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1179560461255678",
+            "content": "D\u00e9m\u00e9nageur \u00e0 Angers, apr\u00e8s une journ\u00e9e de cartons, il reste encore la fiche Google.\n\nAvant de confier ses meubles, le client lit la fiche Google du d\u00e9m\u00e9nageur sur Google Maps, avec les avis et vos r\u00e9ponses. Il veut savoir si on prend soin des affaires.\n\nR\u00e9pondre \u00e0 chaque avis rassure. Mais apr\u00e8s une journ\u00e9e \u00e0 porter, c'est le soir qui y passe.\n\nQui r\u00e9pond aux avis de votre fiche Google, et \u00e0 quelle heure ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Demenageur #Angers #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmotsv01dnkb7z98d064dr",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-11T17:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=vPMr0Q-zrso",
+            "content": "Ma\u00e7on \u00e0 Lorient, pendant que vous montez un mur, un client compare les fiches Google.\n\nQuand on tape \u00ab ma\u00e7on pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie, et ce sont souvent les photos de chantier qui font d\u00e9crocher le t\u00e9l\u00e9phone.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nDe quand date la derni\u00e8re photo de chantier sur votre fiche Google ?\n\n#FicheGoogle #Macon #Lorient",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmotpn01djkb7zgvbf0z95",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-11T17:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718099871248795670",
+            "content": "Ma\u00e7on \u00e0 Lorient, pendant que vous montez un mur, un client compare les fiches Google. Il passe la v\u00f4tre ?\nIl regarde les photos de chantier, puis il appelle celui qui montre son travail.\n\n#FicheGoogle #Macon #Lorient\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
