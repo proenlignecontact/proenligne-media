@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-12T07:25:43.429Z",
+    "generatedAt": "2026-12-12T20:52:21.101Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 145,
+                        "latest": 3,
+                        "sum": 148,
                         "percentageChange": 5
                     },
                     {
@@ -126,14 +126,14 @@
                     },
                     {
                         "metric": "Average View Duration",
-                        "latest": 0,
-                        "sum": 376,
+                        "latest": 16,
+                        "sum": 392,
                         "percentageChange": null
                     },
                     {
                         "metric": "Average View Percentage",
-                        "latest": 0,
-                        "sum": 2247.59,
+                        "latest": 94.12,
+                        "sum": 2341.71,
                         "percentageChange": null
                     },
                     {
@@ -13723,6 +13723,198 @@
             }
         },
         {
+            "id": "cmxbucy4l01h7kb7zrcxgu1oe",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-12T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1720791243093831",
+            "content": "\u00c9lectricien \u00e0 Lille, vos soir\u00e9es filent sur la fiche Google ?\n\nAvant d'appeler un \u00e9lectricien, le client ouvre sa fiche Google sur Google Maps et regarde les photos, les avis et vos r\u00e9ponses. Une fiche Google active le rassure.\n\nPour la garder active, il faut des photos et des r\u00e9ponses r\u00e9guli\u00e8res. Ce n'est jamais long, mais \u00e7a se fait souvent tard, une fois rentr\u00e9.\n\nVous r\u00e9pondez \u00e0 vos avis le soir m\u00eame, ou en fin de semaine ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Electricien #Lille #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbucy3b01h5kb7zt3lmz60y",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-12T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718343473870981142",
+            "content": "\u00c9lectricien \u00e0 Lille, la fiche Google vous garde si tard ?\nLe tableau est pos\u00e9, et il reste les photos et les avis. Le soir, vous aimeriez couper le courant.\n\n#FicheGoogle #Electricien #Lille\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbucy9q01hdkb7zwesqtz1d",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-12T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=yNcSJBWtwv0",
+            "content": "\u00c9lectricien \u00e0 Lille, votre fiche Google vous garde encore si tard le soir ?\n\nLa fiche Google, c'est la carte de visite que Google montre \u00e0 votre place, avec vos photos, vos avis et votre t\u00e9l\u00e9phone. La garder vivante prend du temps, souvent le soir.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel chantier \u00e9lectrique vous a pris le plus de temps cette ann\u00e9e ?\n\n#FicheGoogle #Electricien #Lille #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbucy7o01hbkb7zwvqsy2dk",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-12T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2131679377498780096",
+            "content": "\u00c9lectricien \u00e0 Lille, la fiche Google vous garde si tard ? Photos \u00e0 trier, avis \u00e0 lire, la soir\u00e9e file. Proenligne publie vos chantiers et r\u00e9pond aux avis. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Electricien",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbudhf201hnkb7z38wbzxbo",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-12T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=_Y-DXvSRPwc",
+            "content": "Toiletteur \u00e0 Lyon, pourquoi le client garde-t-il la fiche Google voisine ?\n\nQuand on tape \u00ab toiletteur pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. \u00c0 note \u00e9gale, le client regarde si on r\u00e9pond aux avis.\n\nProenligne publie une photo de vos toilettages le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelle race vous demande le plus de travail ?\n\n#FicheGoogle #Toiletteur #Lyon #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbudh9g01hhkb7zxgmm85jq",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-12T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2623819751453760",
+            "content": "Toiletteur \u00e0 Lyon, \u00e0 note \u00e9gale, la fiche Google qui r\u00e9pond aux avis rassure.\n\nAvant de confier son animal, on ouvre la fiche Google du toiletteur sur Google Maps et on lit les avis, les horaires et vos r\u00e9ponses.\n\nAvant, une fiche Google avec des avis sans r\u00e9ponse. Apr\u00e8s, une r\u00e9ponse attentionn\u00e9e sous chaque avis et un toilettage en photo chaque lundi. La note n'a pas boug\u00e9, mais le client voit quelqu'un qui prend soin des chiens comme des ma\u00eetres.\n\nQue r\u00e9pondez-vous \u00e0 un avis tr\u00e8s court, comme \u00ab Super, merci \u00bb ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Toiletteur #Lyon #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbudhcw01hlkb7znqprl9ze",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-12T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2131769973680824483",
+            "content": "Toiletteur \u00e0 Lyon, le client garde la fiche Google voisine ? \u00c0 c\u00f4t\u00e9, chaque avis a une r\u00e9ponse. \u00c0 note \u00e9gale, on y confie son chien. Proenligne r\u00e9pond \u00e0 vos avis et publie vos toilettages. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Toiletteur",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbudh7n01hfkb7zxm3bmfnq",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-12T15:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718436038314838038",
+            "content": "Toiletteur \u00e0 Lyon, le client garde la fiche Google voisine ?\n\u00c0 c\u00f4t\u00e9, chaque avis re\u00e7oit une r\u00e9ponse aimable. \u00c0 note \u00e9gale, c'est l\u00e0 qu'on confie son chien.\n\n#FicheGoogle #Toiletteur #Lyon\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
             "id": "cmx1uf09a019xkb7zmu9dq59h",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -14527,8 +14719,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 4,
-                        "sum": 4,
+                        "latest": 5,
+                        "sum": 5,
                         "percentageChange": 0
                     },
                     {
@@ -14868,6 +15060,102 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718099871248795670",
             "content": "Ma\u00e7on \u00e0 Lorient, pendant que vous montez un mur, un client compare les fiches Google. Il passe la v\u00f4tre ?\nIl regarde les photos de chantier, puis il appelle celui qui montre son travail.\n\n#FicheGoogle #Macon #Lorient\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmph4r01drkb7zv41bechb",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-12T11:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718378057710700566",
+            "content": "Coiffeuse \u00e0 Toulouse, votre fiche Google vous prend vos soir\u00e9es ?\nVotre fiche Google, c'est ce qui s'affiche quand on cherche \u00ab coiffeuse \u00bb sur Google Maps. R\u00e9pondre aux avis et ajouter des photos, \u00e7a se fait souvent le soir, apr\u00e8s la fermeture.\n\n#FicheGoogle #Coiffeuse #Toulouse\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmphat01dzkb7zwrqr1b14",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-12T18:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=kXl0KXLy3BY",
+            "content": "Chauffagiste \u00e0 Vannes, une chaudi\u00e8re l\u00e2che, le client fait d\u00e9filer les fiches Google. Il garde la v\u00f4tre ?\n\nLa fiche Google, c'est ce que voit un client quand il cherche \u00ab chauffagiste \u00bb sur Google Maps, avec les photos, les avis et le t\u00e9l\u00e9phone. En hiver, il choisit vite.\n\nProenligne publie une photo de vos installations le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelle installation de cet hiver aimeriez-vous montrer sur votre fiche Google ?\n\n#FicheGoogle #Chauffagiste #Vannes",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmphc501e1kb7zqeqcznf6",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-12T18:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1152146177617958",
+            "content": "Chauffagiste \u00e0 Vannes, quand une chaudi\u00e8re l\u00e2che, le client fait d\u00e9filer les fiches Google. Il garde la v\u00f4tre ?\n\nAvant d'appeler un chauffagiste, on ouvre sa fiche Google sur Google Maps, avec la note, les photos et les avis. En plein hiver, on ne s'attarde pas.\n\nDes photos r\u00e9centes et des avis qui ont une r\u00e9ponse font la diff\u00e9rence. Le client garde la fiche Google qui montre une entreprise au travail.\n\nVotre fiche Google montre-t-elle vos chantiers de cet hiver ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Chauffagiste #Chauffage #Vannes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbmph7s01dvkb7zh2onw8k2",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-12T18:45:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718490015248173078",
+            "content": "Chauffagiste \u00e0 Vannes, quand une chaudi\u00e8re l\u00e2che, le client fait d\u00e9filer les fiches Google. Il garde la v\u00f4tre ?\nIl passe celles qui semblent oubli\u00e9es, et garde celle qui montre des chantiers r\u00e9cents.\n\n#FicheGoogle #Chauffagiste #Vannes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
