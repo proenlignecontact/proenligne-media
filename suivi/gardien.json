@@ -557,6 +557,42 @@
       "erreur": "state ERROR, champ error vide",
       "prevu": "2026-12-10T18:00:00Z",
       "reprogramme": "2026-12-11T09:30:00Z"
+    },
+    {
+      "date": "2026-12-12",
+      "ancien_id": "cmxbubx3x01gpkb7z0dpkjxe9",
+      "nouvel_id": "cmxk3b2s001kbkb7zdw53ansd",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-11T08:30:00Z",
+      "reprogramme": "2026-12-12T09:30:00Z"
+    },
+    {
+      "date": "2026-12-12",
+      "ancien_id": "cmxbmotof01dhkb7z7pmzf6zb",
+      "nouvel_id": "cmxk3b2tr01kdkb7zbwf13k7d",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-11T12:00:00Z",
+      "reprogramme": "2026-12-12T09:30:00Z"
+    },
+    {
+      "date": "2026-12-12",
+      "ancien_id": "cmxbucfaz01gzkb7zs3dvs6dk",
+      "nouvel_id": "cmxk3b2v901kfkb7zckytvwww",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-11T16:00:00Z",
+      "reprogramme": "2026-12-12T09:30:00Z"
+    },
+    {
+      "date": "2026-12-12",
+      "ancien_id": "cmxbmotrf01dlkb7zc5x4pzw6",
+      "nouvel_id": "cmxk3b2wx01khkb7zn0j4q1gu",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-11T17:30:00Z",
+      "reprogramme": "2026-12-12T09:30:00Z"
     }
   ],
   "echecs": [
@@ -950,6 +986,38 @@
       "publie_prevu": "2026-12-10T09:30:00Z",
       "erreur": "state ERROR, champ error vide",
       "note": "Déjà recréé (garagiste Lille (vidéo 19:00)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-12",
+      "postiz_id": "cmxinwzv401k1kb7zr9by1iw0",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-11T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (charpentier Montpellier (supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-12",
+      "postiz_id": "cmxinwzx101k3kb7zylj8e7yt",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-11T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (auto-école (carrousel)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-12",
+      "postiz_id": "cmxinwzys01k5kb7zh0k7jf8c",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-11T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (opticien Caen (supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-12",
+      "postiz_id": "cmxinx01c01k7kb7z31lspr3i",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-11T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (coiffeuse Toulouse (vidéo 19:00)), échoue encore : non recréé."
     }
   ]
 }
