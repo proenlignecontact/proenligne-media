@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "supp-couvreur-cinetique-rennes",
+    "champ": "voix 1",
+    "critere": "1 (compréhensible seul) et naturel à l'oral",
+    "motif": "À l'oral, « Sans toit en photo » s'entend « sans toi en photo » et sonne bizarrement, et « il » ne renvoie à personne puisque l'accroche affichée (non dite) ne parle pas du client.",
+    "proposition": "Sans photo de toiture, le client appelle le suivant."
+  },
+  {
+    "slug": "supp-barbier-duel-brest",
+    "champ": "voix 1",
+    "critere": "1 (compréhensible seul, sujet et verbe) et naturel à l'oral",
+    "motif": "Première phrase entendue sans verbe, et le « sa » ne renvoie à personne dans la voix, car l'accroche « le voisin… » est seulement affichée en plan-séquence.",
+    "proposition": "Le voisin montre ses coupes sur sa fiche Google."
+  },
+  {
+    "slug": "supp-plombier-swipe-angers",
+    "champ": "textes.instagram",
+    "critere": "10 (français)",
+    "motif": "« Celle qui montre un siphon changé…, il appelle. » est une construction fautive. Le complément mis en tête n'est repris par aucun pronom, et on n'appelle pas une fiche.",
+    "proposition": "Plombier à Angers, une fuite avant Noël. Votre fiche Google donne envie d'appeler ?\n\nLa famille arrive dans trois jours et l'évier fuit. Le client tape « plombier » sur Google Maps. Il voit des fiches Google, avec la note, les photos et le bouton Appeler.\n\nIl les fait défiler du pouce. Une fiche Google sans photo depuis longtemps, il la passe. Celle qui montre un siphon changé la semaine dernière et une réponse sous chaque avis, il la garde et il appelle.\n\nQuel dépannage de cette semaine pourriez-vous mettre en photo ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Plombier #Angers #ReferencementLocal"
+  }
+]
