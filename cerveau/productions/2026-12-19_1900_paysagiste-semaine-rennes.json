@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-19_1900_paysagiste-semaine-rennes",
+ "date_paris": "2026-12-19",
+ "heure_paris": "19:00",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une astuce pour gagner du temps le soir. Prenez la photo du jardin terminé avant de ranger le matériel, tant qu'il reste un peu de lumière.",
+ "jour_semaine": "samedi",
+ "creneau": "video",
+ "metier": "paysagiste",
+ "angle": "gain-de-temps",
+ "format": "libre",
+ "ton": "question",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#Jardin",
+  "#Paysagiste",
+  "#ReferencementLocal",
+  "#Rennes"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/hdCcHvW2TC.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxlmp0fg01mrkb7zwzjl9obh",
+   "caracteres": 327,
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?\nLes devis, les photos du jour, les avis à remercier. Tout se fait après le chantier.\n\n#FicheGoogle #Paysagiste #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmp0h201mtkb7zdz63i7tc",
+   "caracteres": 651,
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?\n\nEn hiver, il fait nuit tôt et la journée de chantier est dense. Le soir, il reste les devis, et votre fiche Google, ce que voit un client qui cherche « paysagiste » sur Google Maps, avec vos photos et vos avis.\n\nTrier les photos de la journée, remercier un avis, écrire une publication. Rien de long. Mais le soir, après le froid, chaque petite tâche pèse.\n\nCombien de soirées par semaine passez-vous sur les devis et votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Paysagiste #Jardin #Rennes #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxlmp0ia01mvkb7zygaxhulf",
+   "caracteres": 452,
+   "texte": "Paysagiste à Rennes, combien de soirées donnez-vous à votre fiche Google ?\n\nVotre fiche Google présente votre entreprise sur Google et Google Maps, avec vos photos de jardins, vos avis et votre numéro. La garder à jour prend du temps, souvent pris le soir.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, à votre place.\n\nÀ quelle heure posez-vous vraiment les outils le soir ?\n\n#FicheGoogle #Paysagiste #Rennes"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxlmp0jk01mxkb7zw87lu1a1",
+   "caracteres": 582,
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?\n\nSur Google Maps, chaque paysagiste a sa fiche Google, avec la note, les photos de jardins et les avis. Les clients la regardent avant de demander un devis.\n\nAlors, le soir, entre deux devis, vous choisissez une photo et vous répondez aux avis. Une soirée de plus passe sur le téléphone.\n\nQuel soir de la semaine consacrez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Paysagiste #Jardin #Rennes #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Du temps libre",
+ "ville_video": "Rennes",
+ "duree_video": 17.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

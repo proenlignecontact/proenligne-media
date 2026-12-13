@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-20_1300_serrurier-quiz-deux-fiches",
+ "date_paris": "2026-12-20",
+ "heure_paris": "13:45",
+ "creneau_nominal": "13:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Une précision utile. Dans votre réponse à un avis négatif, restez sur les faits de l'intervention et ne donnez aucun détail personnel sur le client.",
+ "jour_semaine": "dimanche",
+ "creneau": "visuel",
+ "metier": "serrurier",
+ "angle": "preuve",
+ "format": "question",
+ "ton": "contre-intuitif",
+ "symptome": "avis-sans-reponse",
+ "offre": "essai",
+ "accroche": "Pour un serrurier, la meilleure note sur Google ne suffit pas toujours. Petit quiz du dimanche sur deux fiches Google.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal",
+  "#Serrurerie",
+  "#Serrurier"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/RuI5olCM37.png",
+   "https://media.glidy.uk/sNAiAZcDdA.png",
+   "https://media.glidy.uk/BwaKFKm0ZW.png",
+   "https://media.glidy.uk/BbGDYp6yWv.png",
+   "https://media.glidy.uk/7SRbFbUwf9.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmq01u01mzkb7zwzfycgn8",
+   "caracteres": 614,
+   "texte": "Pour un serrurier, la meilleure note sur Google ne suffit pas toujours. Petit quiz du dimanche sur deux fiches Google.\n\nUn client bloqué dehors ouvre Google Maps. Il voit des fiches Google de serruriers, avec la note, les avis, les photos et vos réponses. En urgence, il compare vite.\n\nA. La fiche Google de la serrurerie Martin, mieux notée, mais aucun avis n'a de réponse.\nB. La serrurerie Weber, un peu moins bien notée, mais une réponse calme sous chaque avis.\n\nLaquelle appelle-t-il ? Réponse dans le carrousel. Et vous, A ou B ?\n\n#FicheGoogle #Serrurier #Serrurerie #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

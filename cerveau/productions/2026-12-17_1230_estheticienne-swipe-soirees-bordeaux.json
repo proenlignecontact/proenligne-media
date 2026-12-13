@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-17_1230_estheticienne-swipe-soirees-bordeaux",
+ "date_paris": "2026-12-17",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Regrouper les réponses aux avis sur un seul moment de la journée, par exemple à la pause de midi, libère souvent la soirée.",
+ "jour_semaine": "jeudi",
+ "creneau": "video",
+ "metier": "estheticienne",
+ "angle": "gain-de-temps",
+ "format": "libre",
+ "ton": "question",
+ "symptome": "aucune-publication",
+ "offre": "essai",
+ "accroche": "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Bordeaux",
+  "#Estheticienne",
+  "#FicheGoogle"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/b9vwNFKKPf.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxlmnfiq01lzkb7z0zor6fg8",
+   "caracteres": 406,
+   "texte": "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?\nVotre fiche Google, c'est ce que voient vos clientes quand elles cherchent une esthéticienne sur Google Maps. Les réponses aux avis et les photos des fêtes attendent souvent la fin de la journée.\n\n#FicheGoogle #Estheticienne #Bordeaux\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "swipe",
+ "angle_video": "Du temps libre",
+ "ville_video": "Bordeaux",
+ "duree_video": 16.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

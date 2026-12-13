@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-14_1900_electricien-concurrent-brest",
+ "date_paris": "2026-12-14",
+ "heure_paris": "19:00",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une idée de photo qui parle aux clients. Un tableau électrique neuf, porte ouverte, étiquettes lisibles, avec une phrase sur ce qui a été remplacé.",
+ "jour_semaine": "lundi",
+ "creneau": "video",
+ "metier": "electricien",
+ "angle": "peur-de-perdre",
+ "format": "fiche",
+ "ton": "scene",
+ "symptome": "concurrent-plus-riche",
+ "offre": "essai",
+ "accroche": "Ce matin à Brest, un client hésite entre deux électriciens sur Google Maps. Il appelle celui dont la fiche Google vit encore.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Brest",
+  "#Electricien",
+  "#Electricite",
+  "#FicheGoogle",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/sCTytQ0y2O.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxlmkw3n01l5kb7zrfj22uaf",
+   "caracteres": 339,
+   "texte": "Ce matin à Brest, un client hésite entre deux électriciens sur Google Maps. Il appelle celui dont la fiche Google vit encore.\nMême note, même quartier. La différence se voit sur les photos et les réponses aux avis.\n\n#FicheGoogle #Electricien #Brest\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmkw5s01l7kb7z01p0ssd1",
+   "caracteres": 603,
+   "texte": "Ce matin à Brest, un client hésite entre deux électriciens sur Google Maps. Il appelle celui dont la fiche Google vit encore.\n\nSur Google Maps, chaque électricien a sa fiche Google, avec la note, les photos et le bouton Appeler. Le client ne vous connaît pas. Il juge sur ce qu'il voit.\n\nD'un côté, un tableau électrique refait la semaine dernière et une réponse sous chaque avis. De l'autre, une photo de camionnette qui date de 2021.\n\nVotre fiche Google ressemble plutôt à la première ou à la seconde ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Electricien #Electricite #Brest #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxlmkw7701l9kb7z2wwssw0r",
+   "caracteres": 464,
+   "texte": "Électricien à Brest, deux fiches Google, et le client n'en appelle qu'une.\n\nLa fiche Google, c'est la carte de visite que Google montre à votre place, avec vos photos, vos avis, vos horaires et votre téléphone. Le client la compare à celle de vos voisins avant d'appeler.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nQu'est-ce qui vous fait appeler un électricien plutôt qu'un autre ?\n\n#FicheGoogle #Electricien #Brest"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxlmkw8q01lbkb7zge12wze3",
+   "caracteres": 636,
+   "texte": "Ce matin à Brest, un client hésite entre deux électriciens sur Google Maps. Il appelle celui dont la fiche Google vit encore.\n\nQuand on cherche « électricien » près de chez soi, Google affiche des fiches Google avec photos, avis et horaires. La vôtre en fait partie, à côté de celles de vos concurrents.\n\nÀ note égale, le client regarde le reste. Des chantiers récents, des avis qui ont une réponse. C'est souvent là que tout se joue.\n\nQuand avez-vous ajouté un chantier sur votre fiche Google pour la dernière fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Electricien #Electricite #Brest #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "cinetique",
+ "angle_video": "Face au concurrent",
+ "ville_video": "Brest",
+ "duree_video": 17.0,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

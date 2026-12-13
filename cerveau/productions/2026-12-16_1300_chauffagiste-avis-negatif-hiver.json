@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-16_1300_chauffagiste-avis-negatif-hiver",
+ "date_paris": "2026-12-16",
+ "heure_paris": "13:00",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une précision utile. Répondez sans donner de détails sur le logement ni sur le client, et proposez d'en parler par téléphone pour régler la situation.",
+ "jour_semaine": "mercredi",
+ "creneau": "visuel",
+ "metier": "chauffagiste",
+ "angle": "peur-de-perdre",
+ "format": "conseil",
+ "ton": "contre-intuitif",
+ "symptome": "avis-negatif-seul",
+ "offre": "essai",
+ "accroche": "Chauffagiste, une mauvaise note sur votre fiche Google n'est pas grave en soi. La laisser sans réponse, c'est autre chose.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Chauffage",
+  "#Chauffagiste",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/HgxTRof8Wp.png",
+   "https://media.glidy.uk/aYl5PlyhmG.png",
+   "https://media.glidy.uk/oV5B9OkIev.png",
+   "https://media.glidy.uk/ObrgnjRjsT.png",
+   "https://media.glidy.uk/Z8cLvtXyOP.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmmg0k01lpkb7zdkibdxsa",
+   "caracteres": 877,
+   "texte": "Chauffagiste, une mauvaise note sur votre fiche Google n'est pas grave en soi. La laisser sans réponse, c'est autre chose.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche « chauffagiste » sur Google ou Google Maps, avec vos avis, vos horaires et vos réponses. En hiver, il lit aussi les avis mécontents, pour voir comment vous réagissez.\n\nUn client a attendu votre intervention sans chauffage et laisse un avis déçu. Trois règles pour lui répondre.\n1. Remerciez le client et reconnaissez le froid qu'il a subi.\n2. Expliquez le délai en une phrase, sans vous justifier.\n3. Proposez un appel pour trouver une solution ensemble.\n\nUne réponse calme montre au futur client que vous ne laissez personne dans le froid.\n\nAvez-vous déjà répondu à un avis déçu sur votre fiche Google ?\n\n#FicheGoogle #Chauffagiste #Chauffage #ReferencementLocal #GoogleBusinessProfile"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

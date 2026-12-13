@@ -201,3 +201,15 @@ Chaque lot hebdomadaire ajoute ici ses décisions, avec le chiffre qui les justi
 - **Moteurs vidéo** : toujours rien de mesurable par post sur TikTok. Sur YouTube, les 4 vidéos amplifiées sont 2 swipe, 1 cinétique et 1 plan-séquence, avec 3 angles différents : aucun moteur ne se détache, rotation conservée.
 - **Mix** : 10 utiles, 3 preuves (électricien et boulangerie avant / après, garagiste démonstration de deux fiches Google), 1 offre (samedi). Tons : question 3, pendant-que 2, avant-après 2, constat 2, contre-intuitif 2, réplique 2, scène 1.
 - **Écarts au tirage** : paysagiste du lundi tiré « Le Mans », passé à **Brest** (même problème « à Le Mans ») ; métier du mercredi électricien → **garagiste** (un électricien swipe « Face au concurrent » venait de passer le 04/12 en vidéo supplémentaire).
+
+## 2026-12-13 (dimanche) — Tâche hebdomadaire, semaine du 14/12
+
+- **Relevé frais du 13/12 (action réussie, 08 h 36 UTC)** : 151 publications mesurées (124 fiches). Engagement médian toujours nul sur tous les canaux, décision sur l'« indice vues ».
+- **Aucun verdict au seuil cette semaine.** Le symptôme « aucune-publication » retombe à 1,00 sur 8 publications (il était à 1,50 sur 6) : il n'est plus « à renforcer » et revient à un usage normal (2 créneaux : vidéo esthéticienne et vidéo paysagiste). Signal sous le seuil exploré une fois : avis-negatif-seul 1,56 sur 3 posts (carrousel chauffagiste « répondre à un client resté sans chauffage »).
+- **Conversion TikTok** : 2 abonnés pour 12 878 vues, soit **0,16 pour 1 000**, inchangé depuis le 15/11 (+0 abonné, +0 vue). Tant que les TikTok restent en UPLOAD sans être publiés à la main, le ratio ne peut pas bouger.
+- **Comptes** : Facebook 148 engagements (+3), YouTube 138 min regardées (+0), LinkedIn 40 commentaires, TikTok 23 vidéos publiées (inchangé).
+- **Amplification** : `a_reprendre` vide, rien à reprendre.
+- **Moteurs vidéo** : toujours rien de mesurable par post sur TikTok ; rotation swipe / cinétique / plan-séquence conservée telle que tirée.
+- **Saison** : semaine d'avant Noël, sujets de saison (horaires des fêtes, bons cadeaux, vitrine de Noël, coiffure de réveillon), sans changer la grille.
+- **Mix** : 10 utiles, 3 preuves (salon Durand avant / après, garagiste démonstration en swipe, quiz serrurier des deux fiches Google), 1 offre (samedi). Tons : question 3, scène 3, constat 2, contre-intuitif 2, réplique 2, avant-après 1, pendant-que 1.
+- **Écart au tirage** : électricien du lundi tiré « Le Mans », passé à **Brest** (même problème « à Le Mans », 5e semaine de suite).

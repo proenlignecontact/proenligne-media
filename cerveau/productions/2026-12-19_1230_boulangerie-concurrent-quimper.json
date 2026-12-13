@@ -1,0 +1,47 @@
+{
+ "id": "2026-12-19_1230_boulangerie-concurrent-quimper",
+ "date_paris": "2026-12-19",
+ "heure_paris": "12:30",
+ "creneau_nominal": "12:30",
+ "intention": "utile",
+ "ab": "B",
+ "premier_commentaire": "Une idée de publication utile pendant tout décembre. Indiquez vos horaires des fêtes et la date limite pour commander, avec une photo de la vitrine.",
+ "jour_semaine": "samedi",
+ "creneau": "video",
+ "metier": "boulangerie",
+ "angle": "peur-de-perdre",
+ "format": "fiche",
+ "ton": "pendant-que",
+ "symptome": "pas-de-nouveaute",
+ "offre": "essai",
+ "accroche": "Boulangerie à Quimper, la vitrine d'en face est sur sa fiche Google. Et la vôtre ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Boulangerie",
+  "#FicheGoogle",
+  "#Quimper"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/GykIR1M2xm.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxlmp0bz01mnkb7zq32ete4y",
+   "caracteres": 297,
+   "texte": "Boulangerie à Quimper, la vitrine d'en face est sur sa fiche Google. Et la vôtre ?\nAvant Noël, on choisit sa boulangerie sur Google Maps, puis on prend l'itinéraire.\n\n#FicheGoogle #Boulangerie #Quimper\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "cinetique",
+ "angle_video": "Face au concurrent",
+ "ville_video": "Quimper",
+ "duree_video": 16.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}

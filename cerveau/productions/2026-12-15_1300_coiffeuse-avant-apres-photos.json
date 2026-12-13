@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-15_1300_coiffeuse-avant-apres-photos",
+ "date_paris": "2026-12-15",
+ "heure_paris": "12:45",
+ "creneau_nominal": "13:00",
+ "intention": "preuve",
+ "ab": null,
+ "premier_commentaire": "Une précision importante. Demandez toujours l'accord de la cliente avant de publier une photo de sa coupe, et cadrez sur les cheveux plutôt que sur le visage.",
+ "jour_semaine": "mardi",
+ "creneau": "visuel",
+ "metier": "coiffeur",
+ "angle": "preuve",
+ "format": "avant-apres",
+ "ton": "avant-apres",
+ "symptome": "photos-anciennes",
+ "offre": "essai",
+ "accroche": "Avant, la fiche Google du salon Durand montrait la devanture et rien d'autre. Après, elle montre une coupe de la semaine, chaque lundi.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Coiffeuse",
+  "#Coiffure",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#ReferencementLocal",
+  "#TPE"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/bm4lID2TVM.png",
+   "https://media.glidy.uk/K0VngoPSvu.png",
+   "https://media.glidy.uk/BSDSe6gi7n.png",
+   "https://media.glidy.uk/YvckcxWDTj.png",
+   "https://media.glidy.uk/gdG1DShB3K.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmlp6z01ldkb7za0kcce1g",
+   "caracteres": 739,
+   "texte": "Avant, la fiche Google du salon Durand montrait la devanture et rien d'autre. Après, elle montre une coupe de la semaine, chaque lundi.\n\nUn exemple inventé, mais très courant. Quand on tape « coiffeur près de moi », Google affiche des fiches Google avec photos, avis et horaires. Les clientes regardent d'abord les photos.\n\nAvant, il y avait la devanture, et c'est tout. Après, chaque lundi, une coupe de la semaine, prise avec l'accord de la cliente. Un balayage, une coupe courte, un chignon.\n\nLa cliente qui hésite entre deux salons voit tout de suite le travail de celui-ci.\n\nQuelle coupe de cette semaine montreriez-vous en premier sur votre fiche Google ?\n\n#FicheGoogle #Coiffeuse #Coiffure #ReferencementLocal #GoogleBusinessProfile"
+  },
+  {
+   "canal": "linkedin",
+   "postiz_id": "cmxlmlp8601lfkb7zk57cwm91",
+   "caracteres": 1114,
+   "texte": "Dans un salon de coiffure, la fiche Google fait souvent la première impression, avant même le premier rendez-vous.\nEncore faut-il qu'elle montre le travail du salon.\n\nLa fiche Google, c'est ce que Google affiche quand une cliente cherche « coiffeur » dans sa ville, avec la note, les avis, les horaires et les photos. Avant de réserver, beaucoup de clientes regardent d'abord les photos.\n\nUn exemple fictif. Avant, la fiche Google du salon Durand montrait la devanture, et rien d'autre.\n\nAprès, chaque lundi, une photo d'une coupe de la semaine, prise avec l'accord de la cliente. Un balayage, une coupe courte, un chignon de mariée.\n\nUne cliente qui compare deux salons voit tout de suite lequel montre son savoir-faire aujourd'hui.\n\nC'est ce que fait Proenligne chaque semaine, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis.\n\nQuelle coupe de cette semaine aimeriez-vous montrer sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Coiffure #TPE"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

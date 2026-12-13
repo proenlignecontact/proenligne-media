@@ -4039,5 +4039,212 @@
    "youtube": "cmxbuejes01i7kb7z9cx5pd92"
   },
   "serie": "supp"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "autoecole-classement-tours",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "auto-école",
+  "ville": "Tours",
+  "valeur": "",
+  "accroches": [
+   "Votre place sur *Google* ?",
+   "Vous êtes où, sur *Google* ?"
+  ],
+  "voix": [
+   "Il regarde les premières fiches Google, rarement plus bas.",
+   "Pro en ligne fait vivre votre fiche Google chaque semaine.",
+   "Et les familles du coin voient une fiche Google vivante.",
+   "Trente jours offerts pour essayer, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 18.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "boulangerie-concurrent-quimper",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "boulangerie",
+  "ville": "Quimper",
+  "valeur": "Celle d'en face",
+  "accroches": [
+   "Boulangerie à Quimper, sa vitrine de Noël est sur *Google*.",
+   "Boulangerie à Quimper, l'autre est sur *Google*. Et vous ?"
+  ],
+  "voix": [
+   "En face, la vitrine est déjà sur Google.",
+   "Pro en ligne montre votre boutique chaque lundi.",
+   "Et votre vitrine de Noël se voit aussi.",
+   "Trente jours offerts, voyez le lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "boulangerie-concurrent-quimper-b",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "boulangerie",
+  "ville": "Quimper",
+  "valeur": "Celle d'en face",
+  "accroches": [
+   "Boulangerie à Quimper, l'autre est sur *Google*. Et vous ?",
+   "Boulangerie à Quimper, sa vitrine de Noël est sur *Google*."
+  ],
+  "voix": [
+   "En face, la vitrine est déjà sur Google.",
+   "Pro en ligne montre votre boutique chaque lundi.",
+   "Et votre vitrine de Noël se voit aussi.",
+   "Trente jours offerts, voyez le lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-B)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "coiffeuse-appels-montpellier",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "coiffeuse",
+  "ville": "Montpellier",
+  "valeur": "1",
+  "accroches": [
+   "Coiffeuse à Montpellier, on vous appelle grâce à *Google* ?",
+   "Coiffeuse à Montpellier, vos coupes se voient sur *Google* ?"
+  ],
+  "voix": [
+   "Avant d'appeler, on regarde vos coupes.",
+   "Pro en ligne montre votre travail chaque lundi.",
+   "Et le téléphone du salon se remet à sonner.",
+   "Pour vous lancer, trente jours offerts, lien en bio."
+  ],
+  "ambiance": 2,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "electricien-concurrent-brest",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "électricien",
+  "ville": "Brest",
+  "valeur": "Votre voisin",
+  "accroches": [
+   "Électricien à Brest, le voisin a une *fiche Google* vivante.",
+   "Électricien à Brest, votre voisin a des photos sur *Google*."
+  ],
+  "voix": [
+   "Même note, mais lui montre ses chantiers.",
+   "Avec Pro en ligne, votre fiche Google vit aussi.",
+   "Et ce matin, le client voit vos chantiers.",
+   "Trente jours offerts, le lien est en bio."
+  ],
+  "ambiance": 2,
+  "duree": 17.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "estheticienne-swipe-soirees-bordeaux",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "esthéticienne",
+  "ville": "Bordeaux",
+  "valeur": "",
+  "accroches": [
+   "Esthéticienne à Bordeaux, vos soirées passent sur votre fiche Google ?",
+   "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?"
+  ],
+  "voix": [
+   "Chaque soir, vous gérez les avis et les photos.",
+   "Pro en ligne s'en charge pendant que vous travaillez.",
+   "Et votre soirée redevient la vôtre.",
+   "Le lien est en bio, trente jours offerts."
+  ],
+  "ambiance": 0,
+  "duree": 16.0,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "estheticienne-swipe-soirees-bordeaux-b",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "esthéticienne",
+  "ville": "Bordeaux",
+  "valeur": "",
+  "accroches": [
+   "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?",
+   "Esthéticienne à Bordeaux, vos soirées passent sur votre fiche Google ?"
+  ],
+  "voix": [
+   "Chaque soir, vous gérez les avis et les photos.",
+   "Pro en ligne s'en charge pendant que vous travaillez.",
+   "Et votre soirée redevient la vôtre.",
+   "Le lien est en bio, trente jours offerts."
+  ],
+  "ambiance": 0,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-B)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "garagiste-swipe-appels-nantes",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "garagiste",
+  "ville": "Nantes",
+  "valeur": "",
+  "accroches": [
+   "Garagiste à Nantes, on clique sur votre fiche Google ?",
+   "Garagiste à Nantes, votre fiche Google donne envie d'appuyer sur Appeler ?"
+  ],
+  "voix": [
+   "Une fiche Google sans photo récente, on la passe.",
+   "Pro en ligne publie votre atelier chaque semaine.",
+   "Et là, le pouce s'arrête sur vous.",
+   "Trente jours offerts, lien dans la bio."
+  ],
+  "ambiance": 0,
+  "duree": 16.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "paysagiste-semaine-rennes",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "paysagiste",
+  "ville": "Rennes",
+  "valeur": "",
+  "accroches": [
+   "Paysagiste à Rennes, le soir, la *fiche Google* vous attend ?",
+   "Paysagiste à Rennes, vos soirées passent sur *Google* ?"
+  ],
+  "voix": [
+   "Un devis, un avis, et la soirée passe.",
+   "Pro en ligne s'occupe de votre fiche Google.",
+   "Le soir, vous rangez les outils, c'est tout.",
+   "Trente jours offerts, lien en bio."
+  ],
+  "ambiance": 1,
+  "duree": 17.5,
+  "voix_off": "Marcel - French touch (eleven_v4, prise-A)",
+  "musique": true
  }
 ]

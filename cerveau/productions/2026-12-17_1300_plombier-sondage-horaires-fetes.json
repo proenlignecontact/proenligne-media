@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-17_1300_plombier-sondage-horaires-fetes",
+ "date_paris": "2026-12-17",
+ "heure_paris": "13:00",
+ "creneau_nominal": "13:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une précision pratique. Les horaires spéciaux se règlent jour par jour. Pensez aussi à la Saint-Sylvestre et au jour de l'An, souvent oubliés.",
+ "jour_semaine": "jeudi",
+ "creneau": "visuel",
+ "metier": "plombier",
+ "angle": "gain-de-temps",
+ "format": "question",
+ "ton": "scene",
+ "symptome": "horaires-faux",
+ "offre": "essai",
+ "accroche": "La veille de Noël, une fuite sous l'évier. Le client ouvre Google Maps et regarde d'abord les horaires sur votre fiche Google.",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#Artisanat",
+  "#FicheGoogle",
+  "#GoogleBusinessProfile",
+  "#Plomberie",
+  "#Plombier",
+  "#ReferencementLocal"
+ ],
+ "media": {
+  "type": "image",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/hYFrXyl8hv.png",
+   "https://media.glidy.uk/lkPaTfPIOC.png",
+   "https://media.glidy.uk/4sTLTH179K.png",
+   "https://media.glidy.uk/yTGMF1TFkE.png",
+   "https://media.glidy.uk/xG64AVUDb0.png"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmnflw01m1kb7zd9dcy3uq",
+   "caracteres": 775,
+   "texte": "La veille de Noël, une fuite sous l'évier. Le client ouvre Google Maps et regarde d'abord les horaires sur votre fiche Google.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche « plombier » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Pendant les fêtes, ce sont souvent les horaires qu'il regarde en premier.\n\nVotre fiche Google permet d'indiquer des horaires spéciaux pour un jour férié. Le client voit tout de suite si vous intervenez. Et les jours où vous êtes fermé, vous êtes moins souvent dérangé en plein repas de famille.\n\nVos horaires des fêtes sont-ils déjà sur votre fiche Google ? Oui, pas encore, ou vous ne saviez pas que c'était possible ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile"
+  },
+  {
+   "canal": "linkedin",
+   "postiz_id": "cmxlmnfnb01m3kb7zl5zt6w2q",
+   "caracteres": 1038,
+   "texte": "Pendant les fêtes, la fiche Google d'un plombier est souvent consultée pour une seule information, ses horaires.\n\nLa fiche Google, c'est l'encadré que Google affiche quand un particulier cherche « plombier » près de chez lui, avec la note, les avis, les horaires et le téléphone. Beaucoup d'entreprises y affichent encore leurs horaires habituels.\n\nGoogle permet d'y indiquer des horaires spéciaux pour un jour férié. C'est rapide, et cela change deux choses.\n\nLe client en urgence sait tout de suite si vous intervenez, ou s'il doit chercher ailleurs.\n\nVotre équipe reçoit moins d'appels les jours de fermeture, en plein repas de famille.\n\nLe reste de l'année, Proenligne fait vivre votre fiche Google, avec une photo le lundi, une publication le jeudi et une réponse à chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\nVos horaires des fêtes sont-ils déjà indiqués sur votre fiche Google ?\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Plombier #Artisanat"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": ""
+}

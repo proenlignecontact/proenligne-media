@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-16_1900_autoecole-classement-tours",
+ "date_paris": "2026-12-16",
+ "heure_paris": "18:30",
+ "creneau_nominal": "19:00",
+ "intention": "utile",
+ "ab": null,
+ "premier_commentaire": "Une idée de photo pour votre fiche Google. Prenez la voiture d'école bien propre, garée devant l'agence, avec un élève qui vient d'avoir son permis, s'il est d'accord.",
+ "jour_semaine": "mercredi",
+ "creneau": "video",
+ "metier": "autoecole",
+ "angle": "peur-de-perdre",
+ "format": "recherche",
+ "ton": "replique",
+ "symptome": "fiche-oubliee",
+ "offre": "essai",
+ "accroche": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?",
+ "promesse": "photo lundi, publication jeudi, réponse à chaque avis",
+ "hashtags": [
+  "#AutoEcole",
+  "#FicheGoogle",
+  "#Permis",
+  "#ReferencementLocal",
+  "#Tours"
+ ],
+ "media": {
+  "type": "video",
+  "fichiers": [],
+  "postiz": [
+   "https://media.glidy.uk/OYm6giaF15.mp4"
+  ]
+ },
+ "publications": [
+  {
+   "canal": "tiktok",
+   "postiz_id": "cmxlmmg1c01lrkb7zowb0h3o6",
+   "caracteres": 329,
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?\nIl tape « auto-école Tours » et regarde les premières fiches Google. Rarement plus loin.\n\n#FicheGoogle #AutoEcole #Tours\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "canal": "instagram",
+   "postiz_id": "cmxlmmg2301ltkb7zy8f5wgm5",
+   "caracteres": 661,
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?\n\nUn futur élève, souvent avec ses parents, tape « auto-école Tours » sur son téléphone. Google lui montre des fiches Google, avec la note, les photos, les avis et l'itinéraire.\n\nIl regarde les premières, lit deux avis, et regarde les photos. Une voiture d'école, une salle de code, un moniteur souriant. S'il ne voit rien de tout ça, il passe à la suivante.\n\nAvez-vous déjà cherché « auto-école » et votre ville sur Google, comme le ferait un futur élève ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #AutoEcole #Permis #Tours #ReferencementLocal"
+  },
+  {
+   "canal": "youtube",
+   "postiz_id": "cmxlmmg3701lvkb7zqr6r6k8a",
+   "caracteres": 484,
+   "texte": "Auto-école à Tours, un futur élève tape votre ville sur Google. Il trouve votre fiche Google ?\n\nVotre fiche Google, c'est ce qui s'affiche quand on cherche « auto-école » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Les familles la regardent avant de pousser la porte.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nQue regardez-vous en premier sur la fiche Google d'une auto-école ?\n\n#FicheGoogle #AutoEcole #Tours"
+  },
+  {
+   "canal": "facebook",
+   "postiz_id": "cmxlmmg4801lxkb7z2rbwdj72",
+   "caracteres": 622,
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?\n\nCherchez « auto-école » dans votre ville. Les encadrés avec une note, des photos et un itinéraire sont des fiches Google. Les parents les comparent avant d'inscrire leur enfant.\n\nUne fiche Google avec des photos récentes et des avis qui ont une réponse donne envie de passer. Une fiche Google sans photo fait hésiter.\n\nQuelle photo de votre auto-école aimeriez-vous qu'un parent voie en premier ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #AutoEcole #Permis #Tours #ReferencementLocal"
+  }
+ ],
+ "source": "tache-hebdo",
+ "notes": "",
+ "moteur": "plan-sequence",
+ "angle_video": "Plus de clients",
+ "ville_video": "Tours",
+ "duree_video": 18.5,
+ "voix": "Marcel - French touch",
+ "musique": true
+}
