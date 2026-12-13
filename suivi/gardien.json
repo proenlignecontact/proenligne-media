@@ -593,6 +593,42 @@
       "erreur": "state ERROR, champ error vide",
       "prevu": "2026-12-11T17:30:00Z",
       "reprogramme": "2026-12-12T09:30:00Z"
+    },
+    {
+      "date": "2026-12-13",
+      "ancien_id": "cmxbucy6701h9kb7zng71z6vz",
+      "nouvel_id": "cmxliqrcz01krkb7z37hk3hjn",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-12T09:15:00Z",
+      "reprogramme": "2026-12-13T09:30:00Z"
+    },
+    {
+      "date": "2026-12-13",
+      "ancien_id": "cmxbmph6501dtkb7ztxrv9g67",
+      "nouvel_id": "cmxliqrep01ktkb7z4wnqyjng",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-12T11:45:00Z",
+      "reprogramme": "2026-12-13T09:30:00Z"
+    },
+    {
+      "date": "2026-12-13",
+      "ancien_id": "cmxbudhb301hjkb7z4ekgi3dx",
+      "nouvel_id": "cmxliqrgm01kvkb7z7xgbxfqn",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-12T15:15:00Z",
+      "reprogramme": "2026-12-13T09:30:00Z"
+    },
+    {
+      "date": "2026-12-13",
+      "ancien_id": "cmxbmph9k01dxkb7zbr40s3yy",
+      "nouvel_id": "cmxliqri801kxkb7zwktwqelf",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-12T18:45:00Z",
+      "reprogramme": "2026-12-13T09:30:00Z"
     }
   ],
   "echecs": [
@@ -1018,6 +1054,38 @@
       "publie_prevu": "2026-12-11T09:30:00Z",
       "erreur": "state ERROR, champ error vide",
       "note": "Déjà recréé (coiffeuse Toulouse (vidéo 19:00)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-13",
+      "postiz_id": "cmxk3b2wx01khkb7zn0j4q1gu",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-12T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (maçon Lorient (vidéo 19:00)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-13",
+      "postiz_id": "cmxk3b2s001kbkb7zdw53ansd",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-12T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (déménageur Angers (supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-13",
+      "postiz_id": "cmxk3b2v901kfkb7zckytvwww",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-12T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (fleuriste Brest (supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-13",
+      "postiz_id": "cmxk3b2tr01kdkb7zbwf13k7d",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-12T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (boulangerie (carrousel)), échoue encore : non recréé."
     }
   ]
 }
