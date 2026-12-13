@@ -1,15 +1,20 @@
 {
- "demande": "2026-12-13T08:56:23Z",
+ "demande": "2026-12-13T12:32:08Z",
  "telecharges": [
-  "medias/audio/autoecole-classement-tours/prise-A.mp3",
-  "medias/audio/boulangerie-concurrent-quimper/prise-A.mp3",
-  "medias/audio/boulangerie-concurrent-quimper/prise-B.mp3",
-  "medias/audio/coiffeuse-appels-montpellier/prise-A.mp3",
-  "medias/audio/electricien-concurrent-brest/prise-A.mp3",
-  "medias/audio/estheticienne-swipe-soirees-bordeaux/prise-A.mp3",
-  "medias/audio/estheticienne-swipe-soirees-bordeaux/prise-B.mp3",
-  "medias/audio/garagiste-swipe-appels-nantes/prise-A.mp3",
-  "medias/audio/paysagiste-semaine-rennes/prise-A.mp3"
+  "medias/audio/supp-barbier-duel-brest/prise-A.mp3",
+  "medias/audio/supp-carrossier-swipe-toulouse/prise-A.mp3",
+  "medias/audio/supp-caviste-cinetique-lyon/prise-A.mp3",
+  "medias/audio/supp-chauffagiste-swipe-tours/prise-A.mp3",
+  "medias/audio/supp-cordonnier-cinetique-bordeaux/prise-A.mp3",
+  "medias/audio/supp-couvreur-cinetique-rennes/prise-A.mp3",
+  "medias/audio/supp-fromager-duel-caen/prise-A.mp3",
+  "medias/audio/supp-patissier-semaine-vannes/prise-A.mp3",
+  "medias/audio/supp-peintre-swipe-lille/prise-A.mp3",
+  "medias/audio/supp-plombier-swipe-angers/prise-A.mp3",
+  "medias/audio/supp-poissonnier-swipe-lorient/prise-A.mp3",
+  "medias/audio/supp-pressing-swipe-nantes/prise-A.mp3",
+  "medias/audio/supp-serrurier-cinetique-saint-brieuc/prise-A.mp3",
+  "medias/audio/supp-traiteur-classement-quimper/prise-A.mp3"
  ],
  "echecs": []
 }
