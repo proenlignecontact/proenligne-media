@@ -301,6 +301,14 @@ for _id, (_d, _n, _ch) in {
 }.items():
     T(_d, _n, _ch, P1[_id])
 T(V, '19:00', 'youtube_title', "Garagiste à Nantes, un conducteur en panne compare les fiches Google. Quel garage appelle-t-il ?")
+# ───────── Corrections après la relecture, passe 2 (et remise des slides chauffagiste au bon rang : « slide N » = slides[N-2]) ─────────
+P2 = json.load(open(os.path.join(ICI, '_props_2026-12-14_p2.json'), encoding='utf-8'))
+T(ME, '13:00', 'visuel.slides.0.texte', P1['e12a4be'])
+T(ME, '13:00', 'visuel.slides.1.texte', P2['ee5d755'])
+T(ME, '13:00', 'visuel.slides.2.texte', P2['ea02b66'])
+T(M, '13:00', 'textes.linkedin', P2['eb25263'])
+T(M, '19:00', 'textes.tiktok', P2['e7cd94d'])
+T(J, '13:00', 'textes.linkedin', P2['e755983'])
 #CORR
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))

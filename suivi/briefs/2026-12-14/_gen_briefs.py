@@ -43,7 +43,7 @@ B = [
  dict(slug='paysagiste-semaine-rennes', moteur='plan-sequence', angle='Du temps libre', metier='paysagiste', ville='Rennes', ambiance=1, entreprise='', lieu='',
       accroches=["Paysagiste à Rennes, le soir, la *fiche Google* vous attend ?", "Paysagiste à Rennes, vos soirées passent sur *Google* ?"],
       voix=[{'scene': 'Probleme', 'texte': "Un devis, un avis, et la soirée passe."},
-            {'scene': 'Bascule', 'texte': "Pro en ligne s'en occupe à votre place."},
+            {'scene': 'Bascule', 'texte': "Pro en ligne s'occupe de votre fiche Google."},
             {'scene': 'Bascule', 'texte': "Le soir, vous rangez les outils, c'est tout.", 'ancre': 3.0},
             {'scene': 'Offre', 'texte': "Trente jours offerts, lien en bio."}],
       offre_ligne="Le soir, *les outils rangés.*"),
