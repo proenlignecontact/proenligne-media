@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-13T08:36:30.525Z",
+    "generatedAt": "2026-12-13T20:02:34.131Z",
     "days": 60,
     "channels": [
         {
@@ -25,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 148,
+                        "latest": 3,
+                        "sum": 151,
                         "percentageChange": 5
                     },
                     {
@@ -47,54 +47,6 @@
             "stats": {
                 "available": false,
                 "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
-            }
-        },
-        {
-            "id": "cmvsbyqw20001jv87195lx18q",
-            "name": "Alexandre | Google My Business",
-            "platform": "youtube",
-            "profile": "@proenligne-u5m",
-            "disabled": false,
-            "stats": {
-                "available": true,
-                "metrics": [
-                    {
-                        "metric": "Estimated Minutes Watched",
-                        "latest": 0,
-                        "sum": 138,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Duration",
-                        "latest": 16,
-                        "sum": 392,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Percentage",
-                        "latest": 94.12,
-                        "sum": 2341.71,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Gained",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Lost",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Likes",
-                        "latest": 0,
-                        "sum": 7,
-                        "percentageChange": null
-                    }
-                ]
             }
         },
         {
@@ -153,6 +105,54 @@
                         "latest": 0,
                         "sum": 0,
                         "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmvsbyqw20001jv87195lx18q",
+            "name": "Alexandre | Google My Business",
+            "platform": "youtube",
+            "profile": "@proenligne-u5m",
+            "disabled": false,
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Estimated Minutes Watched",
+                        "latest": 0,
+                        "sum": 138,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Duration",
+                        "latest": 0,
+                        "sum": 392,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Percentage",
+                        "latest": 0,
+                        "sum": 2341.71,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Gained",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Lost",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 7,
+                        "percentageChange": null
                     }
                 ]
             }
@@ -9702,6 +9702,44 @@
             }
         },
         {
+            "id": "cmxbmq0ve01e9kb7zafk9qyhp",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-13T18:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=UX_Y2LywfTo",
+            "content": "Plombier \u00e0 Saint-Brieuc, la fiche Google de votre concurrent bouge, et la v\u00f4tre ?\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche \u00ab plombier \u00bb sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Il la compare \u00e0 celle du voisin.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQu'est-ce qui vous ferait choisir un plombier plut\u00f4t qu'un autre sur Google Maps ?\n\n#FicheGoogle #Plombier #SaintBrieuc",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
             "id": "cmwhu0q4600v1kb7z4gl0p4y9",
             "platform": "youtube",
             "integrationId": "cmvsbyqw20001jv87195lx18q",
@@ -9788,6 +9826,38 @@
             "stats": {
                 "available": false,
                 "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmq0ws01ebkb7zj4ku0eaj",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-13T18:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1046311461849840",
+            "content": "\u00ab Lui, il r\u00e9pond \u00e0 tous ses avis. \u00bb Plombier \u00e0 Saint-Brieuc, la fiche Google d'en face bouge, et la v\u00f4tre ?\n\nSur Google Maps, deux plombiers du m\u00eame quartier. L'une des fiches Google montre des chantiers r\u00e9cents et r\u00e9pond \u00e0 chaque avis. L'autre semble endormie.\n\nLe client ne conna\u00eet ni l'un ni l'autre. Il appelle celui qui donne des nouvelles.\n\nQuand avez-vous r\u00e9pondu \u00e0 un avis sur votre fiche Google pour la derni\u00e8re fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Plombier #Plomberie #SaintBrieuc #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
             }
         },
         {
@@ -13915,6 +13985,198 @@
             }
         },
         {
+            "id": "cmxbudzw401hxkb7zp8wgo6pk",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-13T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=8ewzsEgp2YE",
+            "content": "Menuisier \u00e0 Lorient, on fait d\u00e9filer votre fiche Google sans vous appeler ?\n\nVotre fiche Google, c'est l'encadr\u00e9 que Google affiche quand on cherche \u00ab menuisier \u00bb pr\u00e8s de chez soi, avec vos photos, vos avis et votre num\u00e9ro. Sans photo de pose, le client passe au suivant.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuelles menuiseries posez-vous le plus avant l'hiver ?\n\n#FicheGoogle #Menuisier #Lorient #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbudzry01hrkb7zn72wwe0k",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-13T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1478713101031562",
+            "content": "Menuisier \u00e0 Lorient, avant l'hiver, le client fait d\u00e9filer les fiches Google.\n\nLa fiche Google, c'est ce que voit un client quand il cherche \u00ab menuisier \u00bb sur Google Maps, avec les photos, les avis et le t\u00e9l\u00e9phone. Il cherche quelqu'un qui pose en ce moment.\n\nUne fen\u00eatre pos\u00e9e, une porte d'entr\u00e9e chang\u00e9e, un volet ajust\u00e9. Des photos r\u00e9centes montrent une entreprise au travail, et c'est elle qu'on appelle.\n\nVotre derni\u00e8re pose est-elle en photo sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Menuisier #Lorient #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbudzul01hvkb7z4g4b4c8g",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-13T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2132037993258951157",
+            "content": "Menuisier \u00e0 Lorient, on fait d\u00e9filer votre fiche Google sans appeler ? Sans photo de pose, le client passe au suivant. Proenligne publie vos fen\u00eatres et vos portes. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Menuisier",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxbudzqp01hpkb7zx06xj5q4",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-13T09:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718710650146506774",
+            "content": "Menuisier \u00e0 Lorient, on fait d\u00e9filer votre fiche Google sans appeler ?\nSans photo de pose, le client passe au suivant. Avant l'hiver, il appelle celui qui montre ses fen\u00eatres pos\u00e9es.\n\n#FicheGoogle #Menuisier #Lorient\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbuejes01i7kb7z9cx5pd92",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-13T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=MejaJsaoOfA",
+            "content": "Esth\u00e9ticienne \u00e0 Toulouse, o\u00f9 est votre institut sur Google ?\n\nQuand on cherche \u00ab esth\u00e9ticienne \u00bb dans sa ville, Google affiche des fiches Google, avec la note, les photos et les horaires. Les clientes regardent souvent les premi\u00e8res.\n\nProenligne publie une photo de vos soins le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel soin vos clientes r\u00e9servent-elles le plus avant les f\u00eates ?\n\n#FicheGoogle #Estheticienne #Toulouse #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbuejag01i1kb7zha7bfllr",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-13T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1759970406132291",
+            "content": "Esth\u00e9ticienne \u00e0 Toulouse, avant de r\u00e9server, une cliente regarde les fiches Google.\n\nVotre fiche Google, c'est ce qui s'affiche quand une cliente cherche un institut sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Elle la parcourt avant de prendre rendez-vous.\n\nUne cabine accueillante, un soin du moment, une r\u00e9ponse sous chaque avis. Elle voit un institut soign\u00e9, et elle r\u00e9serve.\n\nQuelle photo de votre institut une cliente voit-elle en premier ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Estheticienne #Toulouse #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxbuej9601hzkb7zwstl6070",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-13T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718811109964597270",
+            "content": "Esth\u00e9ticienne \u00e0 Toulouse, o\u00f9 \u00eates-vous sur Google ?\nAvant de r\u00e9server, une cliente regarde les premi\u00e8res fiches Google. Vos soins en photo la rassurent.\n\n#FicheGoogle #Estheticienne #Toulouse\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbuejda01i5kb7zw9v1py79",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-13T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2132136147644006727",
+            "content": "Esth\u00e9ticienne \u00e0 Toulouse, o\u00f9 \u00eates-vous sur Google ? Avant de r\u00e9server, une cliente regarde les premi\u00e8res fiches Google. Vos soins en photo la rassurent. Proenligne publie vos photos chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Estheticienne",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmx1uf09a019xkb7zmu9dq59h",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -15156,6 +15418,19 @@
             "state": "PUBLISHED",
             "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718490015248173078",
             "content": "Chauffagiste \u00e0 Vannes, quand une chaudi\u00e8re l\u00e2che, le client fait d\u00e9filer les fiches Google. Il garde la v\u00f4tre ?\nIl passe celles qui semblent oubli\u00e9es, et garde celle qui montre des chantiers r\u00e9cents.\n\n#FicheGoogle #Chauffagiste #Vannes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxbmq0rg01e5kb7zb3v9cua7",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-13T18:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7718853580500928534",
+            "content": "\u00ab Lui, il r\u00e9pond \u00e0 tous ses avis. \u00bb Plombier \u00e0 Saint-Brieuc, la fiche Google d'en face bouge, et la v\u00f4tre ?\nM\u00eame quartier, m\u00eame m\u00e9tier. Le client appelle celui qui a l'air pr\u00e9sent.\n\n#FicheGoogle #Plombier #SaintBrieuc\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
