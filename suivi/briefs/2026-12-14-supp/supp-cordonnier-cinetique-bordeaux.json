@@ -1,0 +1,34 @@
+{
+ "slug": "supp-cordonnier-cinetique-bordeaux",
+ "moteur": "cinetique",
+ "angle": "Du temps libre",
+ "metier": "cordonnier",
+ "ville": "Bordeaux",
+ "ambiance": 2,
+ "valeur": "21h55",
+ "accroches": [
+  "Cordonnier à Bordeaux, encore sur *Google* à cette heure ?",
+  "Cordonnier à Bordeaux, la *fiche Google* prend vos soirées ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Les talons recollés, restent les avis à remercier."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie votre atelier, répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le soir, vous rangez enfin le tablier.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Votre atelier publié, *soirées à vous.*",
+ "musique": true
+}

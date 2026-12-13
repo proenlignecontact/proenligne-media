@@ -1,0 +1,35 @@
+{
+ "slug": "supp-poissonnier-swipe-lorient",
+ "moteur": "swipe",
+ "angle": "Face au concurrent",
+ "metier": "poissonnier",
+ "ville": "Lorient",
+ "ambiance": 1,
+ "entreprise": "",
+ "accroches": [
+  "Poissonnier à Lorient, avant Noël, on garde la fiche Google d'en face ?",
+  "Poissonnier à Lorient, votre fiche Google montre votre étal du jour ?"
+ ],
+ "ton_accroche": "curious",
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "En face, l'étal de fêtes est en photo."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie votre étal chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et pour le réveillon, on passe chez vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos huîtres de fêtes, *vues sur Google.*",
+ "musique": true
+}

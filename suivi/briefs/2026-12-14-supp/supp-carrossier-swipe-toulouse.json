@@ -1,0 +1,35 @@
+{
+ "slug": "supp-carrossier-swipe-toulouse",
+ "moteur": "swipe",
+ "angle": "Du temps libre",
+ "metier": "carrossier",
+ "ville": "Toulouse",
+ "ambiance": 2,
+ "entreprise": "",
+ "accroches": [
+  "Carrossier à Toulouse, après l'atelier, votre fiche Google vous attend encore ?",
+  "Carrossier à Toulouse, la fiche Google vous prend encore vos soirées ?"
+ ],
+ "ton_accroche": "tired",
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "La cabine de peinture fermée, les avis attendent."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos réparations, répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et ce soir, vous rentrez l'esprit libre.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos carrosseries publiées, *soirée libre.*",
+ "musique": true
+}

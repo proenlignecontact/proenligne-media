@@ -1,0 +1,36 @@
+{
+ "slug": "supp-barbier-duel-brest",
+ "moteur": "plan-sequence",
+ "angle": "Face au concurrent",
+ "metier": "barbier",
+ "ville": "Brest",
+ "ambiance": 0,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Barbier à Brest, le voisin montre ses dégradés sur *Google.*",
+  "Barbier à Brest, vos dégradés sont sur votre *fiche Google ?*"
+ ],
+ "ton_accroche": "curious",
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sur sa fiche Google, les coupes de la semaine."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos coupes chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Avant les fêtes, c'est chez vous qu'on s'assoit.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos dégradés, *vus avant le fauteuil.*",
+ "musique": true
+}

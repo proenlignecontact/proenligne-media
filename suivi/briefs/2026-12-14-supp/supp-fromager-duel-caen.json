@@ -1,0 +1,36 @@
+{
+ "slug": "supp-fromager-duel-caen",
+ "moteur": "plan-sequence",
+ "angle": "Face au concurrent",
+ "metier": "fromager",
+ "ville": "Caen",
+ "ambiance": 1,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Fromager à Caen, en face, le plateau de Noël est sur *Google.*",
+  "Fromager à Caen, vos fromages de fêtes sont sur *Google ?*"
+ ],
+ "ton_accroche": "curious",
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sa fiche Google montre ses plateaux de fêtes."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie votre étal chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le plateau de Noël, c'est chez vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Votre plateau de fêtes, *vu sur Google.*",
+ "musique": true
+}

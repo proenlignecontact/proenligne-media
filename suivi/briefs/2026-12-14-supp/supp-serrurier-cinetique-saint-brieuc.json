@@ -1,0 +1,34 @@
+{
+ "slug": "supp-serrurier-cinetique-saint-brieuc",
+ "moteur": "cinetique",
+ "angle": "Plus d'appels",
+ "metier": "serrurier",
+ "ville": "Saint-Brieuc",
+ "ambiance": 0,
+ "valeur": "1",
+ "accroches": [
+  "Serrurier à Saint-Brieuc, vos avis *Google* ont une réponse ?",
+  "Serrurier à Saint-Brieuc, on vous appelle depuis *Google ?*"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Bloqué dehors, il lit votre fiche Google d'abord."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne répond à chaque avis pour vous."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et c'est votre numéro qu'il compose.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Des avis répondus, *un client rassuré.*",
+ "musique": true
+}

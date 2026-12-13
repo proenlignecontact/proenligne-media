@@ -1,0 +1,34 @@
+{
+ "slug": "supp-couvreur-cinetique-rennes",
+ "moteur": "cinetique",
+ "angle": "Plus d'appels",
+ "metier": "couvreur",
+ "ville": "Rennes",
+ "ambiance": 0,
+ "valeur": "0",
+ "accroches": [
+  "Couvreur à Rennes, votre *fiche Google* montre vos toits ?",
+  "Toit qui fuit à Rennes, quel couvreur appeler sur *Google ?*"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sans toit en photo, il appelle le suivant."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos toitures chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et pour la tuile envolée, c'est vous qu'on appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos toits refaits, *en photo sur Google.*",
+ "musique": true
+}

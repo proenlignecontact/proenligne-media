@@ -1,0 +1,34 @@
+{
+ "slug": "supp-chauffagiste-swipe-tours",
+ "moteur": "swipe",
+ "angle": "Plus de clients",
+ "metier": "chauffagiste",
+ "ville": "Tours",
+ "ambiance": 1,
+ "entreprise": "",
+ "accroches": [
+  "Chauffagiste à Tours, une chaudière en panne. Le client garde votre fiche Google ?",
+  "Chauffagiste à Tours, votre fiche Google montre vos chaudières posées ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sans photo récente, il garde le voisin."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos installations chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et cette fois, c'est la vôtre qu'il garde.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos chaudières posées, *vues sur Google.*",
+ "musique": true
+}

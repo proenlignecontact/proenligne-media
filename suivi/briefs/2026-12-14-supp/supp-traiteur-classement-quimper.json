@@ -1,0 +1,39 @@
+{
+ "slug": "supp-traiteur-classement-quimper",
+ "moteur": "plan-sequence",
+ "angle": "Plus de clients",
+ "metier": "traiteur",
+ "ville": "Quimper",
+ "ambiance": 1,
+ "entreprise": "",
+ "lieu": "",
+ "accroches": [
+  "Vous êtes où sur *Google ?*",
+  "Votre rang sur *Google ?*"
+ ],
+ "accroches_dites": [
+  "Traiteur à Quimper, vous êtes où sur Google ?",
+  "Tapez traiteur Quimper. Votre rang sur Google ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Pour le réveillon, on regarde les premières fiches Google."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos buffets, répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et vos plats en photo donnent envie de commander.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos buffets, *vus avant le réveillon.*",
+ "musique": true
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "supp-patissier-semaine-vannes",
+ "moteur": "plan-sequence",
+ "angle": "Du temps libre",
+ "metier": "pâtissier",
+ "ville": "Vannes",
+ "ambiance": 0,
+ "entreprise": "",
+ "lieu": "Laboratoire",
+ "accroches": [
+  "Pâtissier à Vannes, combien de soirées sur la *fiche Google ?*",
+  "Pâtissier à Vannes, qui répond à vos avis *Google ?*"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Après les bûches, il faut encore répondre aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos gâteaux et répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et en décembre, vous gardez vos soirées.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos gâteaux publiés, *le soir à vous.*",
+ "musique": true
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "date": "2026-12-14",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "couvreur",
+  "ville": "Rennes",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-14",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "fromager",
+  "ville": "Caen",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-15",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "plombier",
+  "ville": "Angers",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-15",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "pâtissier",
+  "ville": "Vannes",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-16",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "peintre",
+  "ville": "Lille",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-16",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "caviste",
+  "ville": "Lyon",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-17",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "serrurier",
+  "ville": "Saint-Brieuc",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-17",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "poissonnier",
+  "ville": "Lorient",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-18",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "carrossier",
+  "ville": "Toulouse",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-18",
+  "moteur": "plan-sequence",
+  "angle": "Face au concurrent",
+  "metier": "barbier",
+  "ville": "Brest",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-19",
+  "moteur": "swipe",
+  "angle": "Plus de clients",
+  "metier": "chauffagiste",
+  "ville": "Tours",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-19",
+  "moteur": "cinetique",
+  "angle": "Du temps libre",
+  "metier": "cordonnier",
+  "ville": "Bordeaux",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-20",
+  "moteur": "swipe",
+  "angle": "Face au concurrent",
+  "metier": "pressing",
+  "ville": "Nantes",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-20",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "traiteur",
+  "ville": "Quimper",
+  "ambiance": 1
+ }
+]

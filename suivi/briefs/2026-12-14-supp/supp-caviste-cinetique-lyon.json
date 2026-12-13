@@ -1,0 +1,34 @@
+{
+ "slug": "supp-caviste-cinetique-lyon",
+ "moteur": "cinetique",
+ "angle": "Du temps libre",
+ "metier": "caviste",
+ "ville": "Lyon",
+ "ambiance": 2,
+ "valeur": "22h50",
+ "accroches": [
+  "Caviste à Lyon, encore sur la *fiche Google* à cette heure ?",
+  "Caviste à Lyon, vos soirées de décembre filent sur *Google ?*"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "La boutique fermée, il faut encore trier les photos."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos vins, répond aux avis."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le soir, vous rentrez enfin.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Votre cave publiée, *soirée tranquille.*",
+ "musique": true
+}

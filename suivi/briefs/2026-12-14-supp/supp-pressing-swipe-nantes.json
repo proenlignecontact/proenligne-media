@@ -1,0 +1,35 @@
+{
+ "slug": "supp-pressing-swipe-nantes",
+ "moteur": "swipe",
+ "angle": "Face au concurrent",
+ "metier": "pressing",
+ "ville": "Nantes",
+ "ambiance": 0,
+ "entreprise": "",
+ "accroches": [
+  "Pressing à Nantes, en face, la fiche Google montre les horaires des fêtes.",
+  "Pressing à Nantes, votre fiche Google montre vos horaires des fêtes ?"
+ ],
+ "ton_accroche": "curious",
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "La vôtre n'a pas bougé depuis l'été."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie vos actualités chaque jeudi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et avant le réveillon, on passe chez vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos actualités, *publiées chaque jeudi.*",
+ "musique": true
+}
