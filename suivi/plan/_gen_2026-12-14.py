@@ -300,6 +300,7 @@ for _id, (_d, _n, _ch) in {
     'eb55601': (D, '13:00', 'visuel.reponses.0'), 'ea05b66': (D, '19:00', 'textes.instagram'),
 }.items():
     T(_d, _n, _ch, P1[_id])
+T(V, '19:00', 'youtube_title', "Garagiste à Nantes, un conducteur en panne compare les fiches Google. Quel garage appelle-t-il ?")
 #CORR
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))
