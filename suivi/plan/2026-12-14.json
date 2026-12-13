@@ -213,7 +213,7 @@
       "type": "point",
       "numero": "2",
       "titre": "Expliquer en une phrase",
-      "texte": "Une pièce manquait chez le fournisseur, ou les appels ont afflué. Dites-le simplement, sans accuser personne."
+      "texte": "Dites simplement la cause du retard, par exemple une pièce manquante ou trop d'appels ce jour-là, sans accuser personne."
      },
      {
       "type": "point",

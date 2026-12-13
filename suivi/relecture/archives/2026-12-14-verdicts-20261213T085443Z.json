@@ -1,0 +1,36 @@
+{
+ "empreinte": "91719e884497904f",
+ "verdicts": [
+  {
+   "id": "eb25263",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7cd94d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e12a4be",
+   "verdict": "ok"
+  },
+  {
+   "id": "ee5d755",
+   "verdict": "refuse",
+   "critere": 1,
+   "motif": "Critère 1, la slide ne dit pas qu'il s'agit de la cause du retard d'intervention, si bien que « Une pièce manquait chez le fournisseur, ou les appels ont afflué » se lit comme une phrase de constat sans lien, puis « Dites-le » ne renvoie à rien de clair pour qui lit la slide seule.",
+   "proposition": "Dites simplement la cause du retard, par exemple une pièce manquante ou trop d'appels ce jour-là, sans accuser personne."
+  },
+  {
+   "id": "ea02b66",
+   "verdict": "ok"
+  },
+  {
+   "id": "e755983",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0974c9",
+   "verdict": "ok"
+  }
+ ]
+}

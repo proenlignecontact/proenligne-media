@@ -309,6 +309,8 @@ T(ME, '13:00', 'visuel.slides.2.texte', P2['ea02b66'])
 T(M, '13:00', 'textes.linkedin', P2['eb25263'])
 T(M, '19:00', 'textes.tiktok', P2['e7cd94d'])
 T(J, '13:00', 'textes.linkedin', P2['e755983'])
+# passe 3
+T(ME, '13:00', 'visuel.slides.1.texte', "Dites simplement la cause du retard, par exemple une pièce manquante ou trop d'appels ce jour-là, sans accuser personne.")
 #CORR
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))
