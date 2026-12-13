@@ -1,0 +1,979 @@
+{
+ "lundi": "2026-12-14",
+ "empreinte": "5186ccfa78604eea",
+ "nb": 97,
+ "nb_a_relire": 97,
+ "consigne": "Un verdict pour chaque élément a_relire=true (les autres sont du contexte déjà validé : verdict facultatif, mais à refuser s'ils contredisent un élément relu).",
+ "elements": [
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Paysagiste, quels jardins de cette année voit-on sur votre fiche Google ? Les projets du printemps se préparent souvent dès l'hiver.",
+   "cle": "2026-12-18 13:00|plan|accroche",
+   "h": "b045ff5d9898",
+   "id": "ef73532",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une astuce de cadrage. Photographiez les jardins le matin ou en fin d'après-midi, quand la lumière est douce, et gardez un peu de ciel en haut de l'image.",
+   "cle": "2026-12-18 13:00|plan|premier_commentaire",
+   "h": "5dc66c96b347",
+   "id": "e160cc6",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Paysagiste, quels jardins de cette année voit-on sur votre fiche Google ? Les projets du printemps se préparent souvent dès l'hiver.\n\nLa fiche Google, c'est ce que voit un particulier quand il tape « paysagiste » sur Google Maps, avec vos photos, vos avis et votre numéro. Celui qui rêve d'une terrasse pour le printemps commence souvent à regarder en hiver.\n\nTrois conseils pour montrer vos jardins de l'année.\n1. Choisissez le jardin dont vous êtes le plus fier.\n2. Montrez un avant et un après pris du même endroit.\n3. Ajoutez une phrase sur ce que voulait le client.\n\nQuel jardin de cette année aimeriez-vous montrer en premier sur votre fiche Google ?\n\n#FicheGoogle #Paysagiste #Jardin #ReferencementLocal #GoogleBusinessProfile",
+   "cle": "2026-12-18 13:00|plan|texte instagram",
+   "h": "79c2e4982248",
+   "id": "e7768e4",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel surtitre",
+   "texte": "Paysagistes, un bilan de l'année sur votre fiche Google",
+   "cle": "2026-12-18 13:00|plan|visuel surtitre",
+   "h": "f6fd9c836e16",
+   "id": "eabd741",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel titre",
+   "texte": "Trois conseils pour montrer vos jardins de l'année",
+   "cle": "2026-12-18 13:00|plan|visuel titre",
+   "h": "a529d23ee7f4",
+   "id": "e66c846",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel question",
+   "texte": "Quel jardin de cette année montreriez-vous ?",
+   "cle": "2026-12-18 13:00|plan|visuel question",
+   "h": "fac4fabcc39e",
+   "id": "ea11622",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel point 1",
+   "texte": "Choisissez le jardin dont vous êtes le plus fier",
+   "cle": "2026-12-18 13:00|plan|visuel point 1",
+   "h": "7db761532bde",
+   "id": "e602bcb",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel point 2",
+   "texte": "Montrez un avant et un après pris du même endroit",
+   "cle": "2026-12-18 13:00|plan|visuel point 2",
+   "h": "17a852a5d59c",
+   "id": "ebeadc0",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel point 3",
+   "texte": "Ajoutez une phrase sur ce que voulait le client",
+   "cle": "2026-12-18 13:00|plan|visuel point 3",
+   "h": "8420285ce183",
+   "id": "e890f59",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 titre",
+   "texte": "Le jardin dont vous êtes fier",
+   "cle": "2026-12-18 13:00|plan|visuel slide 2 titre",
+   "h": "9a4985b63935",
+   "id": "e505eb9",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 texte",
+   "texte": "Une seule belle réalisation, bien cadrée, parle plus qu'une dizaine de photos floues.",
+   "cle": "2026-12-18 13:00|plan|visuel slide 2 texte",
+   "h": "450dadce4240",
+   "id": "e55c43e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 titre",
+   "texte": "Un avant et un après",
+   "cle": "2026-12-18 13:00|plan|visuel slide 3 titre",
+   "h": "47402dbaef00",
+   "id": "e5bfbc5",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 texte",
+   "texte": "Pris du même endroit, ils montrent tout le travail en un coup d'œil.",
+   "cle": "2026-12-18 13:00|plan|visuel slide 3 texte",
+   "h": "d9b142696876",
+   "id": "eb4a906",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 titre",
+   "texte": "Le souhait du client",
+   "cle": "2026-12-18 13:00|plan|visuel slide 4 titre",
+   "h": "e4eb8d509931",
+   "id": "e2037d1",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 texte",
+   "texte": "« Un coin ombragé pour lire. » Une phrase suffit pour qu'un futur client se projette.",
+   "cle": "2026-12-18 13:00|plan|visuel slide 4 texte",
+   "h": "8c5e756bcb8c",
+   "id": "e9ccae0",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 titre",
+   "texte": "Et vous ?",
+   "cle": "2026-12-18 13:00|plan|visuel slide 5 titre",
+   "h": "c8ebb01f5e9e",
+   "id": "e2295f4",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 texte",
+   "texte": "Quel jardin de cette année aimeriez-vous montrer sur votre fiche Google ?",
+   "cle": "2026-12-18 13:00|plan|visuel slide 5 texte",
+   "h": "7ad774c30649",
+   "id": "e4d2c69",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Garagiste à Nantes, une voiture refuse de démarrer. Le conducteur fait défiler les fiches Google et appelle celle qui a l'air active.",
+   "cle": "2026-12-18 19:00|plan|accroche",
+   "h": "c76e0d82bea5",
+   "id": "e38dd00",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une précision pour les fêtes. Si l'atelier ferme quelques jours, indiquez-le dans les horaires spéciaux de votre fiche Google pour éviter les déplacements pour rien.",
+   "cle": "2026-12-18 19:00|plan|premier_commentaire",
+   "h": "091e6935bef9",
+   "id": "e240d6a",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "youtube_title",
+   "texte": "Garagiste à Nantes, en panne, le conducteur fait défiler les fiches Google. Il appelle qui ?",
+   "cle": "2026-12-18 19:00|plan|youtube_title",
+   "h": "0f98fe61015a",
+   "id": "ea7810e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Garagiste à Nantes, le conducteur en panne appelle quelle fiche Google ?",
+   "cle": "2026-12-18 19:00|plan|tiktok_title",
+   "h": "ee94be7ac9af",
+   "id": "ecbf741",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "Garagiste à Nantes, une voiture refuse de démarrer. Le conducteur fait défiler les fiches Google et appelle celle qui a l'air active.\nMême note, mais une seule fiche Google montre l'atelier cette semaine.\n\n#FicheGoogle #Garagiste #Nantes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-18 19:00|plan|texte tiktok",
+   "h": "ed5a1ff86dcf",
+   "id": "e91b056",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Garagiste à Nantes, une voiture refuse de démarrer. Le conducteur fait défiler les fiches Google et appelle celle qui a l'air active.\n\nUne démonstration. Le conducteur tape « garage » sur Google Maps. Il voit des fiches Google avec la note, les photos, les horaires et le bouton Appeler. Il les fait défiler du pouce.\n\nLa première montre une façade d'il y a longtemps et aucun avis récent. Il passe. La fiche Google suivante montre une voiture sur le pont cette semaine et une réponse sous chaque avis. Il appuie sur Appeler.\n\nQue regardez-vous en premier quand vous cherchez un garage que vous ne connaissez pas ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Garagiste #Garage #Nantes #ReferencementLocal",
+   "cle": "2026-12-18 19:00|plan|texte instagram",
+   "h": "880e217fbf73",
+   "id": "e3450a9",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "texte youtube",
+   "texte": "Garagiste à Nantes, en panne, le conducteur fait défiler les fiches Google. Il appelle qui ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos, les horaires et le bouton Appeler. En panne, on ne lit pas tout. On fait défiler, et on appelle celle qui rassure.\n\nProenligne montre votre atelier le lundi, publie une actualité le jeudi, et répond à chaque avis.\n\nVotre fiche Google donne-t-elle envie d'appuyer sur Appeler ?\n\n#FicheGoogle #Garagiste #Nantes",
+   "cle": "2026-12-18 19:00|plan|texte youtube",
+   "h": "46870df05d41",
+   "id": "e39c8da",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "plan",
+   "champ": "texte facebook",
+   "texte": "Garagiste à Nantes, une voiture refuse de démarrer. Le conducteur fait défiler les fiches Google et appelle celle qui a l'air active.\n\nVotre fiche Google, c'est l'encadré qui présente votre garage sur Google Maps, avec vos photos, vos avis, vos horaires et votre numéro. Un conducteur en panne la regarde quelques secondes avant de décider.\n\nDes horaires justes, une photo de l'atelier cette semaine, des avis qui ont une réponse. C'est ce qui fait qu'il s'arrête sur la vôtre plutôt que sur la suivante.\n\nVos horaires sur votre fiche Google sont-ils justes pour la semaine de Noël ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Garagiste #Garage #Nantes #ReferencementLocal",
+   "cle": "2026-12-18 19:00|plan|texte facebook",
+   "h": "76f07fec6e4d",
+   "id": "ea88b89",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 12:30",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Boulangerie à Quimper, la vitrine d'en face est sur sa fiche Google. Et la vôtre ?",
+   "cle": "2026-12-19 12:30|plan|accroche",
+   "h": "9e5a7bd8cdfa",
+   "id": "ef2d0b9",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 12:30",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une publication qui sert tout décembre. Les horaires des fêtes et la date limite pour commander, avec une photo de la vitrine.",
+   "cle": "2026-12-19 12:30|plan|premier_commentaire",
+   "h": "8ca1260dfcce",
+   "id": "eb3e716",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 12:30",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Boulangerie à Quimper, la vitrine d'en face est sur sa fiche Google. Et la vôtre ?",
+   "cle": "2026-12-19 12:30|plan|tiktok_title",
+   "h": "9e5a7bd8cdfa",
+   "id": "e0632e8",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 12:30",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "Boulangerie à Quimper, la vitrine d'en face est sur sa fiche Google. Et la vôtre ?\nAvant Noël, on choisit sa boulangerie sur Google Maps, puis on prend l'itinéraire.\n\n#FicheGoogle #Boulangerie #Quimper\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-19 12:30|plan|texte tiktok",
+   "h": "4768fae11f26",
+   "id": "e498af2",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Une fiche Google oubliée, puis une fiche Google qui vit chaque semaine. Entre les deux, Proenligne fait le travail à votre place.",
+   "cle": "2026-12-19 13:00|plan|accroche",
+   "h": "8be8fa8519ea",
+   "id": "ec564e5",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Vous gardez la main. Les réponses aux avis négatifs vous sont toujours soumises avant d'être publiées. 30 jours offerts, le lien est en bio.",
+   "cle": "2026-12-19 13:00|plan|premier_commentaire",
+   "h": "19f6305f6c3e",
+   "id": "e5f5548",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Une fiche Google oubliée, puis une fiche Google qui vit chaque semaine. Entre les deux, Proenligne fait le travail à votre place.\n\nVotre fiche Google, c'est ce que voient vos clients quand ils cherchent votre métier sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Une fiche Google oubliée fait douter. Une fiche Google active rassure.\n\nAvec Proenligne\n✅ une photo de votre travail paraît chaque lundi\n✅ une publication est faite le jeudi\n✅ chaque avis reçoit une réponse, et vous validez celles aux avis négatifs\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Lien en bio.\n\n#FicheGoogle #Artisan #Commercant #ReferencementLocal #GoogleBusinessProfile",
+   "cle": "2026-12-19 13:00|plan|texte instagram",
+   "h": "77ee07135519",
+   "id": "ec1d33f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel surtitre",
+   "texte": "Proenligne anime votre fiche Google",
+   "cle": "2026-12-19 13:00|plan|visuel surtitre",
+   "h": "3173ad631a4c",
+   "id": "e68de91",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel titre",
+   "texte": "Votre fiche Google, avant et après Proenligne",
+   "cle": "2026-12-19 13:00|plan|visuel titre",
+   "h": "774d441d83e1",
+   "id": "e68dbd8",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel carte enseigne",
+   "texte": "Garage Bernard",
+   "cle": "2026-12-19 13:00|plan|visuel carte enseigne",
+   "h": "582c28e2fe54",
+   "id": "e09b704",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel carte metier",
+   "texte": "Garage",
+   "cle": "2026-12-19 13:00|plan|visuel carte metier",
+   "h": "b15f62535196",
+   "id": "e6782e7",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel carte avant",
+   "texte": "Dernière photo il y a longtemps",
+   "cle": "2026-12-19 13:00|plan|visuel carte avant",
+   "h": "41d388d24ac9",
+   "id": "e34198c",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel carte apres",
+   "texte": "Photo lundi, publication jeudi",
+   "cle": "2026-12-19 13:00|plan|visuel carte apres",
+   "h": "b483707a2f96",
+   "id": "efb0bbb",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 titre",
+   "texte": "Le lundi, une photo",
+   "cle": "2026-12-19 13:00|plan|visuel slide 2 titre",
+   "h": "d2e4226ec337",
+   "id": "ef44145",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 texte",
+   "texte": "Un chantier, une réalisation, votre atelier. Le client voit ce que vous faites en ce moment.",
+   "cle": "2026-12-19 13:00|plan|visuel slide 2 texte",
+   "h": "fc6fc17dbb59",
+   "id": "e5618a7",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 titre",
+   "texte": "Le jeudi, une publication",
+   "cle": "2026-12-19 13:00|plan|visuel slide 3 titre",
+   "h": "2d558e8825fa",
+   "id": "e9f3939",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 texte",
+   "texte": "Une courte actualité montre que votre entreprise est active, même pendant les fêtes.",
+   "cle": "2026-12-19 13:00|plan|visuel slide 3 texte",
+   "h": "b123e0597e7d",
+   "id": "e307e9e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 titre",
+   "texte": "Une réponse à chaque avis",
+   "cle": "2026-12-19 13:00|plan|visuel slide 4 titre",
+   "h": "6a4194689d11",
+   "id": "e775f16",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 texte",
+   "texte": "Les réponses aux avis négatifs attendent toujours votre accord avant d'être publiées.",
+   "cle": "2026-12-19 13:00|plan|visuel slide 4 texte",
+   "h": "d3acf7d1be1d",
+   "id": "eb71b51",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 titre",
+   "texte": "Essayez Proenligne gratuitement",
+   "cle": "2026-12-19 13:00|plan|visuel slide 5 titre",
+   "h": "ceca8e3b5c77",
+   "id": "e1990bb",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 texte",
+   "texte": "30 jours offerts, sans engagement. Le lien est dans la bio.",
+   "cle": "2026-12-19 13:00|plan|visuel slide 5 texte",
+   "h": "882ee2bfae1c",
+   "id": "e30b307",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?",
+   "cle": "2026-12-19 19:00|plan|accroche",
+   "h": "eaba80938cee",
+   "id": "e821315",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une astuce pour gagner du temps le soir. Prenez la photo du jardin terminé avant de ranger le matériel, tant qu'il reste un peu de lumière.",
+   "cle": "2026-12-19 19:00|plan|premier_commentaire",
+   "h": "b8ec4b860b4d",
+   "id": "e33904d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "youtube_title",
+   "texte": "Paysagiste à Rennes, combien de soirées donnez-vous à votre fiche Google ?",
+   "cle": "2026-12-19 19:00|plan|youtube_title",
+   "h": "19e048f42d1b",
+   "id": "e19e181",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Paysagiste à Rennes, le soir, votre fiche Google vous attend encore ?",
+   "cle": "2026-12-19 19:00|plan|tiktok_title",
+   "h": "398af34dffb2",
+   "id": "ecd1460",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?\nLes devis, les photos du jour, les avis à remercier. Tout se fait après le chantier.\n\n#FicheGoogle #Paysagiste #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-19 19:00|plan|texte tiktok",
+   "h": "cf71edf16fd5",
+   "id": "e4d68de",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?\n\nEn hiver, il fait nuit tôt et la journée de chantier est dense. Le soir, il reste les devis, et votre fiche Google, ce que voit un client qui cherche « paysagiste » sur Google Maps, avec vos photos et vos avis.\n\nTrier les photos de la journée, remercier un avis, écrire une publication. Rien de long. Mais le soir, après le froid, chaque petite tâche pèse.\n\nCombien de soirées par semaine passez-vous sur les devis et votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Paysagiste #Jardin #Rennes #ReferencementLocal",
+   "cle": "2026-12-19 19:00|plan|texte instagram",
+   "h": "7c66ad3dc577",
+   "id": "e339f02",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "texte youtube",
+   "texte": "Paysagiste à Rennes, combien de soirées donnez-vous à votre fiche Google ?\n\nVotre fiche Google présente votre entreprise sur Google et Google Maps, avec vos photos de jardins, vos avis et votre numéro. La garder à jour prend du temps, souvent pris le soir.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, en journée.\n\nÀ quelle heure posez-vous vraiment les outils le soir ?\n\n#FicheGoogle #Paysagiste #Rennes",
+   "cle": "2026-12-19 19:00|plan|texte youtube",
+   "h": "2ac216bd8824",
+   "id": "e28e803",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "plan",
+   "champ": "texte facebook",
+   "texte": "Paysagiste à Rennes, la journée finit à la nuit tombée. Et le soir, c'est encore votre fiche Google qui vous attend ?\n\nSur Google Maps, chaque paysagiste a sa fiche Google, avec la note, les photos de jardins et les avis. Les clients la regardent avant de demander un devis.\n\nAlors, le soir, entre deux devis, vous choisissez une photo et vous répondez aux avis. Une soirée de plus passe sur le téléphone.\n\nQuel soir de la semaine consacrez-vous à votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Paysagiste #Jardin #Rennes #ReferencementLocal",
+   "cle": "2026-12-19 19:00|plan|texte facebook",
+   "h": "2a5ceea0e485",
+   "id": "e1ff179",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Pour un serrurier, la meilleure note sur Google ne suffit pas toujours. Petit quiz du dimanche sur deux fiches Google.",
+   "cle": "2026-12-20 13:00|plan|accroche",
+   "h": "d7cdf2b45290",
+   "id": "ebc642e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une réponse à un avis négatif n'a pas besoin d'être longue. Un merci, une explication en une phrase et une proposition d'en reparler suffisent.",
+   "cle": "2026-12-20 13:00|plan|premier_commentaire",
+   "h": "a640d6c59695",
+   "id": "e16a660",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Pour un serrurier, la meilleure note sur Google ne suffit pas toujours. Petit quiz du dimanche sur deux fiches Google.\n\nUn client bloqué dehors ouvre Google Maps. Il voit des fiches Google de serruriers, avec la note, les avis, les photos et vos réponses. En urgence, il compare vite.\n\nA. La fiche Google de la serrurerie Martin, mieux notée, mais aucun avis n'a de réponse.\nB. La serrurerie Weber, un peu moins bien notée, mais une réponse calme sous chaque avis.\n\nLaquelle appelle-t-il ? Réponse dans le carrousel. Et vous, A ou B ?\n\n#FicheGoogle #Serrurier #Serrurerie #ReferencementLocal #GoogleBusinessProfile",
+   "cle": "2026-12-20 13:00|plan|texte instagram",
+   "h": "1bddc65fc80b",
+   "id": "ed35efa",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel surtitre",
+   "texte": "Serruriers, le quiz des deux fiches Google",
+   "cle": "2026-12-20 13:00|plan|visuel surtitre",
+   "h": "cb38a8e14dd5",
+   "id": "e4b0e6b",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel titre",
+   "texte": "Quelle fiche Google le client bloqué dehors appelle-t-il ?",
+   "cle": "2026-12-20 13:00|plan|visuel titre",
+   "h": "347ddb1dee81",
+   "id": "e29e8ab",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel question",
+   "texte": "Votre réponse, A ou B ?",
+   "cle": "2026-12-20 13:00|plan|visuel question",
+   "h": "4966514cb98e",
+   "id": "e3daac3",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel réponse 1",
+   "texte": "A. Mieux notée, aucun avis répondu",
+   "cle": "2026-12-20 13:00|plan|visuel réponse 1",
+   "h": "1b9711a549a9",
+   "id": "eb55601",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel réponse 2",
+   "texte": "B. Moins bien notée, répond à tout",
+   "cle": "2026-12-20 13:00|plan|visuel réponse 2",
+   "h": "7652bccffc08",
+   "id": "ede85f1",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 titre",
+   "texte": "La réponse est la B",
+   "cle": "2026-12-20 13:00|plan|visuel slide 2 titre",
+   "h": "e2b06729e569",
+   "id": "e54f90f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 texte",
+   "texte": "En urgence, le client cherche quelqu'un de fiable. Des réponses calmes sous chaque avis le rassurent souvent.",
+   "cle": "2026-12-20 13:00|plan|visuel slide 2 texte",
+   "h": "3c019a1d694f",
+   "id": "e2001be",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 titre",
+   "texte": "Un avis sans réponse inquiète",
+   "cle": "2026-12-20 13:00|plan|visuel slide 3 titre",
+   "h": "25f6bf4b3e9b",
+   "id": "e398e9a",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 texte",
+   "texte": "En serrurerie, le client a peur de l'arnaque. Un avis négatif resté sans réponse le fait douter.",
+   "cle": "2026-12-20 13:00|plan|visuel slide 3 texte",
+   "h": "76b170b236da",
+   "id": "e93211d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 titre",
+   "texte": "Une réponse courte suffit",
+   "cle": "2026-12-20 13:00|plan|visuel slide 4 titre",
+   "h": "785493dfc103",
+   "id": "e4bb9c3",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 texte",
+   "texte": "Un merci, une explication en une phrase, une proposition d'en reparler. Le client voit un vrai professionnel.",
+   "cle": "2026-12-20 13:00|plan|visuel slide 4 texte",
+   "h": "96873a5b4f46",
+   "id": "ef98a3f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 titre",
+   "texte": "À vous de jouer",
+   "cle": "2026-12-20 13:00|plan|visuel slide 5 titre",
+   "h": "e7f057e10add",
+   "id": "e748c1a",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 texte",
+   "texte": "Vos derniers avis ont-ils tous une réponse sur votre fiche Google ?",
+   "cle": "2026-12-20 13:00|plan|visuel slide 5 texte",
+   "h": "1dcc153cb006",
+   "id": "e813c09",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "« Celui-là montre ses coupes, j'appelle. » Coiffeuse à Montpellier, votre fiche Google donne-t-elle envie de prendre rendez-vous ?",
+   "cle": "2026-12-20 19:00|plan|accroche",
+   "h": "ba8d537a2577",
+   "id": "e23b270",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une idée pour les fêtes. Une photo de chignon ou de coiffure de soirée, prise de dos avec l'accord de la cliente, montre ce que vous savez faire pour le réveillon.",
+   "cle": "2026-12-20 19:00|plan|premier_commentaire",
+   "h": "5063e5300d31",
+   "id": "eaaa85e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "youtube_title",
+   "texte": "Coiffeuse, votre fiche Google donne-t-elle envie d'appeler pour un rendez-vous ?",
+   "cle": "2026-12-20 19:00|plan|youtube_title",
+   "h": "a7d1b7e68732",
+   "id": "e05b597",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Coiffeuse à Montpellier, votre fiche Google fait-elle sonner le téléphone ?",
+   "cle": "2026-12-20 19:00|plan|tiktok_title",
+   "h": "2b70c7fb5f38",
+   "id": "e1e16eb",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "« Celui-là montre ses coupes, j'appelle. » Coiffeuse à Montpellier, votre fiche Google donne-t-elle envie de prendre rendez-vous ?\nAvant les fêtes, on cherche un salon sur Google Maps et on appelle celui qui montre son travail.\n\n#FicheGoogle #Coiffeuse #Montpellier\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-20 19:00|plan|texte tiktok",
+   "h": "2f04ac690244",
+   "id": "eca0701",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "« Celui-là montre ses coupes, j'appelle. » Coiffeuse à Montpellier, votre fiche Google donne-t-elle envie de prendre rendez-vous ?\n\nAvant les fêtes, une cliente cherche « coiffeur » sur Google Maps. Elle tombe sur des fiches Google, avec la note, les photos et le bouton Appeler.\n\nElle fait défiler les photos. Des coupes de la semaine, un balayage réussi, un avis remercié, elle appelle. Une devanture et deux photos anciennes, elle passe au salon suivant.\n\nQue voit une nouvelle cliente en premier sur votre fiche Google, vos coupes ou votre devanture ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Coiffeuse #Coiffure #Montpellier #ReferencementLocal",
+   "cle": "2026-12-20 19:00|plan|texte instagram",
+   "h": "9d2fbdba04b1",
+   "id": "ea05b66",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "texte youtube",
+   "texte": "Coiffeuse à Montpellier, votre fiche Google donne-t-elle envie d'appeler pour un rendez-vous ?\n\nLa fiche Google, c'est ce qui apparaît quand une cliente cherche « coiffeur » près de chez elle, avec vos photos, vos avis, vos horaires et votre numéro. Avant les fêtes, elle appelle vite.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nVos clientes prennent-elles rendez-vous plutôt par téléphone ou en ligne ?\n\n#FicheGoogle #Coiffeuse #Montpellier",
+   "cle": "2026-12-20 19:00|plan|texte youtube",
+   "h": "be9db76abeff",
+   "id": "e225c20",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "plan",
+   "champ": "texte facebook",
+   "texte": "« Celui-là montre ses coupes, j'appelle. » Coiffeuse à Montpellier, votre fiche Google donne-t-elle envie de prendre rendez-vous ?\n\nSur Google Maps, chaque salon a sa fiche Google, avec la note, les photos et le bouton Appeler. Une cliente qui ne vous connaît pas décide en regardant vos photos et vos avis.\n\nDes coupes récentes et des avis remerciés lui donnent envie d'appeler. Une fiche Google figée la renvoie au salon d'à côté.\n\nDe quand date la dernière photo de coupe sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Coiffeuse #Coiffure #Montpellier #ReferencementLocal",
+   "cle": "2026-12-20 19:00|plan|texte facebook",
+   "h": "a3e8321a0782",
+   "id": "e4a6654",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "accroche A",
+   "texte": "Coiffeuse à Montpellier, on vous appelle grâce à *Google* ?",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|accroche A",
+   "h": "1508e489df07",
+   "id": "e20cbd6",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "accroche B",
+   "texte": "Coiffeuse à Montpellier, vos coupes se voient sur *Google* ?",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|accroche B",
+   "h": "3a11a8e03fb4",
+   "id": "e480090",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "valeur",
+   "texte": "1",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|valeur",
+   "h": "6b86b273ff34",
+   "id": "e0325a8",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "voix 1 (Probleme, dite)",
+   "texte": "Avant d'appeler, on regarde vos coupes.",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|voix 1 (Probleme, dite)",
+   "h": "15d7edb84452",
+   "id": "e5a4498",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "voix 2 (Bascule, dite)",
+   "texte": "Pro en ligne montre votre travail chaque lundi.",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|voix 2 (Bascule, dite)",
+   "h": "614b4bca3727",
+   "id": "e5ef6f6",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "voix 3 (Bascule, dite)",
+   "texte": "Et le téléphone du salon se remet à sonner.",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|voix 3 (Bascule, dite)",
+   "h": "91f4612e522a",
+   "id": "ec1c73d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-20 19:00",
+   "source": "brief:coiffeuse-appels-montpellier",
+   "champ": "voix 4 (Offre, dite)",
+   "texte": "Pour vous lancer, trente jours offerts, lien en bio.",
+   "cle": "2026-12-20 19:00|brief:coiffeuse-appels-montpellier|voix 4 (Offre, dite)",
+   "h": "d1f551fafaf4",
+   "id": "e20e8fc",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "brief:garagiste-swipe-appels-nantes",
+   "champ": "accroche A",
+   "texte": "Garagiste à Nantes, on fait défiler. On s'arrête sur votre fiche Google ?",
+   "cle": "2026-12-18 19:00|brief:garagiste-swipe-appels-nantes|accroche A",
+   "h": "37c0e92e254a",
+   "id": "e003119",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "brief:garagiste-swipe-appels-nantes",
+   "champ": "accroche B",
+   "texte": "Garagiste à Nantes, votre fiche Google donne envie d'appuyer sur Appeler ?",
+   "cle": "2026-12-18 19:00|brief:garagiste-swipe-appels-nantes|accroche B",
+   "h": "514fffc8c1ec",
+   "id": "ea0fc4d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "brief:garagiste-swipe-appels-nantes",
+   "champ": "voix 1 (Probleme, dite)",
+   "texte": "Sans nouvelles, on la passe.",
+   "cle": "2026-12-18 19:00|brief:garagiste-swipe-appels-nantes|voix 1 (Probleme, dite)",
+   "h": "607fd9877958",
+   "id": "eb0bb97",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "brief:garagiste-swipe-appels-nantes",
+   "champ": "voix 2 (Bascule, dite)",
+   "texte": "Pro en ligne publie votre atelier chaque semaine.",
+   "cle": "2026-12-18 19:00|brief:garagiste-swipe-appels-nantes|voix 2 (Bascule, dite)",
+   "h": "0df26bd5b110",
+   "id": "e5db416",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "brief:garagiste-swipe-appels-nantes",
+   "champ": "voix 3 (Bascule, dite)",
+   "texte": "Et là, le pouce s'arrête sur vous.",
+   "cle": "2026-12-18 19:00|brief:garagiste-swipe-appels-nantes|voix 3 (Bascule, dite)",
+   "h": "2337356a3915",
+   "id": "e2375e2",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-18 19:00",
+   "source": "brief:garagiste-swipe-appels-nantes",
+   "champ": "voix 4 (Offre, dite)",
+   "texte": "Trente jours offerts, lien dans la bio.",
+   "cle": "2026-12-18 19:00|brief:garagiste-swipe-appels-nantes|voix 4 (Offre, dite)",
+   "h": "c861b2b4fce9",
+   "id": "e24eb9b",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "brief:paysagiste-semaine-rennes",
+   "champ": "accroche A",
+   "texte": "Paysagiste à Rennes, le soir, votre *fiche Google* attend ?",
+   "cle": "2026-12-19 19:00|brief:paysagiste-semaine-rennes|accroche A",
+   "h": "f75eaed62c25",
+   "id": "e0d9667",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "brief:paysagiste-semaine-rennes",
+   "champ": "accroche B",
+   "texte": "Paysagiste à Rennes, vos soirées passent sur *Google* ?",
+   "cle": "2026-12-19 19:00|brief:paysagiste-semaine-rennes|accroche B",
+   "h": "da5181fee9a7",
+   "id": "e9c3a95",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "brief:paysagiste-semaine-rennes",
+   "champ": "voix 1 (Probleme, dite)",
+   "texte": "Un devis, un avis, et la soirée passe.",
+   "cle": "2026-12-19 19:00|brief:paysagiste-semaine-rennes|voix 1 (Probleme, dite)",
+   "h": "95a1fd0ce476",
+   "id": "eb108c8",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "brief:paysagiste-semaine-rennes",
+   "champ": "voix 2 (Bascule, dite)",
+   "texte": "Pro en ligne s'en occupe en journée.",
+   "cle": "2026-12-19 19:00|brief:paysagiste-semaine-rennes|voix 2 (Bascule, dite)",
+   "h": "e4f7f8418def",
+   "id": "e0974c9",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "brief:paysagiste-semaine-rennes",
+   "champ": "voix 3 (Bascule, dite)",
+   "texte": "Le soir, vous rangez les outils, c'est tout.",
+   "cle": "2026-12-19 19:00|brief:paysagiste-semaine-rennes|voix 3 (Bascule, dite)",
+   "h": "f340e4f3314c",
+   "id": "eab2ec0",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-19 19:00",
+   "source": "brief:paysagiste-semaine-rennes",
+   "champ": "voix 4 (Offre, dite)",
+   "texte": "Trente jours offerts, c'est dans le lien en bio.",
+   "cle": "2026-12-19 19:00|brief:paysagiste-semaine-rennes|voix 4 (Offre, dite)",
+   "h": "0fe1a86e591b",
+   "id": "e4e1a82",
+   "a_relire": true
+  }
+ ]
+}

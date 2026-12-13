@@ -9,7 +9,7 @@
  "lieu": "",
  "accroches": [
   "Votre place sur *Google* ?",
-  "Et vous, sur *Google* ?"
+  "Vous êtes où, sur *Google* ?"
  ],
  "accroches_dites": [
   "Auto-école à Tours, un futur élève trouve votre fiche Google ?",
@@ -18,7 +18,7 @@
  "voix": [
   {
    "scene": "Probleme",
-   "texte": "Il regarde les premières, rarement plus bas."
+   "texte": "Il regarde les premières fiches Google, rarement plus bas."
   },
   {
    "scene": "Bascule",
@@ -26,7 +26,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Et les familles du coin vous voient, vous.",
+   "texte": "Et les familles du coin voient une fiche Google vivante.",
    "ancre": 3.0
   },
   {

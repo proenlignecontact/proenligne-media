@@ -7,13 +7,13 @@
  "ambiance": 0,
  "entreprise": "",
  "accroches": [
-  "Garagiste à Nantes, on fait défiler. On s'arrête sur votre fiche Google ?",
+  "Garagiste à Nantes, on clique sur votre fiche Google ?",
   "Garagiste à Nantes, votre fiche Google donne envie d'appuyer sur Appeler ?"
  ],
  "voix": [
   {
    "scene": "Probleme",
-   "texte": "Sans nouvelles, on la passe."
+   "texte": "Une fiche Google sans photo récente, on la passe."
   },
   {
    "scene": "Bascule",

@@ -8,7 +8,7 @@
  "entreprise": "",
  "lieu": "",
  "accroches": [
-  "Paysagiste à Rennes, le soir, votre *fiche Google* attend ?",
+  "Paysagiste à Rennes, le soir, la *fiche Google* vous attend ?",
   "Paysagiste à Rennes, vos soirées passent sur *Google* ?"
  ],
  "voix": [
@@ -18,7 +18,7 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Pro en ligne s'en occupe en journée."
+   "texte": "Pro en ligne s'en occupe à votre place."
   },
   {
    "scene": "Bascule",
@@ -27,7 +27,7 @@
   },
   {
    "scene": "Offre",
-   "texte": "Trente jours offerts, c'est dans le lien en bio."
+   "texte": "Trente jours offerts, lien en bio."
   }
  ],
  "offre_ligne": "Le soir, *les outils rangés.*",

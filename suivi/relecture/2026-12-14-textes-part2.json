@@ -1,0 +1,709 @@
+{
+ "lundi": "2026-12-14",
+ "empreinte": "5186ccfa78604eea",
+ "nb": 70,
+ "nb_a_relire": 70,
+ "consigne": "Un verdict pour chaque élément a_relire=true (les autres sont du contexte déjà validé : verdict facultatif, mais à refuser s'ils contredisent un élément relu).",
+ "elements": [
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Chauffagiste, une mauvaise note sur votre fiche Google n'est pas grave en soi. La laisser sans réponse, c'est autre chose.",
+   "cle": "2026-12-16 13:00|plan|accroche",
+   "h": "c7471b078d5a",
+   "id": "ef03171",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une précision utile. Répondez sans donner de détails sur le logement ni sur le client, et proposez d'en parler par téléphone pour régler la situation.",
+   "cle": "2026-12-16 13:00|plan|premier_commentaire",
+   "h": "0305a815fc75",
+   "id": "e67bb0d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Chauffagiste, une mauvaise note sur votre fiche Google n'est pas grave en soi. La laisser sans réponse, c'est autre chose.\n\nAvant d'appeler un chauffagiste, le client ouvre sa fiche Google sur Google Maps et lit les avis, les horaires et vos réponses. En hiver, il lit aussi les avis mécontents, pour voir comment vous réagissez.\n\nTrois règles pour répondre.\n1. Remerciez le client et reconnaissez le froid qu'il a subi.\n2. Expliquez le délai en une phrase, sans vous justifier.\n3. Proposez un appel pour trouver une solution ensemble.\n\nUne réponse calme montre au futur client que vous ne laissez personne dans le froid.\n\nAvez-vous déjà répondu à un avis déçu sur votre fiche Google ?\n\n#FicheGoogle #Chauffagiste #Chauffage #ReferencementLocal #GoogleBusinessProfile",
+   "cle": "2026-12-16 13:00|plan|texte instagram",
+   "h": "1b37749f4c3d",
+   "id": "e39986e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel surtitre",
+   "texte": "Chauffagistes, un avis déçu sur votre fiche Google",
+   "cle": "2026-12-16 13:00|plan|visuel surtitre",
+   "h": "8649d559ff3e",
+   "id": "e296315",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel titre",
+   "texte": "Comment répondre à un client resté sans chauffage",
+   "cle": "2026-12-16 13:00|plan|visuel titre",
+   "h": "26db566342ed",
+   "id": "e201183",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel question",
+   "texte": "Avez-vous déjà répondu à un avis déçu ?",
+   "cle": "2026-12-16 13:00|plan|visuel question",
+   "h": "9f253a4c1cbf",
+   "id": "e8e1899",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel point 1",
+   "texte": "Remerciez le client et reconnaissez le froid qu'il a subi",
+   "cle": "2026-12-16 13:00|plan|visuel point 1",
+   "h": "33fccfa7ff5a",
+   "id": "eb63715",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel point 2",
+   "texte": "Expliquez le délai en une phrase, sans vous justifier",
+   "cle": "2026-12-16 13:00|plan|visuel point 2",
+   "h": "18e4371050e4",
+   "id": "ee9c2ff",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel point 3",
+   "texte": "Proposez un appel pour trouver une solution ensemble",
+   "cle": "2026-12-16 13:00|plan|visuel point 3",
+   "h": "0fbc272124d5",
+   "id": "e1fe336",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 titre",
+   "texte": "Reconnaître le froid",
+   "cle": "2026-12-16 13:00|plan|visuel slide 2 titre",
+   "h": "ba6f9fdebcb9",
+   "id": "ead5acd",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 texte",
+   "texte": "Un client sans chauffage a passé une mauvaise soirée. Le dire en une phrase calme souvent le ton.",
+   "cle": "2026-12-16 13:00|plan|visuel slide 2 texte",
+   "h": "fc31c383c1ce",
+   "id": "e12a4be",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 titre",
+   "texte": "Expliquer en une phrase",
+   "cle": "2026-12-16 13:00|plan|visuel slide 3 titre",
+   "h": "e9b300ac4660",
+   "id": "eb66132",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 texte",
+   "texte": "Une pièce en rupture, un pic d'appels. Une explication courte suffit, sans accuser personne.",
+   "cle": "2026-12-16 13:00|plan|visuel slide 3 texte",
+   "h": "050395b12bbc",
+   "id": "ee5d755",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 titre",
+   "texte": "Proposer un appel",
+   "cle": "2026-12-16 13:00|plan|visuel slide 4 titre",
+   "h": "a586ddab6e5f",
+   "id": "e959b33",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 texte",
+   "texte": "Le futur client qui lit la réponse voit un chauffagiste qui ne laisse personne dans le froid.",
+   "cle": "2026-12-16 13:00|plan|visuel slide 4 texte",
+   "h": "94e9f62dc528",
+   "id": "ea02b66",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 titre",
+   "texte": "Et vous ?",
+   "cle": "2026-12-16 13:00|plan|visuel slide 5 titre",
+   "h": "c8ebb01f5e9e",
+   "id": "ea936dd",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 texte",
+   "texte": "Comment répondez-vous aujourd'hui à un avis déçu sur votre fiche Google ?",
+   "cle": "2026-12-16 13:00|plan|visuel slide 5 texte",
+   "h": "bf0b17b14d64",
+   "id": "e3cc1b1",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?",
+   "cle": "2026-12-16 19:00|plan|accroche",
+   "h": "e795bfcc6cd9",
+   "id": "e6c97d7",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une idée de photo pour une auto-école. La voiture d'école propre, garée devant l'agence, avec un élève qui vient d'avoir son permis, s'il est d'accord.",
+   "cle": "2026-12-16 19:00|plan|premier_commentaire",
+   "h": "352de1b16656",
+   "id": "eac64c2",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "youtube_title",
+   "texte": "Auto-école à Tours, un futur élève tape votre ville sur Google. Il trouve votre fiche Google ?",
+   "cle": "2026-12-16 19:00|plan|youtube_title",
+   "h": "302ab2a8a248",
+   "id": "e3ad47f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Auto-école à Tours, que voit un futur élève sur votre fiche Google ?",
+   "cle": "2026-12-16 19:00|plan|tiktok_title",
+   "h": "2ecea07a981a",
+   "id": "ec84035",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?\nIl tape « auto-école Tours » et regarde les premières fiches Google. Rarement plus loin.\n\n#FicheGoogle #AutoEcole #Tours\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-16 19:00|plan|texte tiktok",
+   "h": "b731efa5d2da",
+   "id": "ea141de",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?\n\nUn futur élève, souvent avec ses parents, tape « auto-école Tours » sur son téléphone. Google lui montre des fiches Google, avec la note, les photos, les avis et l'itinéraire.\n\nIl regarde les premières, lit deux avis, et regarde les photos. Une voiture d'école, une salle de code, un moniteur souriant. S'il ne voit rien de tout ça, il passe à la suivante.\n\nAvez-vous déjà cherché « auto-école » et votre ville sur Google, comme le ferait un futur élève ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #AutoEcole #Permis #Tours #ReferencementLocal",
+   "cle": "2026-12-16 19:00|plan|texte instagram",
+   "h": "19811ff1daa8",
+   "id": "e656568",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "texte youtube",
+   "texte": "Auto-école à Tours, un futur élève tape votre ville sur Google. Il trouve votre fiche Google ?\n\nVotre fiche Google, c'est ce qui s'affiche quand on cherche « auto-école » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Les familles la regardent avant de pousser la porte.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nQue regardez-vous en premier sur la fiche Google d'une auto-école ?\n\n#FicheGoogle #AutoEcole #Tours",
+   "cle": "2026-12-16 19:00|plan|texte youtube",
+   "h": "893ce064114c",
+   "id": "e629a8d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "plan",
+   "champ": "texte facebook",
+   "texte": "« Maman, celle-là n'a même pas de photos. » Auto-école à Tours, que voit un futur élève sur votre fiche Google ?\n\nCherchez « auto-école » dans votre ville. Les encadrés avec une note, des photos et un itinéraire sont des fiches Google. Les parents les comparent avant d'inscrire leur enfant.\n\nUne fiche Google avec des photos récentes et des avis qui ont une réponse donne envie de passer. Une fiche Google sans photo fait hésiter.\n\nQuelle photo de votre auto-école aimeriez-vous qu'un parent voie en premier ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #AutoEcole #Permis #Tours #ReferencementLocal",
+   "cle": "2026-12-16 19:00|plan|texte facebook",
+   "h": "13f8db4cea66",
+   "id": "e86d326",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 12:30",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?",
+   "cle": "2026-12-17 12:30|plan|accroche",
+   "h": "59c008769bbe",
+   "id": "e8aeb87",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 12:30",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Regrouper les réponses aux avis sur un seul moment de la journée, par exemple à la pause de midi, libère souvent la soirée.",
+   "cle": "2026-12-17 12:30|plan|premier_commentaire",
+   "h": "37f666c489c1",
+   "id": "e1de9be",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 12:30",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?",
+   "cle": "2026-12-17 12:30|plan|tiktok_title",
+   "h": "59c008769bbe",
+   "id": "e0d5682",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 12:30",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?\nLes avis, les bons cadeaux, les photos des fêtes. Tout attend la fin de la journée.\n\n#FicheGoogle #Estheticienne #Bordeaux\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-17 12:30|plan|texte tiktok",
+   "h": "320c03107fca",
+   "id": "e94212b",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "La veille de Noël, une fuite sous l'évier. Le client ouvre Google Maps et regarde d'abord les horaires sur votre fiche Google.",
+   "cle": "2026-12-17 13:00|plan|accroche",
+   "h": "ba96c07f2a9d",
+   "id": "e54d8d4",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une précision pratique. Les horaires spéciaux se règlent jour par jour. Pensez aussi à la Saint-Sylvestre et au jour de l'An, souvent oubliés.",
+   "cle": "2026-12-17 13:00|plan|premier_commentaire",
+   "h": "51f1429a6b24",
+   "id": "edf150a",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "La veille de Noël, une fuite sous l'évier. Le client ouvre Google Maps et regarde d'abord les horaires sur votre fiche Google.\n\nVotre fiche Google, c'est ce qui s'affiche quand un client cherche « plombier » sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Pendant les fêtes, ce sont les horaires qu'il regarde en premier.\n\nVotre fiche Google permet d'indiquer des horaires spéciaux pour un jour férié. Le client voit tout de suite si vous intervenez. Et les jours où vous êtes fermé, vous n'êtes plus dérangé en plein repas de famille.\n\nVos horaires des fêtes sont-ils déjà sur votre fiche Google ? Oui, pas encore, ou vous ne saviez pas que c'était possible ?\n\n#FicheGoogle #Plombier #Plomberie #ReferencementLocal #GoogleBusinessProfile",
+   "cle": "2026-12-17 13:00|plan|texte instagram",
+   "h": "06adbc8a1f09",
+   "id": "e8cc1ee",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "texte linkedin",
+   "texte": "Pendant les fêtes, la fiche Google d'un plombier est souvent consultée pour une seule information, ses horaires.\nOr beaucoup d'entreprises affichent encore leurs horaires habituels.\n\nLa fiche Google, c'est l'encadré que Google affiche quand un particulier cherche « plombier » près de chez lui, avec la note, les avis, les horaires et le téléphone.\n\nGoogle permet d'y indiquer des horaires spéciaux pour un jour férié. C'est rapide, et cela change deux choses.\n\nLe client en urgence sait tout de suite si vous intervenez, et il appelle sans hésiter.\n\nVotre équipe ne reçoit plus d'appels les jours de fermeture, en plein repas de famille.\n\nC'est le genre de détail qu'une fiche Google suivie chaque semaine ne laisse pas passer. Proenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis.\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Rendez-vous sur la page Proenligne.\n\nVos horaires des fêtes sont-ils déjà indiqués sur votre fiche Google ?\n\n#FicheGoogle #GoogleBusinessProfile #ReferencementLocal #Plombier #Artisanat",
+   "cle": "2026-12-17 13:00|plan|texte linkedin",
+   "h": "27de5da3c61f",
+   "id": "e755983",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel surtitre",
+   "texte": "Plombiers, le petit sondage des fêtes",
+   "cle": "2026-12-17 13:00|plan|visuel surtitre",
+   "h": "bfbca0a3972b",
+   "id": "e5e5a09",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel titre",
+   "texte": "Vos horaires des fêtes sont-ils sur votre fiche Google ?",
+   "cle": "2026-12-17 13:00|plan|visuel titre",
+   "h": "ca926460afe7",
+   "id": "e4b07eb",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel question",
+   "texte": "Et vous, quelle réponse choisissez-vous ?",
+   "cle": "2026-12-17 13:00|plan|visuel question",
+   "h": "48fd04698573",
+   "id": "eaef851",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel réponse 1",
+   "texte": "Oui, ils sont déjà à jour",
+   "cle": "2026-12-17 13:00|plan|visuel réponse 1",
+   "h": "97b8d6dd0bbc",
+   "id": "ef84d4a",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel réponse 2",
+   "texte": "Pas encore, je le fais cette semaine",
+   "cle": "2026-12-17 13:00|plan|visuel réponse 2",
+   "h": "c50a38d3bc98",
+   "id": "e970b09",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel réponse 3",
+   "texte": "Je ne savais pas que c'était possible",
+   "cle": "2026-12-17 13:00|plan|visuel réponse 3",
+   "h": "209a59432ce7",
+   "id": "e18e70e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 titre",
+   "texte": "Des horaires spéciaux existent",
+   "cle": "2026-12-17 13:00|plan|visuel slide 2 titre",
+   "h": "860b3ca1fd06",
+   "id": "eedd854",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 2 texte",
+   "texte": "Sur votre fiche Google, vous pouvez indiquer des horaires différents pour un jour férié précis.",
+   "cle": "2026-12-17 13:00|plan|visuel slide 2 texte",
+   "h": "61bf4fd5d0d1",
+   "id": "e1b6b7f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 titre",
+   "texte": "Le client les voit tout de suite",
+   "cle": "2026-12-17 13:00|plan|visuel slide 3 titre",
+   "h": "02b2cb4835cb",
+   "id": "e5edf66",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 3 texte",
+   "texte": "Il sait avant d'appeler si vous intervenez à Noël ou s'il doit chercher ailleurs.",
+   "cle": "2026-12-17 13:00|plan|visuel slide 3 texte",
+   "h": "3fd66d8c5264",
+   "id": "eb738a6",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 titre",
+   "texte": "Moins d'appels pour rien",
+   "cle": "2026-12-17 13:00|plan|visuel slide 4 titre",
+   "h": "951eea5f0383",
+   "id": "e26c0f7",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 4 texte",
+   "texte": "Les jours de fermeture, vous n'êtes plus dérangé en plein repas de famille.",
+   "cle": "2026-12-17 13:00|plan|visuel slide 4 texte",
+   "h": "c2d8ab2c46b0",
+   "id": "e34008f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 titre",
+   "texte": "À vous de répondre",
+   "cle": "2026-12-17 13:00|plan|visuel slide 5 titre",
+   "h": "2d6aed026724",
+   "id": "eb21170",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 13:00",
+   "source": "plan",
+   "champ": "visuel slide 5 texte",
+   "texte": "Oui, pas encore, ou vous ne saviez pas ? Dites-le en commentaire.",
+   "cle": "2026-12-17 13:00|plan|visuel slide 5 texte",
+   "h": "569e852914b6",
+   "id": "eff0f69",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "accroche",
+   "texte": "Boulangerie à Quimper, pendant que vous êtes au fournil, celle d'en face montre sa vitrine de Noël sur sa fiche Google.",
+   "cle": "2026-12-17 19:00|plan|accroche",
+   "h": "f77ab79840c0",
+   "id": "e0874db",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "premier_commentaire",
+   "texte": "Une photo qui marche bien en décembre. La vitrine décorée prise de l'extérieur à la tombée de la nuit, lumières allumées, sans reflet sur la vitre.",
+   "cle": "2026-12-17 19:00|plan|premier_commentaire",
+   "h": "decc899cda14",
+   "id": "e44eb46",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "youtube_title",
+   "texte": "Boulangerie à Quimper, celle d'en face montre sa vitrine de Noël sur sa fiche Google",
+   "cle": "2026-12-17 19:00|plan|youtube_title",
+   "h": "578be52753a1",
+   "id": "edde75e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "tiktok_title",
+   "texte": "Boulangerie à Quimper, celle d'en face montre sa vitrine sur sa fiche Google",
+   "cle": "2026-12-17 19:00|plan|tiktok_title",
+   "h": "8e0ffbe0cd39",
+   "id": "e178f54",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "texte tiktok",
+   "texte": "Boulangerie à Quimper, pendant que vous êtes au fournil, celle d'en face montre sa vitrine de Noël sur sa fiche Google.\nLe client qui cherche une boulangerie sur Google Maps passe la porte de celle qui donne envie.\n\n#FicheGoogle #Boulangerie #Quimper\n\nAbonnez-vous pour voir les autres métiers et leur fiche Google. 30 jours offerts, lien en bio.",
+   "cle": "2026-12-17 19:00|plan|texte tiktok",
+   "h": "b9b9901a30ff",
+   "id": "ef7a78e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "texte instagram",
+   "texte": "Boulangerie à Quimper, pendant que vous êtes au fournil, celle d'en face montre sa vitrine de Noël sur sa fiche Google.\n\nSur Google Maps, chaque boulangerie a sa fiche Google, avec la note, les horaires, les photos et l'itinéraire. Avant Noël, on la regarde pour savoir où trouver une belle bûche ou un pain spécial.\n\nVous êtes au fournil dès l'aube, sans une minute pour les photos. En face, la vitrine décorée est déjà sur Google, avec les horaires des fêtes.\n\nLe client ne goûte pas avant de choisir. Il regarde, puis il prend l'itinéraire.\n\nQuelle photo de votre boutique montreriez-vous cette semaine sur votre fiche Google ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Boulangerie #Boulanger #Quimper #ReferencementLocal",
+   "cle": "2026-12-17 19:00|plan|texte instagram",
+   "h": "2f0eed89343e",
+   "id": "e0a4477",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "texte youtube",
+   "texte": "Boulangerie à Quimper, celle d'en face montre sa vitrine de Noël sur sa fiche Google.\n\nQuand on tape « boulangerie près de moi », Google affiche des fiches Google avec photos, avis et horaires. La vôtre en fait partie, juste à côté de celles de vos concurrents.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, pendant que vous êtes au fournil.\n\nQu'est-ce qui vous donne envie d'entrer dans une boulangerie que vous ne connaissez pas ?\n\n#FicheGoogle #Boulangerie #Quimper",
+   "cle": "2026-12-17 19:00|plan|texte youtube",
+   "h": "e993c22376e5",
+   "id": "e5c8914",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "plan",
+   "champ": "texte facebook",
+   "texte": "Boulangerie à Quimper, pendant que vous êtes au fournil, celle d'en face montre sa vitrine de Noël sur sa fiche Google.\n\nLa fiche Google, c'est la vitrine que Google montre à votre place, avec vos photos, vos avis, vos horaires et l'itinéraire jusqu'à la boutique. Avant les fêtes, elle compte autant que la vraie.\n\nUne photo de la vitrine décorée, les horaires des fêtes, une réponse aux derniers avis. Le client sait où aller avant même de sortir.\n\nVotre vitrine de Noël est-elle déjà visible sur votre fiche Google ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Boulangerie #Boulanger #Quimper #ReferencementLocal",
+   "cle": "2026-12-17 19:00|plan|texte facebook",
+   "h": "4f380d536891",
+   "id": "e6af40a",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "accroche A",
+   "texte": "Votre place sur *Google* ?",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|accroche A",
+   "h": "c92f32690b8e",
+   "id": "e11d719",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "accroche B",
+   "texte": "Et vous, sur *Google* ?",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|accroche B",
+   "h": "d852e930ee9a",
+   "id": "e0afc52",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "accroche dite A",
+   "texte": "Auto-école à Tours, un futur élève trouve votre fiche Google ?",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|accroche dite A",
+   "h": "da2622e00a1f",
+   "id": "e4c4913",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "accroche dite B",
+   "texte": "Auto-école à Tours, à quelle place un élève voit votre fiche Google ?",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|accroche dite B",
+   "h": "bd14f442d0dd",
+   "id": "e9fc05b",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "voix 1 (Probleme, dite)",
+   "texte": "Il regarde les premières, rarement plus bas.",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|voix 1 (Probleme, dite)",
+   "h": "7e5d0e463749",
+   "id": "e829919",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "voix 2 (Bascule, dite)",
+   "texte": "Pro en ligne fait vivre votre fiche Google chaque semaine.",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|voix 2 (Bascule, dite)",
+   "h": "8369b00ec78d",
+   "id": "ec76492",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "voix 3 (Bascule, dite)",
+   "texte": "Et les familles du coin vous voient, vous.",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|voix 3 (Bascule, dite)",
+   "h": "d1434cc14b57",
+   "id": "e82670f",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-16 19:00",
+   "source": "brief:autoecole-classement-tours",
+   "champ": "voix 4 (Offre, dite)",
+   "texte": "Trente jours offerts pour essayer, lien en bio.",
+   "cle": "2026-12-16 19:00|brief:autoecole-classement-tours|voix 4 (Offre, dite)",
+   "h": "ffc66ac21315",
+   "id": "e32df70",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "accroche A",
+   "texte": "Boulangerie à Quimper, sa vitrine de Noël est sur *Google*.",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|accroche A",
+   "h": "ca5b010a83a2",
+   "id": "ea31c39",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "accroche B",
+   "texte": "Boulangerie à Quimper, l'autre est sur *Google*. Et vous ?",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|accroche B",
+   "h": "8b2627d4ee5d",
+   "id": "edbd737",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "valeur",
+   "texte": "Celle d'en face",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|valeur",
+   "h": "111f4e1b1f07",
+   "id": "e5a37d2",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "voix 1 (Probleme, dite)",
+   "texte": "En face, la vitrine est déjà sur Google.",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|voix 1 (Probleme, dite)",
+   "h": "d8cb1e87a66e",
+   "id": "e6a730e",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "voix 2 (Bascule, dite)",
+   "texte": "Pro en ligne montre votre boutique chaque lundi.",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|voix 2 (Bascule, dite)",
+   "h": "9069c456c9c8",
+   "id": "eaf9859",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "voix 3 (Bascule, dite)",
+   "texte": "Et cette fois, c'est chez vous qu'on entre.",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|voix 3 (Bascule, dite)",
+   "h": "a257c203dc7e",
+   "id": "e589e3d",
+   "a_relire": true
+  },
+  {
+   "ref": "2026-12-17 19:00",
+   "source": "brief:boulangerie-concurrent-quimper",
+   "champ": "voix 4 (Offre, dite)",
+   "texte": "Trente jours offerts, voyez le lien en bio.",
+   "cle": "2026-12-17 19:00|brief:boulangerie-concurrent-quimper|voix 4 (Offre, dite)",
+   "h": "364cc68c829c",
+   "id": "e6fb906",
+   "a_relire": true
+  }
+ ]
+}

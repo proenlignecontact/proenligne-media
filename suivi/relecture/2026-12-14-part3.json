@@ -1,0 +1,423 @@
+{
+ "empreinte": "5186ccfa78604eea",
+ "verdicts": [
+  {
+   "id": "ef73532",
+   "verdict": "ok"
+  },
+  {
+   "id": "e160cc6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e7768e4",
+   "verdict": "ok"
+  },
+  {
+   "id": "eabd741",
+   "verdict": "ok"
+  },
+  {
+   "id": "e66c846",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea11622",
+   "verdict": "ok"
+  },
+  {
+   "id": "e602bcb",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebeadc0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e890f59",
+   "verdict": "ok"
+  },
+  {
+   "id": "e505eb9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e55c43e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5bfbc5",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb4a906",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2037d1",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9ccae0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2295f4",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4d2c69",
+   "verdict": "ok"
+  },
+  {
+   "id": "e38dd00",
+   "verdict": "ok"
+  },
+  {
+   "id": "e240d6a",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea7810e",
+   "verdict": "refuse",
+   "motif": "Critère 1, « Garagiste à Nantes, en panne » se lit comme si le garagiste était en panne, il faut relire pour comprendre que c'est le conducteur.",
+   "proposition": "Garagiste à Nantes, un conducteur en panne fait défiler les fiches Google. Quel garage appelle-t-il ?"
+  },
+  {
+   "id": "ecbf741",
+   "verdict": "ok"
+  },
+  {
+   "id": "e91b056",
+   "verdict": "refuse",
+   "motif": "Critère 1, « Même note, mais une seule fiche Google montre l'atelier cette semaine » est une ellipse sans verbe principal, on ne sait pas de quelle note il s'agit.",
+   "proposition": "Garagiste à Nantes, une voiture refuse de démarrer. Le conducteur fait défiler les fiches Google des garages sur Google Maps et appelle celle qui a l'air active.\nLes notes se ressemblent, mais une seule fiche Google montre l'atelier cette semaine.\n\n#FicheGoogle #Garagiste #Nantes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio."
+  },
+  {
+   "id": "e3450a9",
+   "verdict": "ok"
+  },
+  {
+   "id": "e39c8da",
+   "verdict": "refuse",
+   "motif": "Critère 1, la première ligne « Garagiste à Nantes, en panne, le conducteur… » laisse croire que c'est le garagiste qui est en panne.",
+   "proposition": "Garagiste à Nantes, un conducteur en panne fait défiler les fiches Google. Quel garage appelle-t-il ?\n\nSur Google Maps, chaque garage a sa fiche Google, avec la note, les photos, les horaires et le bouton Appeler. En panne, on ne lit pas tout. On fait défiler, et on appelle celle qui rassure.\n\nProenligne montre votre atelier le lundi, publie une actualité le jeudi, et répond à chaque avis.\n\nVotre fiche Google donne-t-elle envie d'appuyer sur Appeler ?\n\n#FicheGoogle #Garagiste #Nantes"
+  },
+  {
+   "id": "ea88b89",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef2d0b9",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb3e716",
+   "verdict": "refuse",
+   "motif": "Critère 1, la deuxième phrase « Les horaires des fêtes et la date limite pour commander, avec une photo de la vitrine. » n'a pas de verbe.",
+   "proposition": "Une idée de publication utile pendant tout décembre. Indiquez vos horaires des fêtes et la date limite pour commander, avec une photo de la vitrine."
+  },
+  {
+   "id": "e0632e8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e498af2",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec564e5",
+   "verdict": "refuse",
+   "motif": "Critère 1, la première phrase « Une fiche Google oubliée, puis une fiche Google qui vit chaque semaine. » n'a pas de verbe principal, et « Entre les deux » reste flou.",
+   "proposition": "Une fiche Google oubliée peut revivre chaque semaine. Proenligne s'en occupe à votre place."
+  },
+  {
+   "id": "e5f5548",
+   "verdict": "refuse",
+   "motif": "Critère 12, le premier commentaire redit le texte et la slide 4 (validation des réponses aux avis négatifs) au lieu d'apporter une information nouvelle.",
+   "proposition": "Une astuce en attendant. Vérifiez que vos horaires des fêtes sont à jour sur votre fiche Google, les clients les regardent avant de se déplacer. 30 jours offerts, le lien est en bio."
+  },
+  {
+   "id": "ec1d33f",
+   "verdict": "refuse",
+   "motif": "Critère 1, l'ouverture « Une fiche Google oubliée, puis une fiche Google qui vit chaque semaine. » est une phrase sans verbe principal (et elle doit rester identique à l'accroche corrigée).",
+   "proposition": "Une fiche Google oubliée peut revivre chaque semaine. Proenligne s'en occupe à votre place.\n\nVotre fiche Google, c'est ce que voient vos clients quand ils cherchent votre métier sur Google ou Google Maps, avec vos photos, vos avis et vos horaires. Une fiche Google oubliée fait douter. Une fiche Google active rassure.\n\nAvec Proenligne\n✅ une photo de votre travail paraît chaque lundi\n✅ une publication est faite le jeudi\n✅ chaque avis reçoit une réponse, et vous validez celles aux avis négatifs\n\nEssayez Proenligne gratuitement, 30 jours offerts, sans engagement. Lien en bio.\n\n#FicheGoogle #Artisan #Commercant #ReferencementLocal #GoogleBusinessProfile"
+  },
+  {
+   "id": "e68de91",
+   "verdict": "ok"
+  },
+  {
+   "id": "e68dbd8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e09b704",
+   "verdict": "ok"
+  },
+  {
+   "id": "e6782e7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e34198c",
+   "verdict": "ok"
+  },
+  {
+   "id": "efb0bbb",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef44145",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5618a7",
+   "verdict": "ok"
+  },
+  {
+   "id": "e9f3939",
+   "verdict": "ok"
+  },
+  {
+   "id": "e307e9e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e775f16",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb71b51",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1990bb",
+   "verdict": "ok"
+  },
+  {
+   "id": "e30b307",
+   "verdict": "ok"
+  },
+  {
+   "id": "e821315",
+   "verdict": "ok"
+  },
+  {
+   "id": "e33904d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e19e181",
+   "verdict": "ok"
+  },
+  {
+   "id": "ecd1460",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4d68de",
+   "verdict": "ok"
+  },
+  {
+   "id": "e339f02",
+   "verdict": "ok"
+  },
+  {
+   "id": "e28e803",
+   "verdict": "refuse",
+   "motif": "Critère 3, « en journée » présente comme un trait du service une précision qui ne figure pas dans les règles éditoriales (seuls photo le lundi, publication le jeudi, réponse à chaque avis, validation des avis négatifs).",
+   "proposition": "Paysagiste à Rennes, combien de soirées donnez-vous à votre fiche Google ?\n\nVotre fiche Google présente votre entreprise sur Google et Google Maps, avec vos photos de jardins, vos avis et votre numéro. La garder à jour prend du temps, souvent pris le soir.\n\nProenligne publie une photo le lundi, une publication le jeudi, et répond à chaque avis, à votre place.\n\nÀ quelle heure posez-vous vraiment les outils le soir ?\n\n#FicheGoogle #Paysagiste #Rennes"
+  },
+  {
+   "id": "e1ff179",
+   "verdict": "ok"
+  },
+  {
+   "id": "ebc642e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e16a660",
+   "verdict": "refuse",
+   "motif": "Critère 12, le premier commentaire redit mot pour mot la slide 4 (un merci, une explication en une phrase, une proposition d'en reparler) au lieu d'apporter un complément.",
+   "proposition": "Une précision utile. Dans votre réponse à un avis négatif, restez sur les faits de l'intervention et ne donnez aucun détail personnel sur le client."
+  },
+  {
+   "id": "ed35efa",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4b0e6b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e29e8ab",
+   "verdict": "ok"
+  },
+  {
+   "id": "e3daac3",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb55601",
+   "verdict": "refuse",
+   "motif": "Critère 10, « aucun avis répondu » est incorrect, on répond à un avis, un avis ne peut pas être « répondu ».",
+   "proposition": "A. Mieux notée, avis sans réponse"
+  },
+  {
+   "id": "ede85f1",
+   "verdict": "ok"
+  },
+  {
+   "id": "e54f90f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2001be",
+   "verdict": "ok"
+  },
+  {
+   "id": "e398e9a",
+   "verdict": "ok"
+  },
+  {
+   "id": "e93211d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4bb9c3",
+   "verdict": "ok"
+  },
+  {
+   "id": "ef98a3f",
+   "verdict": "ok"
+  },
+  {
+   "id": "e748c1a",
+   "verdict": "ok"
+  },
+  {
+   "id": "e813c09",
+   "verdict": "ok"
+  },
+  {
+   "id": "e23b270",
+   "verdict": "ok"
+  },
+  {
+   "id": "eaaa85e",
+   "verdict": "ok"
+  },
+  {
+   "id": "e05b597",
+   "verdict": "ok"
+  },
+  {
+   "id": "e1e16eb",
+   "verdict": "ok"
+  },
+  {
+   "id": "eca0701",
+   "verdict": "ok"
+  },
+  {
+   "id": "ea05b66",
+   "verdict": "refuse",
+   "motif": "Critère 1, « Des coupes de la semaine, un balayage réussi, un avis remercié, elle appelle. » et la phrase suivante sont des enchaînements de noms sans verbe qui se lisent mal à voix haute.",
+   "proposition": "« Celui-là montre ses coupes, j'appelle. » Coiffeuse à Montpellier, votre fiche Google donne-t-elle envie de prendre rendez-vous ?\n\nAvant les fêtes, une cliente cherche « coiffeur » sur Google Maps. Elle tombe sur des fiches Google, avec la note, les photos et le bouton Appeler.\n\nElle fait défiler les photos. Si elle voit des coupes de la semaine, un balayage réussi et des avis qui ont une réponse, elle appelle. Si elle ne voit qu'une devanture et deux photos anciennes, elle passe au salon suivant.\n\nQue voit une nouvelle cliente en premier sur votre fiche Google, vos coupes ou votre devanture ?\n\n30 jours offerts, lien en bio.\n\n#FicheGoogle #Coiffeuse #Coiffure #Montpellier #ReferencementLocal"
+  },
+  {
+   "id": "e225c20",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4a6654",
+   "verdict": "ok"
+  },
+  {
+   "id": "e20cbd6",
+   "verdict": "ok"
+  },
+  {
+   "id": "e480090",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0325a8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5a4498",
+   "verdict": "ok"
+  },
+  {
+   "id": "e5ef6f6",
+   "verdict": "ok"
+  },
+  {
+   "id": "ec1c73d",
+   "verdict": "ok"
+  },
+  {
+   "id": "e20e8fc",
+   "verdict": "ok"
+  },
+  {
+   "id": "e003119",
+   "verdict": "refuse",
+   "motif": "Critère 1, « on fait défiler » n'a pas de complément, on ne sait pas qui fait défiler quoi en lisant l'accroche seule (elle dépasse aussi les 60 caractères affichables).",
+   "proposition": "Garagiste à Nantes, on clique sur votre fiche Google ?"
+  },
+  {
+   "id": "ea0fc4d",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb0bb97",
+   "verdict": "refuse",
+   "motif": "Critère 1, à l'oral, « Sans nouvelles, on la passe » est une ellipse obscure, on ne sait ni ce qu'est « la » ni de quelles nouvelles il s'agit.",
+   "proposition": "Une fiche Google sans photo récente, on la passe."
+  },
+  {
+   "id": "e5db416",
+   "verdict": "ok"
+  },
+  {
+   "id": "e2375e2",
+   "verdict": "ok"
+  },
+  {
+   "id": "e24eb9b",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0d9667",
+   "verdict": "refuse",
+   "motif": "Critère 10, « votre fiche Google attend ? » manque son complément, on attend « vous attend » (le texte du post dit d'ailleurs « vous attend »).",
+   "proposition": "Paysagiste à Rennes, le soir, la *fiche Google* vous attend ?"
+  },
+  {
+   "id": "e9c3a95",
+   "verdict": "ok"
+  },
+  {
+   "id": "eb108c8",
+   "verdict": "ok"
+  },
+  {
+   "id": "e0974c9",
+   "verdict": "refuse",
+   "motif": "Critère 3, « en journée » est un trait du service qui ne figure pas dans les règles éditoriales.",
+   "proposition": "Pro en ligne s'en occupe à votre place."
+  },
+  {
+   "id": "eab2ec0",
+   "verdict": "ok"
+  },
+  {
+   "id": "e4e1a82",
+   "verdict": "ok"
+  }
+ ]
+}

@@ -286,6 +286,20 @@ def T(date, nom, champ, val):
 
 
 # ───────── Corrections (vérificateur et relecture) ─────────
+# ───────── Corrections après la relecture, passe 1 ─────────
+P1 = json.load(open(os.path.join(ICI, '_props_2026-12-14_p1.json'), encoding='utf-8'))
+for _id, (_d, _n, _ch) in {
+    'eb25263': (M, '13:00', 'textes.linkedin'), 'ef8871b': (M, '19:00', 'tiktok_title'), 'e7cd94d': (M, '19:00', 'textes.tiktok'),
+    'eacdf27': (M, '19:00', 'textes.instagram'), 'e48de53': (M, '19:00', 'textes.facebook'), 'e39986e': (ME, '13:00', 'textes.instagram'),
+    'e12a4be': (ME, '13:00', 'visuel.slides.1.texte'), 'ee5d755': (ME, '13:00', 'visuel.slides.2.texte'), 'eac64c2': (ME, '19:00', 'premier_commentaire'),
+    'e94212b': (J, '12:30', 'textes.tiktok'), 'e8cc1ee': (J, '13:00', 'textes.instagram'), 'e755983': (J, '13:00', 'textes.linkedin'),
+    'e34008f': (J, '13:00', 'visuel.slides.2.texte'), 'e44eb46': (J, '19:00', 'premier_commentaire'), 'e6af40a': (J, '19:00', 'textes.facebook'),
+    'ea7810e': (V, '19:00', 'youtube_title'), 'e91b056': (V, '19:00', 'textes.tiktok'), 'e39c8da': (V, '19:00', 'textes.youtube'),
+    'eb3e716': (S, '12:30', 'premier_commentaire'), 'ec564e5': (S, '13:00', 'accroche'), 'e5f5548': (S, '13:00', 'premier_commentaire'),
+    'ec1d33f': (S, '13:00', 'textes.instagram'), 'e28e803': (S, '19:00', 'textes.youtube'), 'e16a660': (D, '13:00', 'premier_commentaire'),
+    'eb55601': (D, '13:00', 'visuel.reponses.0'), 'ea05b66': (D, '19:00', 'textes.instagram'),
+}.items():
+    T(_d, _n, _ch, P1[_id])
 #CORR
 
 C.sort(key=lambda c: (c['date'], c['creneau_nominal']))

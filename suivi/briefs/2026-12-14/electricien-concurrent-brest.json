@@ -7,8 +7,8 @@
  "ambiance": 2,
  "valeur": "Votre voisin",
  "accroches": [
-  "Électricien à Brest, sa *fiche Google* vit. Et la vôtre ?",
-  "Électricien à Brest, il montre ses chantiers sur *Google*."
+  "Électricien à Brest, le voisin a une *fiche Google* vivante.",
+  "Électricien à Brest, votre voisin a des photos sur *Google*."
  ],
  "voix": [
   {
@@ -17,11 +17,11 @@
   },
   {
    "scene": "Bascule",
-   "texte": "Pro en ligne fait vivre votre fiche Google aussi."
+   "texte": "Avec Pro en ligne, votre fiche Google vit aussi."
   },
   {
    "scene": "Bascule",
-   "texte": "Et ce matin, c'est vous qu'on appelle.",
+   "texte": "Et ce matin, le client voit vos chantiers.",
    "ancre": 3.0
   },
   {
