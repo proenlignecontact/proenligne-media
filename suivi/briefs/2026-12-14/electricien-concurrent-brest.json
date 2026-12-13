@@ -1,0 +1,35 @@
+{
+ "slug": "electricien-concurrent-brest",
+ "moteur": "cinetique",
+ "angle": "Face au concurrent",
+ "metier": "électricien",
+ "ville": "Brest",
+ "ambiance": 2,
+ "valeur": "Votre voisin",
+ "accroches": [
+  "Électricien à Brest, sa *fiche Google* vit. Et la vôtre ?",
+  "Électricien à Brest, il montre ses chantiers sur *Google*."
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Même note, mais lui montre ses chantiers."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne fait vivre votre fiche Google aussi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et ce matin, c'est vous qu'on appelle.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, le lien est en bio."
+  }
+ ],
+ "offre_ligne": "Vos chantiers, *sous les yeux.*",
+ "musique": true,
+ "audio_src": {}
+}

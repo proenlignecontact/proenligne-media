@@ -1,0 +1,35 @@
+{
+ "slug": "boulangerie-concurrent-quimper",
+ "moteur": "cinetique",
+ "angle": "Face au concurrent",
+ "metier": "boulangerie",
+ "ville": "Quimper",
+ "ambiance": 2,
+ "valeur": "Celle d'en face",
+ "accroches": [
+  "Boulangerie à Quimper, sa vitrine de Noël est sur *Google*.",
+  "Boulangerie à Quimper, l'autre est sur *Google*. Et vous ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "En face, la vitrine est déjà sur Google."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne montre votre boutique chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et cette fois, c'est chez vous qu'on entre.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, voyez le lien en bio."
+  }
+ ],
+ "offre_ligne": "Votre vitrine, *aussi sur Google.*",
+ "musique": true,
+ "audio_src": {}
+}

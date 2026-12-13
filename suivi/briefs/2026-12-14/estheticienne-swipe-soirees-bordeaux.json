@@ -1,0 +1,35 @@
+{
+ "slug": "estheticienne-swipe-soirees-bordeaux",
+ "moteur": "swipe",
+ "angle": "Du temps libre",
+ "metier": "esthéticienne",
+ "ville": "Bordeaux",
+ "ambiance": 0,
+ "entreprise": "",
+ "accroches": [
+  "Esthéticienne à Bordeaux, vos soirées passent sur votre fiche Google ?",
+  "Esthéticienne à Bordeaux, votre fiche Google vous attend après le dernier soin ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Chaque soir, les avis et les photos."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne s'en charge pendant que vous travaillez."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et votre soirée redevient la vôtre.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Le lien est en bio, trente jours offerts."
+  }
+ ],
+ "offre_ligne": "Vos soirées, *rien qu'à vous.*",
+ "musique": true,
+ "audio_src": {}
+}

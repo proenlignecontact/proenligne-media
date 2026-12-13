@@ -1,0 +1,58 @@
+[
+ {
+  "date": "2026-12-14",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "electricien",
+  "ville": "Brest",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-15",
+  "moteur": "swipe",
+  "angle": "Du temps libre",
+  "metier": "estheticienne",
+  "ville": "Bordeaux",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-16",
+  "moteur": "plan-sequence",
+  "angle": "Plus de clients",
+  "metier": "autoecole",
+  "ville": "Tours",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-17",
+  "moteur": "cinetique",
+  "angle": "Face au concurrent",
+  "metier": "boulangerie",
+  "ville": "Quimper",
+  "ambiance": 2
+ },
+ {
+  "date": "2026-12-18",
+  "moteur": "swipe",
+  "angle": "Plus d'appels",
+  "metier": "garage",
+  "ville": "Nantes",
+  "ambiance": 0
+ },
+ {
+  "date": "2026-12-19",
+  "moteur": "plan-sequence",
+  "angle": "Du temps libre",
+  "metier": "paysagiste",
+  "ville": "Rennes",
+  "ambiance": 1
+ },
+ {
+  "date": "2026-12-20",
+  "moteur": "cinetique",
+  "angle": "Plus d'appels",
+  "metier": "coiffeur",
+  "ville": "Montpellier",
+  "ambiance": 2
+ }
+]

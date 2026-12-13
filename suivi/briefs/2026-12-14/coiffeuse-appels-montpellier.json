@@ -1,0 +1,35 @@
+{
+ "slug": "coiffeuse-appels-montpellier",
+ "moteur": "cinetique",
+ "angle": "Plus d'appels",
+ "metier": "coiffeuse",
+ "ville": "Montpellier",
+ "ambiance": 2,
+ "valeur": "1",
+ "accroches": [
+  "Coiffeuse à Montpellier, on vous appelle grâce à *Google* ?",
+  "Coiffeuse à Montpellier, vos coupes se voient sur *Google* ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Avant d'appeler, on regarde vos coupes."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne montre votre travail chaque lundi."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et le téléphone du salon se remet à sonner.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Pour vous lancer, trente jours offerts, lien en bio."
+  }
+ ],
+ "offre_ligne": "Vos coupes *font appeler.*",
+ "musique": true,
+ "audio_src": {}
+}

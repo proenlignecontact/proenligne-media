@@ -1,0 +1,35 @@
+{
+ "slug": "garagiste-swipe-appels-nantes",
+ "moteur": "swipe",
+ "angle": "Plus d'appels",
+ "metier": "garagiste",
+ "ville": "Nantes",
+ "ambiance": 0,
+ "entreprise": "",
+ "accroches": [
+  "Garagiste à Nantes, on fait défiler. On s'arrête sur votre fiche Google ?",
+  "Garagiste à Nantes, votre fiche Google donne envie d'appuyer sur Appeler ?"
+ ],
+ "voix": [
+  {
+   "scene": "Probleme",
+   "texte": "Sans nouvelles, on la passe."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Pro en ligne publie votre atelier chaque semaine."
+  },
+  {
+   "scene": "Bascule",
+   "texte": "Et là, le pouce s'arrête sur vous.",
+   "ancre": 3.0
+  },
+  {
+   "scene": "Offre",
+   "texte": "Trente jours offerts, lien dans la bio."
+  }
+ ],
+ "offre_ligne": "Le pouce *s'arrête chez vous.*",
+ "musique": true,
+ "audio_src": {}
+}
