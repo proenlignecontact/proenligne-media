@@ -30,5 +30,11 @@
   }
  ],
  "offre_ligne": "Des avis répondus, *un client rassuré.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/EwZZ5I3qvRFJx5HSMk1u/qsx3NfYWOwFEHuqjHhWy/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bwarmly%5D%20Serrur_2026-12-13T12%3A31%3A19.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bwarmly%255D%2520Serrur_2026-12-13T12%253A31%253A19.mp3&Expires=1797174000&KeyName=assets-cdn-key-1&Signature=-1lsHVRVlu7wY2PPH233qItp-CE=",
+   "duree": 13.52
+  }
+ }
 }

@@ -30,5 +30,11 @@
   }
  ],
  "offre_ligne": "Votre atelier publié, *soirées à vous.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/cBDrmUeR8scvT2mqFGGK/L8hz3PSLdu23KWy4Zji4/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bwarmly%5D%20Cordon_2026-12-13T12%3A31%3A42.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bwarmly%255D%2520Cordon_2026-12-13T12%253A31%253A42.mp3&Expires=1797174000&KeyName=assets-cdn-key-1&Signature=gni0xFl_gP8KckxxLOJs5A3x6o4=",
+   "duree": 14.48
+  }
+ }
 }

@@ -31,5 +31,11 @@
   }
  ],
  "offre_ligne": "Vos huîtres de fêtes, *vues sur Google.*",
- "musique": true
+ "musique": true,
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/PqRvLFQE8jSkdWVwamLg/TVhW1zr1E8zFpE04hHEc/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v4_%5Bcurious%5D%20Poiss_2026-12-13T12%3A31%3A38.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v4_%255Bcurious%255D%2520Poiss_2026-12-13T12%253A31%253A38.mp3&Expires=1797174000&KeyName=assets-cdn-key-1&Signature=q2WteIKSZ1od6UJHpQA7uQt_Wj0=",
+   "duree": 13.36
+  }
+ }
 }
