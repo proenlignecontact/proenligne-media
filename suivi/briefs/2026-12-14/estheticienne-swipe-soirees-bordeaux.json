@@ -31,5 +31,14 @@
  ],
  "offre_ligne": "Vos soirées, *rien qu'à vous.*",
  "musique": true,
- "audio_src": {}
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/Pu7PNof93FkUudArNss1/5Cj1DMkHSZypp0Z8Of4U/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=EkBQuxUNLWrN7SFA2DOmSeO0RRI=",
+   "duree": 13.76
+  },
+  "prise-B": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/zGWVZwehFmUAStdM4evn/7ScuSZ1oaIcKOnwhw4Ot/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=KsyFY6UvDQ-cMXxmxjp3aR-zoXs=",
+   "duree": 13.84
+  }
+ }
 }

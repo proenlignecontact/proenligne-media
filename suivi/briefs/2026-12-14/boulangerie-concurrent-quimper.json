@@ -31,5 +31,14 @@
  ],
  "offre_ligne": "Votre vitrine, *aussi sur Google.*",
  "musique": true,
- "audio_src": {}
+ "audio_src": {
+  "prise-A": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/NaYOVfB8kow9xVBbvQnz/JgHPt9E9AlCQymulpqrN/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=jMJsKug2pur7wfBVoaHSEyseBiQ=",
+   "duree": 14.0
+  },
+  "prise-B": {
+   "url": "https://elevenlabsusercontent.com/database/workspace/dc846b1fc39c435081aa8a1ae13774a3/content_generation/S1hoUW2EwGyyVHZl0hVm/IxB1Z6CT6apm2tbnlCDa/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=zRSZ5LHyTDZQn51bWNRZfjj9avQ=",
+   "duree": 13.76
+  }
+ }
 }
