@@ -1,55 +1,7 @@
 {
-    "generatedAt": "2026-12-14T07:25:15.464Z",
+    "generatedAt": "2026-12-14T22:54:51.005Z",
     "days": 60,
     "channels": [
-        {
-            "id": "cmvsbyqw20001jv87195lx18q",
-            "name": "Alexandre | Google My Business",
-            "platform": "youtube",
-            "profile": "@proenligne-u5m",
-            "disabled": false,
-            "stats": {
-                "available": true,
-                "metrics": [
-                    {
-                        "metric": "Estimated Minutes Watched",
-                        "latest": 0,
-                        "sum": 138,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Duration",
-                        "latest": 0,
-                        "sum": 392,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Average View Percentage",
-                        "latest": 0,
-                        "sum": 2341.71,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Gained",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Subscribers Lost",
-                        "latest": 0,
-                        "sum": 1,
-                        "percentageChange": null
-                    },
-                    {
-                        "metric": "Likes",
-                        "latest": 0,
-                        "sum": 7,
-                        "percentageChange": null
-                    }
-                ]
-            }
-        },
         {
             "id": "cmvs9p6ky0001mq8gkj2c0a82",
             "name": "Proenligne",
@@ -73,8 +25,8 @@
                     },
                     {
                         "metric": "Posts Engagement",
-                        "latest": 0,
-                        "sum": 151,
+                        "latest": 3,
+                        "sum": 154,
                         "percentageChange": 5
                     },
                     {
@@ -84,17 +36,6 @@
                         "percentageChange": 5
                     }
                 ]
-            }
-        },
-        {
-            "id": "cmvsbfk2y0001nr8eba2fo36u",
-            "name": "Proenligne",
-            "platform": "x",
-            "profile": "Proenligne",
-            "disabled": false,
-            "stats": {
-                "available": false,
-                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
             }
         },
         {
@@ -155,6 +96,65 @@
                         "percentageChange": 0
                     }
                 ]
+            }
+        },
+        {
+            "id": "cmvsbyqw20001jv87195lx18q",
+            "name": "Alexandre | Google My Business",
+            "platform": "youtube",
+            "profile": "@proenligne-u5m",
+            "disabled": false,
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Estimated Minutes Watched",
+                        "latest": 0,
+                        "sum": 138,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Duration",
+                        "latest": 16,
+                        "sum": 408,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Average View Percentage",
+                        "latest": 94.18,
+                        "sum": 2435.89,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Gained",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Subscribers Lost",
+                        "latest": 0,
+                        "sum": 1,
+                        "percentageChange": null
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 7,
+                        "percentageChange": null
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmvsbfk2y0001nr8eba2fo36u",
+            "name": "Proenligne",
+            "platform": "x",
+            "profile": "Proenligne",
+            "disabled": false,
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
             }
         },
         {
@@ -14438,8 +14438,8 @@
                 "metrics": [
                     {
                         "metric": "Views",
-                        "latest": 0,
-                        "sum": 0,
+                        "latest": 1,
+                        "sum": 1,
                         "percentageChange": 0
                     },
                     {
@@ -15424,6 +15424,179 @@
             }
         },
         {
+            "id": "cmxlmkw3n01l5kb7zrfj22uaf",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-14T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7719220697817663510",
+            "content": "Ce matin \u00e0 Brest, un client h\u00e9site entre deux \u00e9lectriciens sur Google Maps. Il appelle celui dont la fiche Google vit encore.\nM\u00eame note, m\u00eame quartier. La diff\u00e9rence se voit sur les photos et les r\u00e9ponses aux avis.\n\n#FicheGoogle #Electricien #Brest\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxlmkw8q01lbkb7zge12wze3",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-14T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/2055107411840460",
+            "content": "Ce matin \u00e0 Brest, un client h\u00e9site entre deux \u00e9lectriciens sur Google Maps. Il appelle celui dont la fiche Google vit encore.\n\nQuand on cherche \u00ab \u00e9lectricien \u00bb pr\u00e8s de chez soi, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie, \u00e0 c\u00f4t\u00e9 de celles de vos concurrents.\n\n\u00c0 note \u00e9gale, le client regarde le reste. Des chantiers r\u00e9cents, des avis qui ont une r\u00e9ponse. C'est souvent l\u00e0 que tout se joue.\n\nQuand avez-vous ajout\u00e9 un chantier sur votre fiche Google pour la derni\u00e8re fois ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Electricien #Electricite #Brest #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxltytge01nbkb7zxvpewcis",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-14T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1038671142621437",
+            "content": "Couvreur \u00e0 Rennes, apr\u00e8s le coup de vent, le client regarde d'abord votre fiche Google.\n\nVotre fiche Google, c'est ce qui s'affiche quand on cherche \u00ab couvreur \u00bb sur Google ou Google Maps, avec vos photos, vos avis et votre t\u00e9l\u00e9phone. Avec une fuite au plafond, on la regarde quelques secondes avant d'appeler.\n\nUne toiture en ardoise refaite, une goutti\u00e8re chang\u00e9e, un fa\u00eetage remis en place. Une photo r\u00e9cente montre une entreprise qui travaille cet hiver.\n\nQuelle est la derni\u00e8re toiture que vous avez mise en photo ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Couvreur #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxltytjp01nfkb7zmk7ng0y3",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-14T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2132404154039484441",
+            "content": "Couvreur \u00e0 Rennes, votre fiche Google montre vos toits ? Apr\u00e8s un coup de vent, le client appelle celui dont il voit des toitures r\u00e9centes. Proenligne publie vos chantiers chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Couvreur",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
+            "id": "cmxltzhqz01nrkb7z9it5ewpu",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-14T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=yjPQRKMVE_0",
+            "content": "Fromager \u00e0 Caen, en face, le plateau de No\u00ebl est d\u00e9j\u00e0 sur la fiche Google.\n\nLa fiche Google, c'est la vitrine que Google montre \u00e0 votre place, avec vos photos, vos avis, vos horaires et l'itin\u00e9raire jusqu'\u00e0 la boutique. Avant les f\u00eates, le client compare.\n\nProenligne publie une photo de votre \u00e9tal le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQuel fromage vos clients r\u00e9clament-ils pour No\u00ebl ?\n\n#FicheGoogle #Fromager #Caen #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxltzhmp01nlkb7zq6k862xy",
+            "platform": "facebook",
+            "integrationId": "cmvs9p6ky0001mq8gkj2c0a82",
+            "publishDate": "2026-12-14T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.facebook.com/reel/1676621003841814",
+            "content": "Fromager \u00e0 Caen, votre plateau de No\u00ebl est-il sur votre fiche Google ?\n\nQuand on tape \u00ab fromagerie pr\u00e8s de moi \u00bb, Google affiche des fiches Google avec photos, avis et horaires. La v\u00f4tre en fait partie, juste \u00e0 c\u00f4t\u00e9 de celle d'en face.\n\nUn plateau garni, une meule entam\u00e9e, une vitrine d\u00e9cor\u00e9e. En d\u00e9cembre, une photo de la semaine montre une boutique pr\u00eate pour les f\u00eates, et le client sait o\u00f9 aller.\n\n\u00c0 partir de quand prenez-vous les commandes de plateaux ?\n\nEssayez Proenligne gratuitement, 30 jours offerts.\n\n#FicheGoogle #Fromager #Caen #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Plays",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Reactions",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Engagement",
+                        "latest": 1,
+                        "sum": 1,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxltzhpc01npkb7zijob5bmf",
+            "platform": "x",
+            "integrationId": "cmvsbfk2y0001nr8eba2fo36u",
+            "publishDate": "2026-12-14T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://twitter.com/Proenligne/status/2132498531667554579",
+            "content": "Fromager \u00e0 Caen, en face, le plateau de No\u00ebl est sur la fiche Google. Et le v\u00f4tre ? Pour les f\u00eates, on passe chez celui qui montre son \u00e9tal. Proenligne publie vos photos chaque lundi. 30 jours offerts, lien en bio.\n\n#FicheGoogle #Fromager",
+            "stats": {
+                "available": false,
+                "reason": "Aucune statistique renvoy\u00e9e par la plateforme"
+            }
+        },
+        {
             "id": "cmxbmq0rg01e5kb7zb3v9cua7",
             "platform": "tiktok",
             "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
@@ -15434,6 +15607,108 @@
             "stats": {
                 "available": false,
                 "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxltytlg01nhkb7zeafolh6s",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-14T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=tp1TMvxjfLs",
+            "content": "Couvreur \u00e0 Rennes, votre fiche Google montre-t-elle vos toits refaits ?\n\nAvant d'appeler un couvreur, le client ouvre sa fiche Google sur Google Maps. Il regarde les photos de toitures, les avis et le num\u00e9ro.\n\nProenligne publie une photo de vos chantiers le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nEn hiver, quels appels recevez-vous le plus souvent ?\n\n#FicheGoogle #Couvreur #Rennes #ReferencementLocal",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
+            }
+        },
+        {
+            "id": "cmxltyteo01n9kb7zgwwdepd1",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-14T09:15:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7719085551579580438",
+            "content": "Couvreur \u00e0 Rennes, votre fiche Google montre vos toits ?\nApr\u00e8s un coup de vent, le client cherche vite. Il appelle celui dont il voit des toitures r\u00e9centes.\n\n#FicheGoogle #Couvreur #Rennes\n\nAbonnez-vous pour d'autres astuces sur votre fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxltzhll01njkb7zvqv7jyc3",
+            "platform": "tiktok",
+            "integrationId": "cmvsaqnzu0001pj8d4gk1ojzz",
+            "publishDate": "2026-12-14T15:30:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.tiktok.com/messages?lang=en#v_inbox_file~v2.7719182030864402454",
+            "content": "Fromager \u00e0 Caen, en face, le plateau de No\u00ebl est sur Google.\nEt le v\u00f4tre ? Pour les f\u00eates, le client regarde les photos avant de choisir sa fromagerie.\n\n#FicheGoogle #Fromager #Caen\n\nAbonnez-vous pour voir les autres m\u00e9tiers et leur fiche Google. 30 jours offerts, lien en bio.",
+            "stats": {
+                "available": false,
+                "reason": "Postiz ne conna\u00eet pas l'ID du post sur la plateforme"
+            }
+        },
+        {
+            "id": "cmxlmkw7701l9kb7z2wwssw0r",
+            "platform": "youtube",
+            "integrationId": "cmvsbyqw20001jv87195lx18q",
+            "publishDate": "2026-12-14T18:00:00.000Z",
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/watch?v=J6kDioipF64",
+            "content": "\u00c9lectricien \u00e0 Brest, deux fiches Google, et le client n'en appelle qu'une.\n\nLa fiche Google, c'est la carte de visite que Google montre \u00e0 votre place, avec vos photos, vos avis, vos horaires et votre t\u00e9l\u00e9phone. Le client la compare \u00e0 celle de vos voisins avant d'appeler.\n\nProenligne publie une photo le lundi, une publication le jeudi, et r\u00e9pond \u00e0 chaque avis.\n\nQu'est-ce qui vous fait appeler un \u00e9lectricien plut\u00f4t qu'un autre ?\n\n#FicheGoogle #Electricien #Brest",
+            "stats": {
+                "available": true,
+                "metrics": [
+                    {
+                        "metric": "Views",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Likes",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Comments",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    },
+                    {
+                        "metric": "Favorites",
+                        "latest": 0,
+                        "sum": 0,
+                        "percentageChange": 0
+                    }
+                ]
             }
         }
     ]
