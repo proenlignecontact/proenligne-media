@@ -669,6 +669,46 @@
       "prevu": "2026-12-13T18:15:00Z",
       "reprogramme": "2026-12-14T09:30:00Z",
       "note": "plombier Saint-Brieuc (vidéo 19:00)"
+    },
+    {
+      "date": "2026-12-15",
+      "ancien_id": "cmxlmkw1k01l3kb7zu9f4p6ah",
+      "nouvel_id": "cmxodm46j01rpkb7zvon351r1",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-14T12:30:00Z",
+      "reprogramme": "2026-12-15T09:30:00Z",
+      "note": "maçon photos chantier (carrousel)"
+    },
+    {
+      "date": "2026-12-15",
+      "ancien_id": "cmxlmkw5s01l7kb7z01p0ssd1",
+      "nouvel_id": "cmxodm48d01rrkb7zcbfp2ifn",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-14T18:00:00Z",
+      "reprogramme": "2026-12-15T09:30:00Z",
+      "note": "électricien Brest (vidéo 19:00)"
+    },
+    {
+      "date": "2026-12-15",
+      "ancien_id": "cmxltyti701ndkb7zx8cm36s6",
+      "nouvel_id": "cmxodm4be01rtkb7zm0nfc5ao",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-14T09:15:00Z",
+      "reprogramme": "2026-12-15T09:30:00Z",
+      "note": "couvreur Rennes (supp)"
+    },
+    {
+      "date": "2026-12-15",
+      "ancien_id": "cmxltzho301nnkb7zzykft69r",
+      "nouvel_id": "cmxodm4cy01rvkb7z20u8byz4",
+      "canal": "instagram",
+      "erreur": "state ERROR, champ error vide",
+      "prevu": "2026-12-14T15:30:00Z",
+      "reprogramme": "2026-12-15T09:30:00Z",
+      "note": "fromager Caen (supp)"
     }
   ],
   "echecs": [
@@ -1158,6 +1198,38 @@
       "publie_prevu": "2026-12-13T09:30:00Z",
       "erreur": "state ERROR, champ error vide",
       "note": "Déjà recréé (chauffagiste Vannes (vidéo 19:00)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-15",
+      "postiz_id": "cmxmy6udz01rbkb7z2u9fhuht",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-14T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (menuisier Lorient (supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-15",
+      "postiz_id": "cmxmy6ugd01rdkb7z4foxnwqi",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-14T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (serrurier quiz (carrousel)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-15",
+      "postiz_id": "cmxmy6ui401rfkb7z09hz8mvf",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-14T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (esthéticienne Toulouse (supp)), échoue encore : non recréé."
+    },
+    {
+      "date": "2026-12-15",
+      "postiz_id": "cmxmy6ujf01rhkb7znm96n6s0",
+      "canal": "instagram",
+      "publie_prevu": "2026-12-14T09:30:00Z",
+      "erreur": "state ERROR, champ error vide",
+      "note": "Déjà recréé (plombier Saint-Brieuc (vidéo 19:00)), échoue encore : non recréé."
     }
   ]
 }
